@@ -1,0 +1,68 @@
+{
+  "original_prompt": "Create a frozen underground platformer with slippery terrain, falling icicles, collectible relics, and a flashing light at the exit.",
+  "genre": "platformer",
+  "setting": "ice",
+  "requested_mechanics": [
+    {
+      "id": "ice_environment",
+      "source": "frozen",
+      "span": [
+        9,
+        15
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "ice_composition"
+    },
+    {
+      "id": "slippery",
+      "source": "slippery",
+      "span": [
+        44,
+        52
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "slippery_momentum"
+    },
+    {
+      "id": "falling_icicles",
+      "source": "falling icicles",
+      "span": [
+        62,
+        77
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "falling_icicle_cycle"
+    },
+    {
+      "id": "exit_indicator",
+      "source": "flashing light",
+      "span": [
+        105,
+        119
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "exit_indicator_animation"
+    },
+    {
+      "id": "collectibles",
+      "source": "collectible",
+      "span": [
+        79,
+        90
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "collectible_overlap"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "fixture",
+    "model": null,
+    "live": false
+  }
+}

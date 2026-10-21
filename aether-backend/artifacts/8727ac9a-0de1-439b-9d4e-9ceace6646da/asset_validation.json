@@ -1,0 +1,41 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "background-forest.png",
+      "passed": true,
+      "category": "asset",
+      "critical": true
+    },
+    {
+      "id": "background-industrial.png",
+      "passed": true,
+      "category": "asset",
+      "critical": true
+    },
+    {
+      "id": "background-twilight.png",
+      "passed": true,
+      "category": "asset",
+      "critical": true
+    },
+    {
+      "id": "characters.png",
+      "passed": true,
+      "category": "asset",
+      "critical": true
+    },
+    {
+      "id": "industrial.png",
+      "passed": true,
+      "category": "asset",
+      "critical": true
+    },
+    {
+      "id": "terrain.png",
+      "passed": true,
+      "category": "asset",
+      "critical": true
+    }
+  ]
+}

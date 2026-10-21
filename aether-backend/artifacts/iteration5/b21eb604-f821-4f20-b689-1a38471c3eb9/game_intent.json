@@ -1,0 +1,5 @@
+{
+  "original_prompt": "create an Ice adventure , in which we can fight monsters, collect a key, activate a magical switch, and unlock the final chamber containing a treasure.",
+  "genre": "adventure",
+  "routing": "Explicit genre/interaction phrases; separate adventure adapter"
+}

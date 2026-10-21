@@ -1,0 +1,206 @@
+{
+  "genre": "adventure",
+  "title": "Frostvein Depths",
+  "premise": "Venture into ancient dark ruins touched by nature and freezing ice, defeat lurking monsters, find the forgotten key, and activate the magical switch to unlock the final treasure chamber.",
+  "theme": "dark",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "name": "Overgrown Frost Crypts",
+      "environment": "dungeon"
+    },
+    {
+      "name": "The Inner Vault",
+      "environment": "ruins"
+    }
+  ],
+  "actors": [
+    {
+      "id": "frost_goblin",
+      "kind": "enemy",
+      "name": "Frost Goblin",
+      "area": 0,
+      "role": "Monster",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "vault_key",
+      "kind": "item",
+      "name": "Vault Key",
+      "area": 0,
+      "role": "Key",
+      "item": "vault_key",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "ancient_switch",
+      "kind": "switch",
+      "name": "Magical Switch",
+      "area": 0,
+      "role": "Switch",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "sealed_vault_door",
+      "kind": "door",
+      "name": "Sealed Vault Door",
+      "area": 0,
+      "role": "Door",
+      "item": "",
+      "quantity": 1,
+      "requires": [
+        "vault_key",
+        "ancient_switch"
+      ],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "ice_wraith",
+      "kind": "enemy",
+      "name": "Ice Wraith",
+      "area": 1,
+      "role": "Monster",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "final_treasure",
+      "kind": "treasure",
+      "name": "Ancient Relic",
+      "area": 1,
+      "role": "Treasure",
+      "item": "final_treasure",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "defeat",
+      "target": "frost_goblin",
+      "count": 1,
+      "text": "Defeat the frost goblin guarding the crypts.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "vault_key",
+      "count": 1,
+      "text": "Collect the vault key hidden within the frost ruins.",
+      "item": "vault_key",
+      "delivery_items": {}
+    },
+    {
+      "kind": "activate",
+      "target": "ancient_switch",
+      "count": 1,
+      "text": "Activate the magical switch to power the mechanism.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "unlock",
+      "target": "sealed_vault_door",
+      "count": 1,
+      "text": "Unlock the sealed vault door using the key and activated switch.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "defeat",
+      "target": "ice_wraith",
+      "count": 1,
+      "text": "Defeat the ice wraith protecting the inner sanctum.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "final_treasure",
+      "count": 1,
+      "text": "Claim the ancient relic from the final chamber.",
+      "item": "final_treasure",
+      "delivery_items": {}
+    }
+  ],
+  "combat": true,
+  "unsupported": []
+}

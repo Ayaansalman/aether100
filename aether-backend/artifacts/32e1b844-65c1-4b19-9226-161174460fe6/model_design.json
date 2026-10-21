@@ -1,0 +1,65 @@
+{
+  "title": "Depths of the Frost Vault",
+  "premise": "Venture deep into a freezing underground cavern to collect ancient relics and escape the permafrost before the chill sets in permanently.",
+  "genre": "platformer",
+  "theme": "twilight",
+  "difficulty": "challenging",
+  "objective": "collect_and_exit",
+  "abilities": [
+    "double_jump",
+    "dash"
+  ],
+  "checkpoints": true,
+  "moving_platforms": true,
+  "sections": [
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": true
+    },
+    {
+      "kind": "ascent",
+      "length": 8,
+      "elevation": 2,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true
+    },
+    {
+      "kind": "ruins",
+      "length": 7,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true
+    },
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": -1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true
+    },
+    {
+      "kind": "gauntlet",
+      "length": 8,
+      "elevation": 2,
+      "gap": 3,
+      "enemies": true,
+      "hazards": true
+    }
+  ],
+  "unsupported": [
+    "slippery_physics",
+    "falling_icicles"
+  ],
+  "design_notes": [
+    "Used twilight theme to emulate the cold underground cavern atmosphere.",
+    "Integrated double jump and dash to help players cross wider icy gaps.",
+    "Mapped falling icicles and slippery physics to unsupported since specific physics modifiers are outside current engine scope, utilizing standard hazard spikes and elevated platforming instead."
+  ]
+}

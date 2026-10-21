@@ -1,0 +1,132 @@
+{
+  "genre": "adventure",
+  "title": "Frostwood Expedition",
+  "premise": "Venture through the whispering forest and into the icy reaches to aid the village herbalist and uncover the winter secrets.",
+  "theme": "fantasy",
+  "art_style": "ninja_adventure",
+  "combat": false,
+  "areas": [
+    {
+      "name": "Frostwood Valley",
+      "environment": "forest",
+      "regions": [
+        {
+          "id": "deep_forest",
+          "name": "Deep Forest",
+          "biome": "forest",
+          "x": 1,
+          "y": 1,
+          "width": 24,
+          "height": 30,
+          "slippery": false
+        },
+        {
+          "id": "frozen_reach",
+          "name": "Frozen Reach",
+          "biome": "snow",
+          "x": 25,
+          "y": 1,
+          "width": 22,
+          "height": 30,
+          "slippery": true
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "id": "herbalist_elena",
+      "kind": "npc",
+      "name": "Elena",
+      "area": 0,
+      "region": "deep_forest",
+      "role": "Village Herbalist",
+      "dialogue": {
+        "greeting": [
+          "Hello traveler! Could you help me gather some rare frost herbs?"
+        ],
+        "active": [
+          "Have you found all 3 frost herbs in the snowy region yet?"
+        ],
+        "completed": [
+          "Thank you so much! These herbs will keep the village warm all winter."
+        ]
+      }
+    },
+    {
+      "id": "frost_herb_1",
+      "kind": "item",
+      "name": "Frost Herb",
+      "area": 0,
+      "region": "frozen_reach",
+      "item": "frost_herb",
+      "quantity": 1
+    },
+    {
+      "id": "frost_herb_2",
+      "kind": "item",
+      "name": "Frost Herb",
+      "area": 0,
+      "region": "frozen_reach",
+      "item": "frost_herb",
+      "quantity": 1
+    },
+    {
+      "id": "frost_herb_3",
+      "kind": "item",
+      "name": "Frost Herb",
+      "area": 0,
+      "region": "frozen_reach",
+      "item": "frost_herb",
+      "quantity": 1
+    },
+    {
+      "id": "winter_shrine",
+      "kind": "landmark",
+      "name": "Winter Shrine",
+      "area": 0,
+      "region": "frozen_reach"
+    }
+  ],
+  "quests": [
+    {
+      "kind": "talk",
+      "target": "herbalist_elena",
+      "text": "Speak with Elena the herbalist in the forest."
+    },
+    {
+      "kind": "collect",
+      "target": "frost_herb_1",
+      "count": 1,
+      "item": "frost_herb",
+      "text": "Collect the first frost herb in the snowy region."
+    },
+    {
+      "kind": "collect",
+      "target": "frost_herb_2",
+      "count": 1,
+      "item": "frost_herb",
+      "text": "Collect the second frost herb in the snowy region."
+    },
+    {
+      "kind": "collect",
+      "target": "frost_herb_3",
+      "count": 1,
+      "item": "frost_herb",
+      "text": "Collect the third frost herb in the snowy region."
+    },
+    {
+      "kind": "deliver",
+      "target": "herbalist_elena",
+      "count": 3,
+      "item": "frost_herb",
+      "text": "Deliver the 3 frost herbs back to Elena."
+    },
+    {
+      "kind": "explore",
+      "target": "winter_shrine",
+      "text": "Explore the distant Winter Shrine to complete your journey."
+    }
+  ],
+  "unsupported": []
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "title": "Fake Game 1",
+  "genre": "arena_survival",
+  "premise": "A test game",
+  "theme": "sci_fi",
+  "arena_layout": "open",
+  "visual_overrides": null,
+  "player": {
+    "move_speed": 220.0,
+    "max_health": 3,
+    "attack_mode": "projectile"
+  },
+  "enemies": [
+    {
+      "type": "chaser",
+      "count": 3,
+      "speed": 60.0
+    }
+  ],
+  "collectibles": [
+    {
+      "type": "gem",
+      "count": 5
+    }
+  ],
+  "objective": {
+    "type": "collect_count",
+    "target": 5
+  },
+  "difficulty": 2,
+  "controls": {
+    "movement": "WASD",
+    "attack": "Space"
+  },
+  "seed": 42
+}

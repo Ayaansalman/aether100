@@ -1,0 +1,24 @@
+{
+  "control_preserved": true,
+  "overall": "PASS",
+  "requirements": [
+    {
+      "source": "flappy bird style",
+      "meaning": "Automatic forward movement with vertical flap impulse mechanics",
+      "capability": "flap",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "Verify that pressing the input key applies an upward velocity impulse to the bird.",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "requested_capability": "flap",
+      "bound_biomes": [],
+      "constructed": true,
+      "ir_path": "mode",
+      "runtime_check": "repeatable_flap",
+      "runtime_verified": true
+    }
+  ],
+  "scope": "Structured construction witnesses plus specific runtime checks; visual style needs human review."
+}

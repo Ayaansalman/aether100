@@ -1,0 +1,17 @@
+{
+  "overall": "FAIL",
+  "checks": [
+    {
+      "id": "browser_execution",
+      "passed": false,
+      "critical": true,
+      "category": "runtime",
+      "details": "TimeoutError: Page.wait_for_function: Timeout 25000ms exceeded."
+    }
+  ],
+  "page_errors": [
+    "Cannot read properties of undefined (reading '2')"
+  ],
+  "screenshot": "gameplay.png",
+  "scope": "Functional browser verification; visual coherence and game quality require screenshot/play review."
+}

@@ -1,0 +1,15 @@
+{
+  "changes": [
+    {
+      "field": "unsupported",
+      "before": "Complex inventory management",
+      "reason": "No matching requested unavailable capability; raw model output preserved"
+    },
+    {
+      "field": "unsupported",
+      "before": "Equipment stats",
+      "reason": "No matching requested unavailable capability; raw model output preserved"
+    }
+  ],
+  "scope": "Bounded explicit feature/resource guards, not general semantic fidelity certification"
+}

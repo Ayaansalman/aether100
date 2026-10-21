@@ -1,0 +1,97 @@
+{
+  "original_prompt": "Create a frozen underground platformer with slippery terrain, falling icicles, collectible relics, and a flashing light at the exit.",
+  "genre": "platformer",
+  "setting": "ice",
+  "requested_mechanics": [
+    {
+      "id": "ice_environment",
+      "source": "frozen",
+      "span": [
+        9,
+        15
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "ice_composition"
+    },
+    {
+      "id": "slippery",
+      "source": "slippery",
+      "span": [
+        44,
+        52
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "slippery_momentum"
+    },
+    {
+      "id": "falling_icicles",
+      "source": "falling icicles",
+      "span": [
+        62,
+        77
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "falling_icicle_cycle"
+    },
+    {
+      "id": "exit_indicator",
+      "source": "flashing light",
+      "span": [
+        105,
+        119
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "exit_indicator_animation"
+    },
+    {
+      "id": "collectibles",
+      "source": "collectible",
+      "span": [
+        79,
+        90
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "collectible_overlap"
+    }
+  ],
+  "model_requests": [
+    {
+      "source": "frozen underground",
+      "capability": "ice_environment",
+      "description": "Ice themed platformer environment"
+    },
+    {
+      "source": "slippery terrain",
+      "capability": "slippery",
+      "description": "Slippery physics on ground surfaces"
+    },
+    {
+      "source": "falling icicles",
+      "capability": "falling_icicles",
+      "description": "Hazardous icicles that drop down on the player"
+    },
+    {
+      "source": "collectible relics",
+      "capability": "collectibles",
+      "description": "Relics placed throughout the levels to collect"
+    },
+    {
+      "source": "flashing light at the exit",
+      "capability": "exit_indicator",
+      "description": "Flashing exit indicator to guide the player"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "openai_compat",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 33622,
+    "fallbacks": []
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "original_prompt": "Create a cozy top-down fantasy adventure in a woodland village. A village healer needs three magical herbs from the nearby forest. Let me explore the village, talk to the healer, collect the herbs, and return to complete the quest. Include charming buildings, paths, trees, friendly villagers, and colorful environments. No combat.",
+  "genre": "adventure",
+  "routing": "Explicit genre/interaction phrases; separate adventure adapter"
+}

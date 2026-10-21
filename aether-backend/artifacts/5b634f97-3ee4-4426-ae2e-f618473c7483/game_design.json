@@ -1,0 +1,131 @@
+{
+  "title": "Clockwork Cataclysm",
+  "premise": "Navigate an abandoned steampunk factory across three challenging levels, dodging mechanical hazards, outsmarting robot guards, and defeating the core guardian.",
+  "genre": "platformer",
+  "theme": "industrial",
+  "difficulty": "challenging",
+  "objective": "collect_and_exit",
+  "abilities": [
+    "double_jump",
+    "dash"
+  ],
+  "checkpoints": true,
+  "moving_platforms": true,
+  "slippery": false,
+  "falling_icicles": false,
+  "icicle_trigger": "mixed",
+  "hazard_period_ms": 2000,
+  "timed_hazards": true,
+  "exit_indicator": "glow",
+  "exit_style": "beacon",
+  "collectible": "relics",
+  "level_count": 2,
+  "topology": "terraces",
+  "sections": [
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "shooter"
+    },
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "shooter"
+    },
+    {
+      "kind": "bridge",
+      "length": 5,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": true,
+      "encounter": "shooter"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 2,
+      "gap": 3,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "shooter"
+    },
+    {
+      "kind": "ruins",
+      "length": 5,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": false,
+      "hazards": true,
+      "encounter": "shooter"
+    }
+  ],
+  "unsupported": [
+    "health",
+    "Player health bar/system is not supported by the platformer engine."
+  ],
+  "design_notes": [
+    "Steampunk industrial pixel-art style featuring gears and pipes.",
+    "Progressive difficulty scaling from patrolling guards to ranged shooters and finally an aggressive chase guardian."
+  ],
+  "requested_features": [
+    {
+      "source": "3-level",
+      "capability": "multiple_levels",
+      "description": "Game features 3 connected sequential levels."
+    },
+    {
+      "source": "steampunk platformer set inside an abandoned clockwork factory",
+      "capability": "factory_environment",
+      "description": "Industrial factory setting with gears, pipes, and metal platforms."
+    },
+    {
+      "source": "patrolling robot guards",
+      "capability": "patrol",
+      "description": "Enemies that patrol platforms."
+    },
+    {
+      "source": "pressure plates that open mechanical doors",
+      "capability": "timed_hazards",
+      "description": "Timed machinery and switches operating doors."
+    },
+    {
+      "source": "ranged enemies that fire projectiles",
+      "capability": "ranged",
+      "description": "Enemies that shoot projectiles at the player."
+    },
+    {
+      "source": "moving platforms over dangerous machinery",
+      "capability": "moving_platforms",
+      "description": "Platforms that move dynamically over hazards."
+    },
+    {
+      "source": "timed steam traps",
+      "capability": "timed_hazards",
+      "description": "Hazards operating on timed cycles."
+    },
+    {
+      "source": "aggressive guardian robot that chases the player and attacks",
+      "capability": "chase",
+      "description": "Aggressive chasing boss enemy in the final level."
+    },
+    {
+      "source": "Include checkpoints",
+      "capability": "checkpoints",
+      "description": "Checkpoints placed across levels to save progress."
+    },
+    {
+      "source": "health",
+      "capability": "unsupported",
+      "description": "Player health bar/system is not supported by the platformer engine."
+    }
+  ]
+}

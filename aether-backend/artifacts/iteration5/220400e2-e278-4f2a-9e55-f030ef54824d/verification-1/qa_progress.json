@@ -1,0 +1,1448 @@
+[
+  {
+    "id": "genre_assets_gravity",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "snapshot": {
+        "ready": true,
+        "generation": 1,
+        "genre": "adventure",
+        "area": 0,
+        "x": 112,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Defeat the patrolling guardian",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "guardian",
+            "kind": "enemy",
+            "x": 306.66666666666674,
+            "y": 144,
+            "health": 2,
+            "body": {
+              "x": 296.66666666666674,
+              "y": 134,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "stalker",
+            "kind": "enemy",
+            "x": 112,
+            "y": 176,
+            "health": 2,
+            "body": {
+              "x": 102,
+              "y": 166,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "relic",
+            "kind": "item",
+            "x": 208,
+            "y": 336,
+            "health": 2,
+            "body": {
+              "x": 192,
+              "y": 320,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "rune",
+            "kind": "switch",
+            "x": 368,
+            "y": 720,
+            "health": 2,
+            "body": {
+              "x": 352,
+              "y": 704,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "seal",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "missingAssets": []
+      },
+      "asset_http_failures": []
+    }
+  },
+  {
+    "id": "top_down_horizontal_movement",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "before": 112,
+      "after": 137.83333333333326
+    }
+  },
+  {
+    "id": "top_down_vertical_movement",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "before_y": 112,
+      "after_y": 91.33333333333337
+    }
+  },
+  {
+    "id": "environment_collision",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "adjacent_wall": [
+        6,
+        2,
+        -1,
+        0,
+        "ArrowLeft"
+      ],
+      "after": [
+        202,
+        80
+      ]
+    }
+  },
+  {
+    "id": "enemy_movement",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "before": {
+        "id": "guardian",
+        "kind": "enemy",
+        "x": 309.3333333333335,
+        "y": 144,
+        "health": 2,
+        "body": {
+          "x": 299.3333333333335,
+          "y": 134,
+          "width": 20,
+          "height": 20,
+          "enabled": true
+        }
+      },
+      "after": {
+        "id": "guardian",
+        "kind": "enemy",
+        "x": 293.0666666666665,
+        "y": 144,
+        "health": 2,
+        "body": {
+          "x": 283.0666666666665,
+          "y": 134,
+          "width": 20,
+          "height": 20,
+          "enabled": true
+        }
+      }
+    }
+  },
+  {
+    "id": "combat_health_loss",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 2,
+      "genre": "adventure",
+      "area": 0,
+      "x": 291.96666666666647,
+      "y": 144,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Defeat the patrolling guardian",
+      "health": 0,
+      "won": false,
+      "lost": true,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "guardian",
+          "kind": "enemy",
+          "x": 294.1666666666665,
+          "y": 144,
+          "health": 2,
+          "body": {
+            "x": 284.1666666666665,
+            "y": 134,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "stalker",
+          "kind": "enemy",
+          "x": 290.40395069249433,
+          "y": 144.24534947903746,
+          "health": 2,
+          "body": {
+            "x": 280.40395069249433,
+            "y": 134.24534947903746,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "relic",
+          "kind": "item",
+          "x": 208,
+          "y": 336,
+          "health": 2,
+          "body": {
+            "x": 192,
+            "y": 320,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "rune",
+          "kind": "switch",
+          "x": 368,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 352,
+            "y": 704,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "seal",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "restart_after_loss",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 112,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Defeat the patrolling guardian",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "guardian",
+          "kind": "enemy",
+          "x": 305.33333333333337,
+          "y": 144,
+          "health": 2,
+          "body": {
+            "x": 295.33333333333337,
+            "y": 134,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "stalker",
+          "kind": "enemy",
+          "x": 112,
+          "y": 176,
+          "health": 2,
+          "body": {
+            "x": 102,
+            "y": 166,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "relic",
+          "kind": "item",
+          "x": 208,
+          "y": 336,
+          "health": 2,
+          "body": {
+            "x": 192,
+            "y": 320,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "rune",
+          "kind": "switch",
+          "x": 368,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 352,
+            "y": 704,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "seal",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "locked_door_requires_resources",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 590,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Defeat the patrolling guardian",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [
+        "Ancient Seal\nAncient Seal is sealed. Requires: key, rune."
+      ],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "guardian",
+          "kind": "enemy",
+          "x": 310.66666666666686,
+          "y": 144,
+          "health": 2,
+          "body": {
+            "x": 300.66666666666686,
+            "y": 134,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "stalker",
+          "kind": "enemy",
+          "x": 112,
+          "y": 176,
+          "health": 2,
+          "body": {
+            "x": 102,
+            "y": 166,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "relic",
+          "kind": "item",
+          "x": 208,
+          "y": 336,
+          "health": 2,
+          "body": {
+            "x": 192,
+            "y": 320,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "rune",
+          "kind": "switch",
+          "x": 368,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 352,
+            "y": 704,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "seal",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "combat_guardian",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 226.23333333333284,
+      "y": 144,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Defeat the stalking monster",
+      "health": 3,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "stalker",
+          "kind": "enemy",
+          "x": 220.88970970462856,
+          "y": 145.76658409335838,
+          "health": 2,
+          "body": {
+            "x": 210.88970970462856,
+            "y": 135.76658409335838,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "relic",
+          "kind": "item",
+          "x": 208,
+          "y": 336,
+          "health": 2,
+          "body": {
+            "x": 192,
+            "y": 320,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "rune",
+          "kind": "switch",
+          "x": 368,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 352,
+            "y": 704,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "seal",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_0_defeat",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 226.23333333333284,
+      "y": 144,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Defeat the stalking monster",
+      "health": 3,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "stalker",
+          "kind": "enemy",
+          "x": 224.0229274601114,
+          "y": 144.73075278627843,
+          "health": 2,
+          "body": {
+            "x": 214.0229274601114,
+            "y": 134.73075278627843,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "relic",
+          "kind": "item",
+          "x": 208,
+          "y": 336,
+          "health": 2,
+          "body": {
+            "x": 192,
+            "y": 320,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "rune",
+          "kind": "switch",
+          "x": 368,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 352,
+            "y": 704,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "seal",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "combat_stalker",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 136.14215414991745,
+      "y": 142.9639039169196,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Find the ancient key",
+      "health": 2,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "relic",
+          "kind": "item",
+          "x": 208,
+          "y": 336,
+          "health": 2,
+          "body": {
+            "x": 192,
+            "y": 320,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "rune",
+          "kind": "switch",
+          "x": 368,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 352,
+            "y": 704,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "seal",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_1_defeat",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 136.14215414991745,
+      "y": 142.9639039169196,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Find the ancient key",
+      "health": 2,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "relic",
+          "kind": "item",
+          "x": 208,
+          "y": 336,
+          "health": 2,
+          "body": {
+            "x": 192,
+            "y": 320,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "rune",
+          "kind": "switch",
+          "x": 368,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 352,
+            "y": 704,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "seal",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "inventory_2",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "key": 1
+    }
+  },
+  {
+    "id": "quest_2_collect",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 208,
+      "y": 336,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Activate the magical switch",
+      "health": 2,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "rune",
+          "kind": "switch",
+          "x": 368,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 352,
+            "y": 704,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "seal",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_3_activate",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 335,
+      "y": 720,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED"
+      ],
+      "objective": "Unlock the ancient passage",
+      "health": 2,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [
+        "rune"
+      ],
+      "actors": [
+        {
+          "id": "rune",
+          "kind": "switch",
+          "x": 368,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 352,
+            "y": 704,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "seal",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "sealed_passage_collision",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 600,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED"
+      ],
+      "objective": "Unlock the ancient passage",
+      "health": 2,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [
+        "rune"
+      ],
+      "actors": [
+        {
+          "id": "rune",
+          "kind": "switch",
+          "x": 368,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 352,
+            "y": 704,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "seal",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "unlocked_passage_traversal",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 676.2500000000013,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE"
+      ],
+      "objective": "Open the treasure in the final chamber",
+      "health": 2,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "seal"
+      ],
+      "activated": [
+        "rune"
+      ],
+      "actors": [
+        {
+          "id": "rune",
+          "kind": "switch",
+          "x": 368,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 352,
+            "y": 704,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "seal",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": false
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_4_unlock",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 676.2500000000013,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE"
+      ],
+      "objective": "Open the treasure in the final chamber",
+      "health": 2,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "seal"
+      ],
+      "activated": [
+        "rune"
+      ],
+      "actors": [
+        {
+          "id": "rune",
+          "kind": "switch",
+          "x": 368,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 352,
+            "y": 704,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "seal",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": false
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "area_transition",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 4,
+      "genre": "adventure",
+      "area": 1,
+      "x": 112,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE"
+      ],
+      "objective": "Open the treasure in the final chamber",
+      "health": 2,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "seal"
+      ],
+      "activated": [
+        "rune"
+      ],
+      "actors": [
+        {
+          "id": "treasure",
+          "kind": "treasure",
+          "x": 752,
+          "y": 240,
+          "health": 2,
+          "body": {
+            "x": 736,
+            "y": 224,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_5_collect",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 4,
+      "genre": "adventure",
+      "area": 1,
+      "x": 719,
+      "y": 240,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED"
+      ],
+      "objective": "All quests complete \u2014 use the glowing exit.",
+      "health": 2,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "seal"
+      ],
+      "activated": [
+        "rune"
+      ],
+      "actors": [],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "adventure_completion",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 4,
+      "genre": "adventure",
+      "area": 1,
+      "x": 976,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED"
+      ],
+      "objective": "All quests complete \u2014 use the glowing exit.",
+      "health": 2,
+      "won": true,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "seal"
+      ],
+      "activated": [
+        "rune"
+      ],
+      "actors": [],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "whole_game_restart",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 5,
+      "genre": "adventure",
+      "area": 0,
+      "x": 112,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Defeat the patrolling guardian",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "guardian",
+          "kind": "enemy",
+          "x": 289.3333333333329,
+          "y": 144,
+          "health": 2,
+          "body": {
+            "x": 279.3333333333329,
+            "y": 134,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "stalker",
+          "kind": "enemy",
+          "x": 112,
+          "y": 176,
+          "health": 2,
+          "body": {
+            "x": 102,
+            "y": 166,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "relic",
+          "kind": "item",
+          "x": 208,
+          "y": 336,
+          "health": 2,
+          "body": {
+            "x": 192,
+            "y": 320,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "rune",
+          "kind": "switch",
+          "x": 368,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 352,
+            "y": 704,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "seal",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "no_runtime_exceptions",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": []
+  }
+]

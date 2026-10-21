@@ -1,0 +1,96 @@
+{
+  "title": "The Frostbound Vault",
+  "premise": "Create a frozen underground platformer with slippery terrain, falling icicles, collectible relics, and a flashing light at the exit.",
+  "genre": "platformer",
+  "theme": "ice",
+  "difficulty": "balanced",
+  "objective": "collect_and_exit",
+  "abilities": [],
+  "checkpoints": true,
+  "moving_platforms": false,
+  "slippery": true,
+  "falling_icicles": true,
+  "timed_hazards": false,
+  "exit_indicator": "flash",
+  "collectible": "relics",
+  "level_count": 1,
+  "topology": "cavern",
+  "sections": [
+    {
+      "kind": "cavern",
+      "length": 5,
+      "elevation": -1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "cavern",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "cavern",
+      "length": 7,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": true,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "cavern",
+      "length": 5,
+      "elevation": -1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "cavern",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "cavern",
+      "length": 7,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": true,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "cavern",
+      "length": 5,
+      "elevation": -1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "cavern",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol"
+    }
+  ],
+  "unsupported": [],
+  "design_notes": [
+    "Offline fixture: keyword interpretation and seeded construction; no model was called."
+  ]
+}

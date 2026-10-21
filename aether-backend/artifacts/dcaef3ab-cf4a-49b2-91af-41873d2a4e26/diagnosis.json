@@ -1,0 +1,10 @@
+{
+  "failures": [
+    {
+      "check": "mandatory_route_edges",
+      "subsystem": "level_layout",
+      "action": "See bounded route repair history"
+    }
+  ],
+  "repairs_applied": 1
+}

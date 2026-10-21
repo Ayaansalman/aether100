@@ -1,0 +1,48 @@
+{
+  "overall": "PASS",
+  "requirements": [
+    {
+      "id": "quest_0",
+      "source": "Speak with Eldrin the hermit to learn of the dungeon's perils.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_1",
+      "source": "Defeat the Shadow Fiend guarding the outer ruins.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_2",
+      "source": "Collect the Ancient Key from the ruins floor.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_3",
+      "source": "Explore the Sanctuary Gate to enter the Inner Sanctuary.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_4",
+      "source": "Activate the Runed Switch in the inner chamber.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_5",
+      "source": "Unlock the Vault Door using the key and activated switch.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_6",
+      "source": "Claim the Golden Chalice from the final chamber.",
+      "constructed": true,
+      "status": "verified"
+    }
+  ],
+  "scope": "Developer rebuild; browser re-verification pending"
+}

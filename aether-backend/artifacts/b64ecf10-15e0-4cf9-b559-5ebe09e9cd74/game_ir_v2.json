@@ -1,0 +1,232 @@
+{
+  "schema_version": "2.0",
+  "genre": "platformer",
+  "title": "The Verdant Passage",
+  "theme": "forest",
+  "seed": 504444726,
+  "tile_size": 36,
+  "width": 2520,
+  "height": 684,
+  "spawn": {
+    "x": 90.0,
+    "y": 476.0
+  },
+  "player": {
+    "speed": 250,
+    "jump": 490,
+    "gravity": 1100,
+    "health": 3,
+    "abilities": []
+  },
+  "objective": {
+    "type": "collect_and_exit",
+    "required": 10,
+    "total": 16
+  },
+  "platforms": [
+    {
+      "x": 0,
+      "y": 14,
+      "width": 8,
+      "kind": "meadow",
+      "moving": false
+    },
+    {
+      "x": 10,
+      "y": 15,
+      "width": 5,
+      "kind": "meadow",
+      "moving": false
+    },
+    {
+      "x": 17,
+      "y": 15,
+      "width": 6,
+      "kind": "meadow",
+      "moving": false
+    },
+    {
+      "x": 25,
+      "y": 14,
+      "width": 8,
+      "kind": "ruins",
+      "moving": false
+    },
+    {
+      "x": 35,
+      "y": 15,
+      "width": 4,
+      "kind": "meadow",
+      "moving": false
+    },
+    {
+      "x": 41,
+      "y": 15,
+      "width": 5,
+      "kind": "meadow",
+      "moving": false
+    },
+    {
+      "x": 48,
+      "y": 14,
+      "width": 6,
+      "kind": "ruins",
+      "moving": false
+    },
+    {
+      "x": 56,
+      "y": 15,
+      "width": 5,
+      "kind": "meadow",
+      "moving": false
+    },
+    {
+      "x": 63,
+      "y": 15,
+      "width": 5,
+      "kind": "meadow",
+      "moving": false
+    }
+  ],
+  "entities": [
+    {
+      "x": 414.0,
+      "y": 476.0,
+      "kind": "crystal",
+      "platform": 1
+    },
+    {
+      "x": 486.0,
+      "y": 476.0,
+      "kind": "crystal",
+      "platform": 1
+    },
+    {
+      "x": 666.0,
+      "y": 476.0,
+      "kind": "crystal",
+      "platform": 2
+    },
+    {
+      "x": 738.0,
+      "y": 476.0,
+      "kind": "crystal",
+      "platform": 2
+    },
+    {
+      "x": 774.0,
+      "y": 518.0,
+      "kind": "enemy",
+      "platform": 2
+    },
+    {
+      "x": 954.0,
+      "y": 440.0,
+      "kind": "crystal",
+      "platform": 3
+    },
+    {
+      "x": 1026.0,
+      "y": 440.0,
+      "kind": "crystal",
+      "platform": 3
+    },
+    {
+      "x": 1098.0,
+      "y": 440.0,
+      "kind": "crystal",
+      "platform": 3
+    },
+    {
+      "x": 1062.0,
+      "y": 494.0,
+      "kind": "spikes",
+      "platform": 3
+    },
+    {
+      "x": 1314.0,
+      "y": 476.0,
+      "kind": "crystal",
+      "platform": 4
+    },
+    {
+      "x": 1288.8,
+      "y": 510.0,
+      "kind": "checkpoint",
+      "platform": 4
+    },
+    {
+      "x": 1530.0,
+      "y": 476.0,
+      "kind": "crystal",
+      "platform": 5
+    },
+    {
+      "x": 1602.0,
+      "y": 476.0,
+      "kind": "crystal",
+      "platform": 5
+    },
+    {
+      "x": 1602.0,
+      "y": 518.0,
+      "kind": "enemy",
+      "platform": 5
+    },
+    {
+      "x": 1782.0,
+      "y": 440.0,
+      "kind": "crystal",
+      "platform": 6
+    },
+    {
+      "x": 1854.0,
+      "y": 440.0,
+      "kind": "crystal",
+      "platform": 6
+    },
+    {
+      "x": 1854.0,
+      "y": 494.0,
+      "kind": "spikes",
+      "platform": 6
+    },
+    {
+      "x": 2070.0,
+      "y": 476.0,
+      "kind": "crystal",
+      "platform": 7
+    },
+    {
+      "x": 2142.0,
+      "y": 476.0,
+      "kind": "crystal",
+      "platform": 7
+    },
+    {
+      "x": 2322.0,
+      "y": 476.0,
+      "kind": "crystal",
+      "platform": 8
+    },
+    {
+      "x": 2394.0,
+      "y": 476.0,
+      "kind": "crystal",
+      "platform": 8
+    },
+    {
+      "x": 2394.0,
+      "y": 518.0,
+      "kind": "enemy",
+      "platform": 8
+    },
+    {
+      "x": 2412.0,
+      "y": 504.0,
+      "kind": "exit",
+      "platform": 8
+    }
+  ],
+  "asset_pack": "kenney_pixel_platformer"
+}

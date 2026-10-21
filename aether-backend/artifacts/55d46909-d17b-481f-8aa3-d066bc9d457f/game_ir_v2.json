@@ -1,0 +1,30 @@
+{
+  "genre": "runner",
+  "title": "Neon Flutter",
+  "mode": "flap",
+  "theme": "neon",
+  "player": "creature",
+  "endless": true,
+  "finish_distance": 3000.0,
+  "speed": 220.0,
+  "max_speed": 350.0,
+  "acceleration": 1.0,
+  "gravity": 1200.0,
+  "jump_impulse": 550.0,
+  "flap_impulse": 320.0,
+  "gap_height": 200.0,
+  "obstacles": [
+    "barrier",
+    "laser"
+  ],
+  "scoring": "gaps",
+  "unsupported": [],
+  "schema_version": "2.2",
+  "seed": 7,
+  "requirements": [
+    {
+      "source": "Runner control, procedural obstacles, score and restart",
+      "status": "verified"
+    }
+  ]
+}

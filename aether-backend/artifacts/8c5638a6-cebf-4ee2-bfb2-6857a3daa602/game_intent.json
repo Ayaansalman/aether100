@@ -1,0 +1,57 @@
+{
+  "original_prompt": "Create a colorful forest platformer with collectible crystals, patrolling creatures, and a glowing shrine at the end.",
+  "genre": "platformer",
+  "setting": "forest",
+  "requested_mechanics": [
+    {
+      "id": "forest_environment",
+      "source": "forest",
+      "span": [
+        18,
+        24
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "environment_composition"
+    },
+    {
+      "id": "exit_indicator",
+      "source": "glowing shrine",
+      "span": [
+        91,
+        105
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "exit_indicator_animation"
+    },
+    {
+      "id": "collectibles",
+      "source": "collectible",
+      "span": [
+        41,
+        52
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "collectible_overlap"
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        63,
+        73
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_patrol"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "fixture",
+    "model": null,
+    "live": false
+  }
+}

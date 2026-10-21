@@ -1,0 +1,229 @@
+{
+  "genre": "adventure",
+  "title": "Sanctuary of Shadows and Flora",
+  "premise": "Explore ancient ruins split between a dark corrupted wing and a vibrant greenish garden, defeat monsters, collect a key, activate a magical switch, and unlock the final chamber for treasure.",
+  "theme": "dark",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "name": "Corrupted Crypts",
+      "environment": "dungeon"
+    },
+    {
+      "name": "Verdant Garden Sanctum",
+      "environment": "ruins"
+    }
+  ],
+  "actors": [
+    {
+      "id": "shadow_goblin",
+      "kind": "enemy",
+      "name": "Shadow Goblin",
+      "area": 0,
+      "role": "Guardian of the Crypts",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "ruin_key",
+      "kind": "item",
+      "name": "Crypt Key",
+      "area": 0,
+      "role": "Key",
+      "item": "crypt_key",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "crypt_door",
+      "kind": "door",
+      "name": "Sealed Gate",
+      "area": 0,
+      "role": "Barrier",
+      "item": "",
+      "quantity": 1,
+      "requires": [
+        "crypt_key"
+      ],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "garden_shrine",
+      "kind": "landmark",
+      "name": "Ancient Ruin Shrine",
+      "area": 1,
+      "role": "Landmark",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "magic_switch",
+      "kind": "switch",
+      "name": "Magical Switch",
+      "area": 1,
+      "role": "Switch",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "final_door",
+      "kind": "door",
+      "name": "Vault Door",
+      "area": 1,
+      "role": "Barrier",
+      "item": "",
+      "quantity": 1,
+      "requires": [
+        "magic_switch"
+      ],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "final_treasure",
+      "kind": "treasure",
+      "name": "Ancient Treasure",
+      "area": 1,
+      "role": "Treasure",
+      "item": "treasure",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "defeat",
+      "target": "shadow_goblin",
+      "count": 1,
+      "text": "Defeat the shadow goblin guarding the dark crypts.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "ruin_key",
+      "count": 1,
+      "text": "Find the crypt key hidden in the ruins.",
+      "item": "crypt_key",
+      "delivery_items": {}
+    },
+    {
+      "kind": "unlock",
+      "target": "crypt_door",
+      "count": 1,
+      "text": "Unlock the sealed gate using the crypt key.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "explore",
+      "target": "garden_shrine",
+      "count": 1,
+      "text": "Explore the ancient ruin shrine in the verdant garden.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "activate",
+      "target": "magic_switch",
+      "count": 1,
+      "text": "Activate the magical switch to power down the vault barrier.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "unlock",
+      "target": "final_door",
+      "count": 1,
+      "text": "Unlock the vault door leading to the final chamber.",
+      "item": "",
+      "delivery_items": {}
+    }
+  ],
+  "combat": true,
+  "unsupported": []
+}

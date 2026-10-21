@@ -1,0 +1,17 @@
+{
+  "changes": [
+    {
+      "field": "garden_half.biome",
+      "before": "forest",
+      "after": "garden",
+      "reason": "Registered local theme matches the named region; no ice was requested"
+    },
+    {
+      "field": "dark_half.biome",
+      "before": "icy_ruins",
+      "after": "dark",
+      "reason": "Registered local theme matches the named region; no ice was requested"
+    }
+  ],
+  "scope": "Bounded explicit feature/resource guards, not general semantic fidelity certification"
+}

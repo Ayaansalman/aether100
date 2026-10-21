@@ -1,0 +1,98 @@
+{
+  "seed": 42,
+  "areas": [
+    {
+      "name": "Outer Crypt",
+      "zones": [
+        {
+          "name": "Entrance hall",
+          "x": 8,
+          "y": 23
+        },
+        {
+          "name": "Guard chamber",
+          "x": 9,
+          "y": 7
+        },
+        {
+          "name": "Forgotten archive",
+          "x": 22,
+          "y": 9
+        },
+        {
+          "name": "Reliquary approach",
+          "x": 23,
+          "y": 23
+        },
+        {
+          "name": "Sealed sanctum",
+          "x": 39,
+          "y": 23
+        }
+      ],
+      "buildings": [],
+      "relationships": [
+        {
+          "actor": "skeleton_guard_1",
+          "kind": "enemy",
+          "x": 9,
+          "y": 7,
+          "requires": []
+        },
+        {
+          "actor": "skeleton_guard_2",
+          "kind": "enemy",
+          "x": 21,
+          "y": 9,
+          "requires": []
+        },
+        {
+          "actor": "crypt_key",
+          "kind": "item",
+          "x": 23,
+          "y": 8,
+          "requires": []
+        },
+        {
+          "actor": "sealed_chamber_door",
+          "kind": "door",
+          "x": 31,
+          "y": 23,
+          "requires": [
+            "crypt_key"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inner Sanctuary",
+      "zones": [
+        {
+          "name": "Inner threshold",
+          "x": 8,
+          "y": 23
+        },
+        {
+          "name": "Relic gallery",
+          "x": 23,
+          "y": 23
+        },
+        {
+          "name": "Heart of the crypt",
+          "x": 39,
+          "y": 23
+        }
+      ],
+      "buildings": [],
+      "relationships": [
+        {
+          "actor": "magical_relic",
+          "kind": "treasure",
+          "x": 39,
+          "y": 23,
+          "requires": []
+        }
+      ]
+    }
+  ]
+}

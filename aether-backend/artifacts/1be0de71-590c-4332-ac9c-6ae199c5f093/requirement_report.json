@@ -1,0 +1,28 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "boss_duel",
+      "source": "boss",
+      "span": [
+        16,
+        20
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "boss_duel",
+      "model_sources": [
+        "Boss duel"
+      ],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "boss_duel",
+        "qa": "boss_duel"
+      }
+    }
+  ],
+  "changes": [],
+  "unsupported": [],
+  "overall": "PASS"
+}

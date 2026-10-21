@@ -1,0 +1,23 @@
+{
+  "genre": "runner",
+  "title": "Skyline Sprint",
+  "mode": "ground",
+  "theme": "neon",
+  "player": "robot",
+  "endless": true,
+  "finish_distance": 3000,
+  "speed": 340.0,
+  "max_speed": 440,
+  "acceleration": 2.0,
+  "gravity": 1500,
+  "jump_impulse": 590,
+  "flap_impulse": 310,
+  "gap_height": 190,
+  "obstacles": [
+    "spike",
+    "gap",
+    "laser"
+  ],
+  "scoring": "distance",
+  "unsupported": []
+}

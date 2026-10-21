@@ -1,0 +1,40 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "Willowbrook Village",
+      "passed": true,
+      "reachable_tiles": 850,
+      "destinations": 10
+    },
+    {
+      "id": "Explore the cozy Village Square.",
+      "passed": true
+    },
+    {
+      "id": "Chat with Piper the baker about the village.",
+      "passed": true
+    },
+    {
+      "id": "Speak with Eliza the healer to learn about the missing herbs.",
+      "passed": true
+    },
+    {
+      "id": "Find Sunpetal Leaf",
+      "passed": true
+    },
+    {
+      "id": "Find Moonmint Sprig",
+      "passed": true
+    },
+    {
+      "id": "Find Stardrop Blossom",
+      "passed": true
+    },
+    {
+      "id": "Deliver the magical herbs to Eliza the healer.",
+      "passed": true
+    }
+  ],
+  "scope": "Flood-fill destinations and ordered resource prerequisites; browser verifies actual gameplay."
+}

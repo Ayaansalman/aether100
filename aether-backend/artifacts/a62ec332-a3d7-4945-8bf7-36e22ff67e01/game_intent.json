@@ -1,0 +1,10 @@
+{
+  "original_prompt": "make a top down game \nGAMELOOP:\nplayer has to evade enemy bullets and survive for as long as player can \n\nplayer has 3 health \neach enemy spawn at random places \nenemies have different types (enemies can chase player, shoot bullets )\nthe enemy spawned will have its type(chaser , or bullet shooting ) at random \n\nthe enemy type can shoot will shoot 5 bullets after 1 second each and then die",
+  "genre": "arena_survival",
+  "semantic": {
+    "genre": "arena_survival",
+    "loop": "Deterministic fixture interpretation",
+    "control": "top_down",
+    "requirements": []
+  }
+}

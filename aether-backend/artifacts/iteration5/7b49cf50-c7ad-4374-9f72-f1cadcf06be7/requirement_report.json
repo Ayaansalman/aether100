@@ -1,0 +1,25 @@
+{
+  "overall": "PASS",
+  "requirements": [
+    {
+      "id": "quest_0",
+      "source": "Talk to the healer",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_1",
+      "source": "Find 3 magical herbs",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_2",
+      "source": "Return 3 herbs to the healer",
+      "constructed": true,
+      "status": "verified"
+    }
+  ],
+  "scope": "Validated planned quest coverage; browser replays each planned goal. Arbitrary prompt semantic coverage is not certified.",
+  "unsupported": []
+}

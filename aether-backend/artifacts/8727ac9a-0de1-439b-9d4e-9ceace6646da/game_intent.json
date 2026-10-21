@@ -1,0 +1,47 @@
+{
+  "original_prompt": "Create a frozen underground platformer with falling icicles every 1.5 seconds and a flashing light at the exit.",
+  "genre": "platformer",
+  "setting": "ice",
+  "requested_mechanics": [
+    {
+      "id": "ice_environment",
+      "source": "frozen",
+      "span": [
+        9,
+        15
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "ice_composition"
+    },
+    {
+      "id": "falling_icicles",
+      "source": "falling icicles",
+      "span": [
+        44,
+        59
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "falling_icicle_cycle"
+    },
+    {
+      "id": "exit_indicator",
+      "source": "flashing light",
+      "span": [
+        84,
+        98
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "exit_indicator_animation"
+    }
+  ],
+  "model_requests": [],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "fixture",
+    "model": null,
+    "live": false
+  }
+}

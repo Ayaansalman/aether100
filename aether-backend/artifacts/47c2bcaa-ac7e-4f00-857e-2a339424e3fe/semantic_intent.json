@@ -1,0 +1,45 @@
+{
+  "genre": "adventure",
+  "loop": "Explore the dark and ice map, complete quests, and survive the frozen environment within one single continuous area.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "adventure",
+      "meaning": "Top-down exploration and questing style",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "Player moves freely in 8 directions from a top-down perspective.",
+      "biomes": [],
+      "count": null,
+      "scope": "game"
+    },
+    {
+      "source": "DARK-and-ice",
+      "meaning": "Visual theme featuring dark tones and ice elements across frosty regions",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "Environment displays dark atmosphere, snow, and ice tiles.",
+      "biomes": [],
+      "count": null,
+      "scope": "game"
+    },
+    {
+      "source": "one map",
+      "meaning": "Entire game contained within a single continuous level or map without loading screens",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "All areas are accessible by walking across a single seamless map.",
+      "biomes": [],
+      "count": null,
+      "scope": "same_level"
+    }
+  ],
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true
+  }
+}

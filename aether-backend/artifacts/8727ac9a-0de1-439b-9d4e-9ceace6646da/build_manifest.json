@@ -1,0 +1,17 @@
+{
+  "runtime": "Phaser 3 Arcade",
+  "genre": "platformer",
+  "schema_version": "2.0",
+  "seed": 2599966387,
+  "game_url": "http://localhost:5173/studio/play/8727ac9a-0de1-439b-9d4e-9ceace6646da",
+  "capabilities": [
+    "ice_environment",
+    "falling_icicles",
+    "exit_indicator"
+  ],
+  "moving_platforms": false,
+  "level_count": 1,
+  "topology": "cavern",
+  "exit_style": "beacon",
+  "exit_indicator": "flash"
+}

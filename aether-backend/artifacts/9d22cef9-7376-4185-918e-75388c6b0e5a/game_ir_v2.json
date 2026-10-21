@@ -1,0 +1,752 @@
+{
+  "title": "The Verdant Passage",
+  "width": 2664,
+  "height": 900,
+  "spawn": {
+    "x": 90.0,
+    "y": 692.0
+  },
+  "objective": {
+    "type": "collect_and_exit",
+    "required": 11,
+    "total": 19
+  },
+  "platforms": [
+    {
+      "x": 0,
+      "y": 20,
+      "width": 8,
+      "kind": "journey",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "x": 10,
+      "y": 21,
+      "width": 5,
+      "kind": "meadow",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "x": 17,
+      "y": 21,
+      "width": 6,
+      "kind": "meadow",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "x": 25,
+      "y": 20,
+      "width": 8,
+      "kind": "ruins",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "x": 26,
+      "y": 18,
+      "width": 4,
+      "kind": "bridge",
+      "moving": false,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "x": 35,
+      "y": 21,
+      "width": 6,
+      "kind": "meadow",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "x": 43,
+      "y": 21,
+      "width": 6,
+      "kind": "meadow",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "x": 51,
+      "y": 20,
+      "width": 6,
+      "kind": "ruins",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "x": 52,
+      "y": 18,
+      "width": 4,
+      "kind": "bridge",
+      "moving": false,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "x": 59,
+      "y": 21,
+      "width": 5,
+      "kind": "meadow",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "x": 66,
+      "y": 21,
+      "width": 6,
+      "kind": "meadow",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    }
+  ],
+  "entities": [
+    {
+      "id": "L1_crystal_0",
+      "x": 414.0,
+      "y": 692.0,
+      "kind": "crystal",
+      "platform": 1,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_1",
+      "x": 486.0,
+      "y": 684.0,
+      "kind": "crystal",
+      "platform": 1,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_2",
+      "x": 666.0,
+      "y": 693.3333333333334,
+      "kind": "crystal",
+      "platform": 2,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_3",
+      "x": 738.0,
+      "y": 680.0,
+      "kind": "crystal",
+      "platform": 2,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_enemy_4",
+      "x": 698.4,
+      "y": 734.0,
+      "kind": "enemy",
+      "platform": 2,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_5",
+      "x": 954.0,
+      "y": 659.0,
+      "kind": "crystal",
+      "platform": 3,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_6",
+      "x": 1026.0,
+      "y": 649.0,
+      "kind": "crystal",
+      "platform": 3,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_7",
+      "x": 1098.0,
+      "y": 649.0,
+      "kind": "crystal",
+      "platform": 3,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_spikes_8",
+      "x": 1062.0,
+      "y": 710.0,
+      "kind": "spikes",
+      "platform": 3,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_9",
+      "x": 1008.0,
+      "y": 603.0,
+      "kind": "crystal",
+      "platform": 4,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_10",
+      "x": 1314.0,
+      "y": 693.3333333333334,
+      "kind": "crystal",
+      "platform": 5,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_11",
+      "x": 1386.0,
+      "y": 680.0,
+      "kind": "crystal",
+      "platform": 5,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_checkpoint_12",
+      "x": 1152.0,
+      "y": 690.0,
+      "kind": "checkpoint",
+      "platform": 3,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_13",
+      "x": 1602.0,
+      "y": 693.3333333333334,
+      "kind": "crystal",
+      "platform": 6,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_14",
+      "x": 1674.0,
+      "y": 680.0,
+      "kind": "crystal",
+      "platform": 6,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_enemy_15",
+      "x": 1634.3999999999999,
+      "y": 734.0,
+      "kind": "enemy",
+      "platform": 6,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_16",
+      "x": 1890.0,
+      "y": 657.3333333333334,
+      "kind": "crystal",
+      "platform": 7,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_17",
+      "x": 1962.0,
+      "y": 644.0,
+      "kind": "crystal",
+      "platform": 7,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_spikes_18",
+      "x": 1962.0,
+      "y": 710.0,
+      "kind": "spikes",
+      "platform": 7,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_19",
+      "x": 1944.0,
+      "y": 603.0,
+      "kind": "crystal",
+      "platform": 8,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_20",
+      "x": 2178.0,
+      "y": 692.0,
+      "kind": "crystal",
+      "platform": 9,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_21",
+      "x": 2250.0,
+      "y": 684.0,
+      "kind": "crystal",
+      "platform": 9,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_22",
+      "x": 2430.0,
+      "y": 693.3333333333334,
+      "kind": "crystal",
+      "platform": 10,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_crystal_23",
+      "x": 2502.0,
+      "y": 680.0,
+      "kind": "crystal",
+      "platform": 10,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_enemy_24",
+      "x": 2462.4,
+      "y": 734.0,
+      "kind": "enemy",
+      "platform": 10,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_exit_25",
+      "x": 2556.0,
+      "y": 720.0,
+      "kind": "exit",
+      "platform": 10,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_trigger_0",
+      "x": 399.59999999999997,
+      "y": 732.0,
+      "kind": "switch",
+      "platform": 1,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "id": "L1_door_0",
+      "x": 1134.0,
+      "y": 630.0,
+      "kind": "door",
+      "platform": 3,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    }
+  ],
+  "camera_mode": "follow",
+  "theme": "forest",
+  "slippery": false,
+  "exit_style": "gate",
+  "exit_indicator": "none",
+  "collectible": "crystals",
+  "difficulty": "balanced",
+  "briefing": "",
+  "topology": "journey",
+  "goals": [
+    {
+      "kind": "activate",
+      "count": 0,
+      "seconds": 30,
+      "enemy_behavior": null,
+      "id": "L1_goal_0",
+      "targets": [
+        "L1_trigger_0"
+      ]
+    },
+    {
+      "kind": "unlock",
+      "count": 0,
+      "seconds": 30,
+      "enemy_behavior": null,
+      "id": "L1_goal_1",
+      "targets": [
+        "L1_door_0"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "sources": [
+        "L1_trigger_0"
+      ],
+      "target": "L1_door_0",
+      "condition": "all",
+      "action": "open_door"
+    }
+  ],
+  "player_attack": "stomp",
+  "schema_version": "2.0",
+  "genre": "platformer",
+  "seed": 1180067252,
+  "tile_size": 36,
+  "player": {
+    "speed": 250,
+    "jump": 490,
+    "gravity": 1100,
+    "health": 3,
+    "abilities": []
+  },
+  "levels": [],
+  "campaign_goals": [],
+  "requirements": [
+    {
+      "id": "switches",
+      "source": "switch",
+      "span": [
+        230,
+        236
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "switch_door",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "switches",
+        "qa": "switch_door"
+      }
+    }
+  ],
+  "asset_pack": "kenney_pixel_platformer"
+}

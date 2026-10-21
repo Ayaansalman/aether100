@@ -1,0 +1,5 @@
+{
+  "original_prompt": "make one on one duel boss fight \nboss can shoot projectiles and has 10 health \n\nthe player can only attack the the enemy by jumping on top of the boss \nplayer has 3 health but one bullet hit cost 3 health on player",
+  "requirements": [],
+  "scope": "Explicit phrases; model interpretation follows. Unrecognized language is not certified."
+}

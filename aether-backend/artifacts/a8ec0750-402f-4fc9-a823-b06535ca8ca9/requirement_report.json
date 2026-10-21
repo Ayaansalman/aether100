@@ -1,0 +1,25 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "unsupported",
+      "source": "endless runner mechanics",
+      "supported": false,
+      "status": "unsupported",
+      "verified": false
+    },
+    {
+      "id": "unsupported",
+      "source": "True 3-lane endless runner genre is not directly supported by the 2D platformer engine, adapted as an industrial platformer.",
+      "supported": false,
+      "status": "unsupported",
+      "verified": false
+    }
+  ],
+  "changes": [],
+  "unsupported": [
+    "endless runner mechanics",
+    "True 3-lane endless runner genre is not directly supported by the 2D platformer engine, adapted as an industrial platformer."
+  ],
+  "overall": "WARN"
+}

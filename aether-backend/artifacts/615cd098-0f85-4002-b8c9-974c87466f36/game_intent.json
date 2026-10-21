@@ -1,0 +1,21 @@
+{
+  "original_prompt": "Create a fast-paced endless 2D runner in a neon cyberpunk city. My character should automatically run forward while I jump over spikes, gaps, and laser obstacles. Make the course become gradually faster and more challenging. Track my distance, and let me instantly restart after crashing.",
+  "genre": "platformer",
+  "setting": "forest",
+  "gameplay": {
+    "objectives": [],
+    "campaign_objectives": [],
+    "interactions": [],
+    "player_attack": "stomp"
+  },
+  "level_count": 1,
+  "progression": [],
+  "requested_mechanics": [],
+  "model_requests": [],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "fixture",
+    "model": null,
+    "live": false
+  }
+}

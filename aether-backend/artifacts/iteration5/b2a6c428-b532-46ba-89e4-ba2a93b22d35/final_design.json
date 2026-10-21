@@ -1,0 +1,110 @@
+{
+  "genre": "adventure",
+  "title": "The Woodland Remedy",
+  "premise": "Create a cozy top-down woodland village adventure, talk to villagers, find three magical herbs and return them to a healer. Peaceful, no combat.",
+  "theme": "woodland",
+  "art_style": "auto",
+  "areas": [
+    {
+      "name": "Woodland Village",
+      "environment": "village"
+    }
+  ],
+  "actors": [
+    {
+      "id": "guide",
+      "kind": "npc",
+      "name": "Mira the Healer",
+      "area": 0,
+      "role": "healer",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome! I need your help.",
+          "Follow the objective above to help our settlement."
+        ],
+        "active": [
+          "The objective above marks what we need next."
+        ],
+        "completed": [
+          "You brought everything back. Thank you, traveler!"
+        ]
+      }
+    },
+    {
+      "id": "villager",
+      "kind": "npc",
+      "name": "Jun the Gardener",
+      "area": 0,
+      "role": "villager",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "The paths lead to every corner of our home."
+        ],
+        "active": [
+          "Try exploring beyond the houses."
+        ],
+        "completed": [
+          "Our village feels brighter today."
+        ]
+      }
+    },
+    {
+      "id": "herbs",
+      "kind": "item",
+      "name": "Magical Herb",
+      "area": 0,
+      "role": "",
+      "item": "herb",
+      "quantity": 3,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "talk",
+      "target": "guide",
+      "count": 1,
+      "text": "Talk to the healer",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "herbs",
+      "count": 3,
+      "text": "Find 3 magical herbs",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "deliver",
+      "target": "guide",
+      "count": 3,
+      "text": "Return 3 herbs to the healer",
+      "item": "herb",
+      "delivery_items": {}
+    }
+  ],
+  "combat": false,
+  "unsupported": []
+}

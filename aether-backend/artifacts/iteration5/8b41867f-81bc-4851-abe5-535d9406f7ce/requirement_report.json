@@ -1,0 +1,43 @@
+{
+  "overall": "UNVERIFIED",
+  "requirements": [
+    {
+      "id": "quest_0",
+      "source": "Defeat the patrolling guardian",
+      "constructed": true,
+      "status": "constructed_unverified"
+    },
+    {
+      "id": "quest_1",
+      "source": "Defeat the stalking monster",
+      "constructed": true,
+      "status": "constructed_unverified"
+    },
+    {
+      "id": "quest_2",
+      "source": "Find the ancient key",
+      "constructed": true,
+      "status": "constructed_unverified"
+    },
+    {
+      "id": "quest_3",
+      "source": "Activate the magical switch",
+      "constructed": true,
+      "status": "constructed_unverified"
+    },
+    {
+      "id": "quest_4",
+      "source": "Unlock the ancient passage",
+      "constructed": true,
+      "status": "constructed_unverified"
+    },
+    {
+      "id": "quest_5",
+      "source": "Open the treasure in the final chamber",
+      "constructed": true,
+      "status": "constructed_unverified"
+    }
+  ],
+  "scope": "Validated planned quest coverage; browser replays each planned goal. Arbitrary prompt semantic coverage is not certified.",
+  "unsupported": []
+}

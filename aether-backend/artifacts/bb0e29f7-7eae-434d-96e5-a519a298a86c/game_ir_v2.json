@@ -1,0 +1,241 @@
+{
+  "schema_version": "2.0",
+  "genre": "platformer",
+  "title": "Aether Flap",
+  "theme": "twilight",
+  "seed": 377048730,
+  "tile_size": 36,
+  "width": 2232,
+  "height": 684,
+  "spawn": {
+    "x": 90.0,
+    "y": 476.0
+  },
+  "player": {
+    "speed": 250,
+    "jump": 490,
+    "gravity": 1100,
+    "health": 3,
+    "abilities": [
+      "double_jump",
+      "dash"
+    ]
+  },
+  "objective": {
+    "type": "reach_exit",
+    "required": 0,
+    "total": 16
+  },
+  "platforms": [
+    {
+      "x": 0,
+      "y": 14,
+      "width": 8,
+      "kind": "meadow",
+      "moving": false
+    },
+    {
+      "x": 10,
+      "y": 14,
+      "width": 7,
+      "kind": "meadow",
+      "moving": false
+    },
+    {
+      "x": 11,
+      "y": 11,
+      "width": 4,
+      "kind": "meadow",
+      "moving": true
+    },
+    {
+      "x": 20,
+      "y": 12,
+      "width": 8,
+      "kind": "ascent",
+      "moving": false
+    },
+    {
+      "x": 31,
+      "y": 11,
+      "width": 10,
+      "kind": "gauntlet",
+      "moving": false
+    },
+    {
+      "x": 32,
+      "y": 8,
+      "width": 4,
+      "kind": "gauntlet",
+      "moving": true
+    },
+    {
+      "x": 43,
+      "y": 9,
+      "width": 6,
+      "kind": "ascent",
+      "moving": false
+    },
+    {
+      "x": 51,
+      "y": 9,
+      "width": 9,
+      "kind": "ruins",
+      "moving": false
+    },
+    {
+      "x": 52,
+      "y": 6,
+      "width": 4,
+      "kind": "ruins",
+      "moving": true
+    }
+  ],
+  "entities": [
+    {
+      "x": 414.0,
+      "y": 440.0,
+      "kind": "crystal",
+      "platform": 1
+    },
+    {
+      "x": 486.0,
+      "y": 440.0,
+      "kind": "crystal",
+      "platform": 1
+    },
+    {
+      "x": 558.0,
+      "y": 440.0,
+      "kind": "crystal",
+      "platform": 1
+    },
+    {
+      "x": 774.0,
+      "y": 368.0,
+      "kind": "crystal",
+      "platform": 3
+    },
+    {
+      "x": 846.0,
+      "y": 368.0,
+      "kind": "crystal",
+      "platform": 3
+    },
+    {
+      "x": 918.0,
+      "y": 368.0,
+      "kind": "crystal",
+      "platform": 3
+    },
+    {
+      "x": 954.0,
+      "y": 410.0,
+      "kind": "enemy",
+      "platform": 3
+    },
+    {
+      "x": 882.0,
+      "y": 422.0,
+      "kind": "spikes",
+      "platform": 3
+    },
+    {
+      "x": 748.8000000000001,
+      "y": 402.0,
+      "kind": "checkpoint",
+      "platform": 3
+    },
+    {
+      "x": 1170.0,
+      "y": 332.0,
+      "kind": "crystal",
+      "platform": 4
+    },
+    {
+      "x": 1242.0,
+      "y": 332.0,
+      "kind": "crystal",
+      "platform": 4
+    },
+    {
+      "x": 1314.0,
+      "y": 332.0,
+      "kind": "crystal",
+      "platform": 4
+    },
+    {
+      "x": 1386.0,
+      "y": 332.0,
+      "kind": "crystal",
+      "platform": 4
+    },
+    {
+      "x": 1422.0,
+      "y": 374.0,
+      "kind": "enemy",
+      "platform": 4
+    },
+    {
+      "x": 1314.0,
+      "y": 386.0,
+      "kind": "spikes",
+      "platform": 4
+    },
+    {
+      "x": 1602.0,
+      "y": 260.0,
+      "kind": "crystal",
+      "platform": 6
+    },
+    {
+      "x": 1674.0,
+      "y": 260.0,
+      "kind": "crystal",
+      "platform": 6
+    },
+    {
+      "x": 1710.0,
+      "y": 302.0,
+      "kind": "enemy",
+      "platform": 6
+    },
+    {
+      "x": 1674.0,
+      "y": 314.0,
+      "kind": "spikes",
+      "platform": 6
+    },
+    {
+      "x": 1890.0,
+      "y": 260.0,
+      "kind": "crystal",
+      "platform": 7
+    },
+    {
+      "x": 1962.0,
+      "y": 260.0,
+      "kind": "crystal",
+      "platform": 7
+    },
+    {
+      "x": 2034.0,
+      "y": 260.0,
+      "kind": "crystal",
+      "platform": 7
+    },
+    {
+      "x": 2106.0,
+      "y": 260.0,
+      "kind": "crystal",
+      "platform": 7
+    },
+    {
+      "x": 2124.0,
+      "y": 288.0,
+      "kind": "exit",
+      "platform": 7
+    }
+  ],
+  "asset_pack": "kenney_pixel_platformer"
+}

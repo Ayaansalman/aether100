@@ -1,0 +1,62 @@
+{
+  "title": "Tower of the Sky",
+  "premise": "Ascend a perilous industrial tower using precision jumping, double jumps, and moving platforms to reach the very top.",
+  "genre": "platformer",
+  "theme": "industrial",
+  "difficulty": "challenging",
+  "objective": "reach_exit",
+  "abilities": [
+    "double_jump"
+  ],
+  "checkpoints": true,
+  "moving_platforms": true,
+  "sections": [
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": true,
+      "hazards": false
+    },
+    {
+      "kind": "ascent",
+      "length": 8,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true
+    },
+    {
+      "kind": "ascent",
+      "length": 8,
+      "elevation": 2,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true
+    },
+    {
+      "kind": "ascent",
+      "length": 10,
+      "elevation": 2,
+      "gap": 3,
+      "enemies": true,
+      "hazards": true
+    },
+    {
+      "kind": "gauntlet",
+      "length": 8,
+      "elevation": 1,
+      "gap": 3,
+      "enemies": true,
+      "hazards": true
+    }
+  ],
+  "unsupported": [
+    "dash"
+  ],
+  "design_notes": [
+    "Focus on vertical progression with challenging gaps and moving platforms.",
+    "Utilize industrial theme for machinery and spike hazards."
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "original_prompt": "Create an industrial platformer with robotic enemies, moving platforms, dangerous machinery, and checkpoints across multiple stages.",
+  "genre": "platformer",
+  "setting": "industrial",
+  "requested_mechanics": [
+    {
+      "id": "factory_environment",
+      "source": "industrial",
+      "span": [
+        10,
+        20
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "environment_composition"
+    },
+    {
+      "id": "robots",
+      "source": "robotic enemies",
+      "span": [
+        37,
+        52
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_behaviors"
+    },
+    {
+      "id": "moving_platforms",
+      "source": "moving platforms",
+      "span": [
+        54,
+        70
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "moving_platform_motion"
+    },
+    {
+      "id": "timed_hazards",
+      "source": "dangerous machinery",
+      "span": [
+        72,
+        91
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "timed_hazard_cycle"
+    },
+    {
+      "id": "checkpoints",
+      "source": "checkpoints",
+      "span": [
+        97,
+        108
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "checkpoint_respawn"
+    },
+    {
+      "id": "multiple_levels",
+      "source": "multiple stages",
+      "span": [
+        116,
+        131
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "level_transitions"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "fixture",
+    "model": null,
+    "live": false
+  }
+}

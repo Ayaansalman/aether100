@@ -1,0 +1,205 @@
+{
+  "genre": "adventure",
+  "title": "The Sealed Depths",
+  "premise": "Create a dark top-down dungeon adventure where I explore ancient ruins, fight monsters, collect a key, activate a magical switch, and unlock the final chamber containing a treasure.",
+  "theme": "dark",
+  "areas": [
+    {
+      "name": "Ancient Ruins",
+      "environment": "dungeon"
+    },
+    {
+      "name": "Treasure Chamber",
+      "environment": "dungeon"
+    }
+  ],
+  "actors": [
+    {
+      "id": "guardian",
+      "kind": "enemy",
+      "name": "Ruins Guardian",
+      "area": 0,
+      "role": "",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "patrol",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "stalker",
+      "kind": "enemy",
+      "name": "Cave Stalker",
+      "area": 0,
+      "role": "",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "relic",
+      "kind": "item",
+      "name": "Ancient Key",
+      "area": 0,
+      "role": "",
+      "item": "key",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "rune",
+      "kind": "switch",
+      "name": "Runic Switch",
+      "area": 0,
+      "role": "",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "seal",
+      "kind": "door",
+      "name": "Ancient Seal",
+      "area": 0,
+      "role": "",
+      "item": "",
+      "quantity": 1,
+      "requires": [
+        "key",
+        "rune"
+      ],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "treasure",
+      "kind": "treasure",
+      "name": "Ancient Treasure",
+      "area": 1,
+      "role": "",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "defeat",
+      "target": "guardian",
+      "count": 1,
+      "text": "Defeat the patrolling guardian",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "defeat",
+      "target": "stalker",
+      "count": 1,
+      "text": "Defeat the stalking monster",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "relic",
+      "count": 1,
+      "text": "Find the ancient key",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "activate",
+      "target": "rune",
+      "count": 1,
+      "text": "Activate the magical switch",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "unlock",
+      "target": "seal",
+      "count": 1,
+      "text": "Unlock the ancient passage",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "treasure",
+      "count": 1,
+      "text": "Open the treasure in the final chamber",
+      "item": "",
+      "delivery_items": {}
+    }
+  ],
+  "combat": true,
+  "unsupported": []
+}

@@ -1,0 +1,43 @@
+{
+  "overall": "PASS",
+  "requirements": [
+    {
+      "id": "quest_0",
+      "source": "Defeat the shadow goblin guarding the dark crypts.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_1",
+      "source": "Find the crypt key hidden in the ruins.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_2",
+      "source": "Unlock the sealed gate using the crypt key.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_3",
+      "source": "Discover Ancient Ruin Shrine",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_4",
+      "source": "Activate the magical switch to power down the vault barrier.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_5",
+      "source": "Unlock the vault door leading to the final chamber.",
+      "constructed": true,
+      "status": "verified"
+    }
+  ],
+  "scope": "Validated planned quest coverage; browser replays each planned goal. Arbitrary prompt semantic coverage is not certified.",
+  "unsupported": []
+}

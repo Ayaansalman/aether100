@@ -1,0 +1,58 @@
+{
+  "seed": 7,
+  "areas": [
+    {
+      "name": "Enchanted Woodlands and Icy Ruins",
+      "method": "settlement and woodland zones",
+      "zones": [
+        {
+          "name": "Trailhead",
+          "x": 13,
+          "y": 17
+        },
+        {
+          "name": "Herbalist clearing",
+          "x": 36,
+          "y": 9
+        },
+        {
+          "name": "Deepwood grove",
+          "x": 38,
+          "y": 24
+        },
+        {
+          "name": "Frozen Lake",
+          "x": 23,
+          "y": 12
+        },
+        {
+          "name": "Icy Ruins",
+          "x": 39,
+          "y": 8
+        }
+      ],
+      "buildings": 0,
+      "trees": 59,
+      "relationships": [
+        {
+          "actor": "villager",
+          "role": "npc",
+          "location": {
+            "x": 24,
+            "y": 23
+          },
+          "requires": []
+        },
+        {
+          "actor": "magical_crystal",
+          "role": "item",
+          "location": {
+            "x": 39,
+            "y": 15
+          },
+          "requires": []
+        }
+      ]
+    }
+  ]
+}

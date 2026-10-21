@@ -1,0 +1,62 @@
+{
+  "title": "Aether Flap",
+  "premise": "A bird-themed side-scrolling journey through twilight skies, navigating obstacles using jump and dash mechanics.",
+  "genre": "platformer",
+  "theme": "twilight",
+  "difficulty": "challenging",
+  "objective": "reach_exit",
+  "abilities": [
+    "double_jump",
+    "dash"
+  ],
+  "checkpoints": true,
+  "moving_platforms": true,
+  "sections": [
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false
+    },
+    {
+      "kind": "ascent",
+      "length": 8,
+      "elevation": 2,
+      "gap": 3,
+      "enemies": true,
+      "hazards": true
+    },
+    {
+      "kind": "gauntlet",
+      "length": 10,
+      "elevation": 1,
+      "gap": 3,
+      "enemies": true,
+      "hazards": true
+    },
+    {
+      "kind": "ascent",
+      "length": 6,
+      "elevation": 2,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true
+    },
+    {
+      "kind": "ruins",
+      "length": 8,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false
+    }
+  ],
+  "unsupported": [
+    "flappy bird vertical tapping flight physics"
+  ],
+  "design_notes": [
+    "Flappy bird genre cannot be natively simulated as a 2D side-scrolling platformer with continuous vertical flight, so we adapted the vertical navigation challenge into an ascent-focused platformer using double jump and dash."
+  ]
+}

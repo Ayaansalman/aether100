@@ -1,0 +1,8 @@
+{"ts": "2026-10-20T15:39:51.163013+00:00", "game_id": "d51ab201-b3d7-4430-8350-81ccb730b75b", "event": "PLANNING_START", "payload": {"prompt": "a pirate captain collecting gold treasure chests while rival skeleton ships pursue"}}
+{"ts": "2026-10-20T15:39:51.210986+00:00", "game_id": "d51ab201-b3d7-4430-8350-81ccb730b75b", "event": "PLANNING_SUCCESS", "payload": {"title": "Fake Game 3", "limitations": []}}
+{"ts": "2026-10-20T15:39:51.251012+00:00", "game_id": "d51ab201-b3d7-4430-8350-81ccb730b75b", "event": "VALIDATING_START", "payload": {}}
+{"ts": "2026-10-20T15:39:51.271075+00:00", "game_id": "d51ab201-b3d7-4430-8350-81ccb730b75b", "event": "VALIDATING_SUCCESS", "payload": {"valid": true}}
+{"ts": "2026-10-20T15:39:51.336261+00:00", "game_id": "d51ab201-b3d7-4430-8350-81ccb730b75b", "event": "BUILDING_START", "payload": {}}
+{"ts": "2026-10-20T15:39:51.400444+00:00", "game_id": "d51ab201-b3d7-4430-8350-81ccb730b75b", "event": "BUILDING_SUCCESS", "payload": {"game_url": "http://localhost:5173/play/d51ab201-b3d7-4430-8350-81ccb730b75b"}}
+{"ts": "2026-10-20T15:39:51.439976+00:00", "game_id": "d51ab201-b3d7-4430-8350-81ccb730b75b", "event": "TESTING_START", "payload": {"attempt": 1}}
+{"ts": "2026-10-20T15:39:51.510001+00:00", "game_id": "d51ab201-b3d7-4430-8350-81ccb730b75b", "event": "COMPLETED", "payload": {"status": "READY", "qa_summary": {"passed": 5, "failed": 0, "critical_failed": []}, "attempt": 1}}

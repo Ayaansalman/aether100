@@ -1,0 +1,111 @@
+{
+  "seed": 1180067252,
+  "areas": [
+    {
+      "name": "Dual Sanctuary Ruins",
+      "method": "connected room graph",
+      "zones": [
+        {
+          "name": "Entrance hall",
+          "x": 8,
+          "y": 23
+        },
+        {
+          "name": "Guard chamber",
+          "x": 8,
+          "y": 8
+        },
+        {
+          "name": "Forgotten archive",
+          "x": 24,
+          "y": 9
+        },
+        {
+          "name": "Reliquary approach",
+          "x": 23,
+          "y": 23
+        },
+        {
+          "name": "Sealed sanctum",
+          "x": 39,
+          "y": 23
+        },
+        {
+          "name": "Dark Crypt",
+          "x": 35,
+          "y": 4
+        }
+      ],
+      "buildings": 0,
+      "trees": 0,
+      "relationships": [
+        {
+          "actor": "guardian_elena",
+          "role": "npc",
+          "location": {
+            "x": 13,
+            "y": 12
+          },
+          "requires": []
+        },
+        {
+          "actor": "ruin_slime",
+          "role": "enemy",
+          "location": {
+            "x": 34,
+            "y": 19
+          },
+          "requires": []
+        },
+        {
+          "actor": "ruin_bat",
+          "role": "enemy",
+          "location": {
+            "x": 37,
+            "y": 19
+          },
+          "requires": []
+        },
+        {
+          "actor": "ancient_key",
+          "role": "item",
+          "location": {
+            "x": 35,
+            "y": 21
+          },
+          "requires": []
+        },
+        {
+          "actor": "magical_switch",
+          "role": "switch",
+          "location": {
+            "x": 9,
+            "y": 15
+          },
+          "requires": []
+        },
+        {
+          "actor": "chamber_door",
+          "role": "door",
+          "location": {
+            "x": 31,
+            "y": 23
+          },
+          "requires": [
+            "ancient_key",
+            "magical_switch"
+          ]
+        },
+        {
+          "actor": "ultimate_treasure",
+          "role": "treasure",
+          "location": {
+            "x": 37,
+            "y": 22
+          },
+          "requires": []
+        }
+      ]
+    }
+  ]
+}

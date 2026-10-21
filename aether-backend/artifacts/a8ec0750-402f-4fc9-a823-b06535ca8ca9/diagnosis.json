@@ -1,0 +1,10 @@
+{
+  "failures": [
+    {
+      "check": "horizontal_movement",
+      "subsystem": "gameplay",
+      "action": "Needs developer; no arbitrary code or balancing patch applied"
+    }
+  ],
+  "repairs_applied": 0
+}

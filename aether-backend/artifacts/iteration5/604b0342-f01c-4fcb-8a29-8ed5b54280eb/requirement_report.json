@@ -1,0 +1,43 @@
+{
+  "overall": "PASS",
+  "requirements": [
+    {
+      "id": "quest_0",
+      "source": "Defeat the frost goblin guarding the crypts.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_1",
+      "source": "Collect the vault key hidden within the frost ruins.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_2",
+      "source": "Activate the magical switch to power the mechanism.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_3",
+      "source": "Unlock the sealed vault door using the key and activated switch.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_4",
+      "source": "Defeat the ice wraith protecting the inner sanctum.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_5",
+      "source": "Claim the ancient relic from the final chamber.",
+      "constructed": true,
+      "status": "verified"
+    }
+  ],
+  "scope": "Validated planned quest coverage; browser replays each planned goal. Arbitrary prompt semantic coverage is not certified.",
+  "unsupported": []
+}

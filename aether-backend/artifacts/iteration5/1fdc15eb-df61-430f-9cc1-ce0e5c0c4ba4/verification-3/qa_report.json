@@ -1,0 +1,1743 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "genre_assets_gravity",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "snapshot": {
+          "ready": true,
+          "generation": 1,
+          "genre": "adventure",
+          "area": 0,
+          "x": 112,
+          "y": 464,
+          "vx": 0,
+          "vy": 0,
+          "gravity": 0,
+          "inventory": {},
+          "quests": [
+            "ACTIVE",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED"
+          ],
+          "objective": "Speak with Eldrin the hermit to learn of the dungeon's perils.",
+          "health": 5,
+          "won": false,
+          "lost": false,
+          "dialogue": [],
+          "unlocked": [],
+          "activated": [],
+          "actors": [
+            {
+              "id": "hermit",
+              "kind": "npc",
+              "x": 816,
+              "y": 240,
+              "health": 2,
+              "body": {
+                "x": 806,
+                "y": 231,
+                "width": 18,
+                "height": 18,
+                "enabled": true
+              }
+            },
+            {
+              "id": "shadow_fiend",
+              "kind": "enemy",
+              "x": 400,
+              "y": 368,
+              "health": 2,
+              "body": {
+                "x": 390,
+                "y": 358,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            },
+            {
+              "id": "dungeon_key",
+              "kind": "item",
+              "x": 304,
+              "y": 240,
+              "health": 2,
+              "body": {
+                "x": 292,
+                "y": 232,
+                "width": 24,
+                "height": 16,
+                "enabled": true
+              }
+            },
+            {
+              "id": "portal_landmark",
+              "kind": "landmark",
+              "x": 848,
+              "y": 688,
+              "health": 2,
+              "body": {
+                "x": 832,
+                "y": 672,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            }
+          ],
+          "assetPack": "ninja_adventure",
+          "playerTexture": "ninja_ninjablue",
+          "playerFrame": 0,
+          "animation": "ninja_ninjablue:down:idle",
+          "selectedAssets": [
+            "ninja_chest",
+            "ninja_gem",
+            "ninja_hearts",
+            "ninja_herb",
+            "ninja_key",
+            "ninja_ninjablue",
+            "ninja_oldman",
+            "ninja_projectile",
+            "ninja_smoke",
+            "ninja_spirit",
+            "ninja_terrain"
+          ],
+          "missingAssets": []
+        },
+        "asset_http_failures": []
+      }
+    },
+    {
+      "id": "top_down_horizontal_movement",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "before": 112,
+        "after": 140.4166666666666
+      }
+    },
+    {
+      "id": "top_down_vertical_movement",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "before_y": 208,
+        "after_y": 184.74999999999991
+      }
+    },
+    {
+      "id": "registered_animation_frames",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "observed_frames": [
+          7,
+          11,
+          15,
+          15,
+          7,
+          11,
+          15
+        ],
+        "asset": "ninja_ninjablue"
+      }
+    },
+    {
+      "id": "directional_art_and_pack",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "directions": [
+          "ninja_ninjablue:left:idle",
+          "ninja_ninjablue:up:idle",
+          "ninja_ninjablue:down:idle"
+        ],
+        "selected_assets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ]
+      }
+    },
+    {
+      "id": "environment_collision",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "adjacent_wall": [
+          6,
+          5,
+          -1,
+          0,
+          "ArrowLeft"
+        ],
+        "after": [
+          202,
+          176
+        ]
+      }
+    },
+    {
+      "id": "enemy_movement",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "before": {
+          "id": "shadow_fiend",
+          "kind": "enemy",
+          "x": 400,
+          "y": 368,
+          "health": 2,
+          "body": {
+            "x": 390,
+            "y": 358,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        "after": {
+          "id": "shadow_fiend",
+          "kind": "enemy",
+          "x": 372.49999999999943,
+          "y": 368,
+          "health": 2,
+          "body": {
+            "x": 362.49999999999943,
+            "y": 358,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        }
+      }
+    },
+    {
+      "id": "combat_health_loss",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 372.49999999999943,
+        "y": 368,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Speak with Eldrin the hermit to learn of the dungeon's perils.",
+        "health": 0,
+        "won": false,
+        "lost": true,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "hermit",
+            "kind": "npc",
+            "x": 816,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 806,
+              "y": 231,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "shadow_fiend",
+            "kind": "enemy",
+            "x": 372.49999999999943,
+            "y": 368,
+            "health": 2,
+            "body": {
+              "x": 362.49999999999943,
+              "y": 358,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "dungeon_key",
+            "kind": "item",
+            "x": 304,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 292,
+              "y": 232,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "portal_landmark",
+            "kind": "landmark",
+            "x": 848,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 832,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "restart_after_loss",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 112,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Speak with Eldrin the hermit to learn of the dungeon's perils.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "hermit",
+            "kind": "npc",
+            "x": 816,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 806,
+              "y": 231,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "shadow_fiend",
+            "kind": "enemy",
+            "x": 400,
+            "y": 368,
+            "health": 2,
+            "body": {
+              "x": 390,
+              "y": 358,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "dungeon_key",
+            "kind": "item",
+            "x": 304,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 292,
+              "y": 232,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "portal_landmark",
+            "kind": "landmark",
+            "x": 848,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 832,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "dialogue_0",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": [
+        "Eldrin\nBeware the shadows in these ruins, traveler.",
+        "Seek the key and activate the switch if you wish to proceed."
+      ]
+    },
+    {
+      "id": "quest_0_talk",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 783,
+        "y": 240,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Defeat the Shadow Fiend guarding the outer ruins.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "hermit",
+            "kind": "npc",
+            "x": 816,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 806,
+              "y": 231,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "shadow_fiend",
+            "kind": "enemy",
+            "x": 400,
+            "y": 368,
+            "health": 2,
+            "body": {
+              "x": 390,
+              "y": 358,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "dungeon_key",
+            "kind": "item",
+            "x": 304,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 292,
+              "y": 232,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "portal_landmark",
+            "kind": "landmark",
+            "x": 848,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 832,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "combat_shadow_fiend",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 298.2499999999989,
+        "y": 368,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Collect the Ancient Key from the ruins floor.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "hermit",
+            "kind": "npc",
+            "x": 816,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 806,
+              "y": 231,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "dungeon_key",
+            "kind": "item",
+            "x": 304,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 292,
+              "y": 232,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "portal_landmark",
+            "kind": "landmark",
+            "x": 848,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 832,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_1_defeat",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 298.2499999999989,
+        "y": 368,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Collect the Ancient Key from the ruins floor.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "hermit",
+            "kind": "npc",
+            "x": 816,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 806,
+              "y": 231,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "dungeon_key",
+            "kind": "item",
+            "x": 304,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 292,
+              "y": 232,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "portal_landmark",
+            "kind": "landmark",
+            "x": 848,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 832,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "inventory_2",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "dungeon_key": 1
+      }
+    },
+    {
+      "id": "quest_2_collect",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 304,
+        "y": 240,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "dungeon_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Explore the Sanctuary Gate to enter the Inner Sanctuary.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "hermit",
+            "kind": "npc",
+            "x": 816,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 806,
+              "y": 231,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "portal_landmark",
+            "kind": "landmark",
+            "x": 848,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 832,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_3_explore",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 815,
+        "y": 688,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "dungeon_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Activate the Runed Switch in the inner chamber.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "hermit",
+            "kind": "npc",
+            "x": 816,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 806,
+              "y": 231,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "portal_landmark",
+            "kind": "landmark",
+            "x": 848,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 832,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "area_transition",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 112,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "dungeon_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Activate the Runed Switch in the inner chamber.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "magic_switch",
+            "kind": "switch",
+            "x": 112,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 96,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "inner_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "golden_chalice",
+            "kind": "treasure",
+            "x": 976,
+            "y": 144,
+            "health": 2,
+            "body": {
+              "x": 960,
+              "y": 128,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_4_activate",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 79,
+        "y": 688,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "dungeon_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED"
+        ],
+        "objective": "Unlock the Vault Door using the key and activated switch.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [
+          "magic_switch"
+        ],
+        "actors": [
+          {
+            "id": "magic_switch",
+            "kind": "switch",
+            "x": 112,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 96,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "inner_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "golden_chalice",
+            "kind": "treasure",
+            "x": 976,
+            "y": 144,
+            "health": 2,
+            "body": {
+              "x": 960,
+              "y": 128,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "sealed_passage_collision",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 600,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "dungeon_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED"
+        ],
+        "objective": "Unlock the Vault Door using the key and activated switch.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [
+          "magic_switch"
+        ],
+        "actors": [
+          {
+            "id": "magic_switch",
+            "kind": "switch",
+            "x": 112,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 96,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "inner_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "golden_chalice",
+            "kind": "treasure",
+            "x": 976,
+            "y": 144,
+            "health": 2,
+            "body": {
+              "x": 960,
+              "y": 128,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "unlocked_passage_traversal",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 681.416666666668,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "dungeon_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE"
+        ],
+        "objective": "Claim the Golden Chalice from the final chamber.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "inner_door"
+        ],
+        "activated": [
+          "magic_switch"
+        ],
+        "actors": [
+          {
+            "id": "magic_switch",
+            "kind": "switch",
+            "x": 112,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 96,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "inner_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": false
+            }
+          },
+          {
+            "id": "golden_chalice",
+            "kind": "treasure",
+            "x": 976,
+            "y": 144,
+            "health": 2,
+            "body": {
+              "x": 960,
+              "y": 128,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_5_unlock",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 681.416666666668,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "dungeon_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE"
+        ],
+        "objective": "Claim the Golden Chalice from the final chamber.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "inner_door"
+        ],
+        "activated": [
+          "magic_switch"
+        ],
+        "actors": [
+          {
+            "id": "magic_switch",
+            "kind": "switch",
+            "x": 112,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 96,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "inner_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": false
+            }
+          },
+          {
+            "id": "golden_chalice",
+            "kind": "treasure",
+            "x": 976,
+            "y": 144,
+            "health": 2,
+            "body": {
+              "x": 960,
+              "y": 128,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_6_collect",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 943,
+        "y": 144,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "dungeon_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED"
+        ],
+        "objective": "All quests complete \u2014 use the glowing exit.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "inner_door"
+        ],
+        "activated": [
+          "magic_switch"
+        ],
+        "actors": [
+          {
+            "id": "magic_switch",
+            "kind": "switch",
+            "x": 112,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 96,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "inner_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": false
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "adventure_completion",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 976,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "dungeon_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED"
+        ],
+        "objective": "All quests complete \u2014 use the glowing exit.",
+        "health": 4,
+        "won": true,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "inner_door"
+        ],
+        "activated": [
+          "magic_switch"
+        ],
+        "actors": [
+          {
+            "id": "magic_switch",
+            "kind": "switch",
+            "x": 112,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 96,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "inner_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": false
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "whole_game_restart",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 5,
+        "genre": "adventure",
+        "area": 0,
+        "x": 112,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Speak with Eldrin the hermit to learn of the dungeon's perils.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "hermit",
+            "kind": "npc",
+            "x": 816,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 806,
+              "y": 231,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "shadow_fiend",
+            "kind": "enemy",
+            "x": 400,
+            "y": 368,
+            "health": 2,
+            "body": {
+              "x": 390,
+              "y": 358,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "dungeon_key",
+            "kind": "item",
+            "x": 304,
+            "y": 240,
+            "health": 2,
+            "body": {
+              "x": 292,
+              "y": 232,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "portal_landmark",
+            "kind": "landmark",
+            "x": 848,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 832,
+              "y": 672,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_oldman",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": []
+    }
+  ],
+  "page_errors": [],
+  "scope": "Controlled placement, real keyboard movement/collision/interactions/projectiles. Not autonomous navigation or arbitrary prompt fidelity certification."
+}

@@ -1,0 +1,2 @@
+{"ts": "2026-10-20T15:26:39.283509+00:00", "game_id": "31b3b786-0c04-4e04-9d37-0033f75d3156", "event": "PLANNING_START", "payload": {"prompt": "a robot surviving against waves of flying drones while gathering energy batteries"}}
+{"ts": "2026-10-20T15:26:39.330517+00:00", "game_id": "31b3b786-0c04-4e04-9d37-0033f75d3156", "event": "PLANNING_FAILED", "payload": {"error_code": "MODEL_TIMEOUT", "errors": ["Request timed out"]}}

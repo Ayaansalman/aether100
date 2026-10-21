@@ -1,0 +1,8 @@
+{"ts": "2026-10-20T13:55:31.600250+00:00", "game_id": "c1bb3e36-ac37-4842-a0f3-a5814774e352", "event": "PLANNING_START", "payload": {"prompt": "a robot surviving against waves of flying drones while gathering energy batteries"}}
+{"ts": "2026-10-20T13:55:31.680224+00:00", "game_id": "c1bb3e36-ac37-4842-a0f3-a5814774e352", "event": "PLANNING_SUCCESS", "payload": {"title": "Neon Cybernetic Survival", "limitations": ["[MOCK PROVIDER: not a real model, results are not evidence] Synthesized by offline mock provider."]}}
+{"ts": "2026-10-20T13:55:31.737088+00:00", "game_id": "c1bb3e36-ac37-4842-a0f3-a5814774e352", "event": "VALIDATING_START", "payload": {}}
+{"ts": "2026-10-20T13:55:31.759539+00:00", "game_id": "c1bb3e36-ac37-4842-a0f3-a5814774e352", "event": "VALIDATING_SUCCESS", "payload": {"valid": true}}
+{"ts": "2026-10-20T13:55:31.848771+00:00", "game_id": "c1bb3e36-ac37-4842-a0f3-a5814774e352", "event": "BUILDING_START", "payload": {}}
+{"ts": "2026-10-20T13:55:31.892747+00:00", "game_id": "c1bb3e36-ac37-4842-a0f3-a5814774e352", "event": "BUILDING_SUCCESS", "payload": {"game_url": "http://localhost:5173/play/c1bb3e36-ac37-4842-a0f3-a5814774e352"}}
+{"ts": "2026-10-20T13:55:31.949142+00:00", "game_id": "c1bb3e36-ac37-4842-a0f3-a5814774e352", "event": "TESTING_START", "payload": {"attempt": 1}}
+{"ts": "2026-10-20T13:55:32.026707+00:00", "game_id": "c1bb3e36-ac37-4842-a0f3-a5814774e352", "event": "COMPLETED", "payload": {"status": "READY", "qa_summary": {"passed": 5, "failed": 0, "critical_failed": []}, "attempt": 1}}

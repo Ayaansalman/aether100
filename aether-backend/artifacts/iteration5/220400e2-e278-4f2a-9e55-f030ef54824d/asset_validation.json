@@ -1,0 +1,21 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "tiny-town",
+      "passed": true,
+      "dimensions": [
+        192,
+        176
+      ]
+    },
+    {
+      "id": "tiny-dungeon",
+      "passed": true,
+      "dimensions": [
+        192,
+        176
+      ]
+    }
+  ]
+}

@@ -1,0 +1,576 @@
+[
+  {
+    "id": "canvas_and_assets",
+    "passed": true,
+    "critical": true,
+    "category": "runtime",
+    "details": {
+      "missing": [],
+      "http_failures": []
+    }
+  },
+  {
+    "id": "horizontal_movement",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "before": {
+        "ready": true,
+        "generation": 1,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 1646880574,
+        "time": 3844.5
+      },
+      "after": {
+        "ready": true,
+        "generation": 1,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 117.27777777777779,
+        "y": 480,
+        "vx": 250,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "run",
+        "seed": 1646880574,
+        "time": 4277.8
+      }
+    }
+  },
+  {
+    "id": "jump_gravity_landing",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "before": {
+        "ready": true,
+        "generation": 2,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 1646880574,
+        "time": 4794.5
+      },
+      "airborne": {
+        "ready": true,
+        "generation": 2,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 410.33333333333337,
+        "vx": 0,
+        "vy": -288.33333333333354,
+        "grounded": false,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "jump",
+        "seed": 1646880574,
+        "time": 5227.8
+      },
+      "landed": {
+        "ready": true,
+        "generation": 2,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 1646880574,
+        "time": 6711
+      }
+    }
+  },
+  {
+    "id": "dash",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "before": {
+        "ready": true,
+        "generation": 2,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 1646880574,
+        "time": 6761
+      },
+      "peak": {
+        "ready": true,
+        "generation": 2,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 120.99999999999999,
+        "y": 480,
+        "vx": 620,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "run",
+        "seed": 1646880574,
+        "time": 6894.3
+      },
+      "after": {
+        "ready": true,
+        "generation": 2,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 190.44444444444446,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 1646880574,
+        "time": 7211
+      }
+    }
+  },
+  {
+    "id": "mandatory_route_edges",
+    "passed": true,
+    "critical": true,
+    "category": "level_layout",
+    "details": {
+      "method": "Isolated launch positions; actual keyboard jumps, physics and landing for each destination section, including registered moving alternates. This is not a full autonomous playthrough.",
+      "edges": [
+        {
+          "from": 0,
+          "to": 9,
+          "landed": true,
+          "route": "static floor",
+          "snapshot": {
+            "ready": true,
+            "generation": 4,
+            "landedPlatforms": [
+              0,
+              1
+            ],
+            "x": 402.22222222222257,
+            "y": 480,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 3,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 1646880574,
+            "time": 9110.9
+          }
+        },
+        {
+          "from": 9,
+          "to": 16,
+          "landed": true,
+          "route": "static floor",
+          "snapshot": {
+            "ready": true,
+            "generation": 5,
+            "landedPlatforms": [
+              0,
+              1,
+              3
+            ],
+            "x": 662.5555555555547,
+            "y": 444,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 3,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 1646880574,
+            "time": 10660.8
+          }
+        },
+        {
+          "from": 16,
+          "to": 25,
+          "landed": true,
+          "route": "static floor",
+          "snapshot": {
+            "ready": true,
+            "generation": 6,
+            "landedPlatforms": [
+              0,
+              3,
+              4
+            ],
+            "x": 977.2777777777764,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 2,
+            "state": "playing",
+            "checkpoint": 4,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 1646880574,
+            "time": 13010.7
+          }
+        },
+        {
+          "from": 25,
+          "to": 32,
+          "landed": true,
+          "route": "static floor",
+          "snapshot": {
+            "ready": true,
+            "generation": 7,
+            "landedPlatforms": [
+              0,
+              4,
+              6
+            ],
+            "x": 1225.1111111111145,
+            "y": 372,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 2,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 1646880574,
+            "time": 15877.4
+          }
+        },
+        {
+          "from": 32,
+          "to": 40,
+          "landed": true,
+          "route": "static floor",
+          "snapshot": {
+            "ready": true,
+            "generation": 8,
+            "landedPlatforms": [
+              0,
+              6,
+              7
+            ],
+            "x": 1529.7777777777812,
+            "y": 336,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 1646880574,
+            "time": 18727.2
+          }
+        },
+        {
+          "from": 40,
+          "to": 49,
+          "landed": true,
+          "route": "static floor",
+          "snapshot": {
+            "ready": true,
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              7,
+              9
+            ],
+            "x": 1840.3333333333367,
+            "y": 372,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 1,
+            "crystals": 2,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 1646880574,
+            "time": 21677
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "collectible_overlap",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "method": "Controlled placement into a real crystal overlap",
+      "snapshot": {
+        "ready": true,
+        "generation": 10,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 378,
+        "y": 472.0833333333333,
+        "vx": 0,
+        "vy": 256.6666666666667,
+        "grounded": false,
+        "health": 3,
+        "crystals": 1,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "fall",
+        "seed": 1646880574,
+        "time": 22093.7
+      }
+    }
+  },
+  {
+    "id": "checkpoint_respawn",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "method": "Controlled overlap and fall; actual checkpoint/respawn logic",
+      "activated": {
+        "ready": true,
+        "generation": 10,
+        "landedPlatforms": [
+          0,
+          4
+        ],
+        "x": 928.8000000000001,
+        "y": 408,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 1,
+        "state": "playing",
+        "checkpoint": 4,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 1646880574,
+        "time": 22277
+      },
+      "respawn": {
+        "ready": true,
+        "generation": 10,
+        "landedPlatforms": [
+          0,
+          4
+        ],
+        "x": 928.8000000000001,
+        "y": 408,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 2,
+        "crystals": 2,
+        "state": "playing",
+        "checkpoint": 4,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 1646880574,
+        "time": 22627.1
+      }
+    }
+  },
+  {
+    "id": "win_condition",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "method": "Controlled collection and gate overlaps, not an autonomous completion",
+      "snapshot": {
+        "ready": true,
+        "generation": 11,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 1908,
+        "y": 360,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 15,
+        "state": "won",
+        "checkpoint": 4,
+        "missingAssets": [],
+        "animation": "fall",
+        "seed": 1646880574,
+        "time": 24660.3
+      }
+    }
+  },
+  {
+    "id": "hazard_damage",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "method": "Controlled overlap with real hazard or enemy",
+      "snapshot": {
+        "ready": true,
+        "generation": 12,
+        "landedPlatforms": [
+          0,
+          3
+        ],
+        "x": 804.8888888888889,
+        "y": 421.5833333333333,
+        "vx": 0,
+        "vy": -263.33333333333337,
+        "grounded": false,
+        "health": 2,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "jump",
+        "seed": 1646880574,
+        "time": 25260.2
+      }
+    }
+  },
+  {
+    "id": "loss_condition",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "method": "Test hook invokes damage to exercise health exhaustion",
+      "snapshot": {
+        "ready": true,
+        "generation": 12,
+        "landedPlatforms": [
+          0,
+          3
+        ],
+        "x": 801.2222222222223,
+        "y": 407.97222222222223,
+        "vx": 0,
+        "vy": 0,
+        "grounded": false,
+        "health": 0,
+        "crystals": 1,
+        "state": "lost",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "jump",
+        "seed": 1646880574,
+        "time": 25427
+      }
+    }
+  },
+  {
+    "id": "restart_reset",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "ready": true,
+      "generation": 13,
+      "landedPlatforms": [
+        0
+      ],
+      "x": 90,
+      "y": 480,
+      "vx": 0,
+      "vy": 0,
+      "grounded": true,
+      "health": 3,
+      "crystals": 0,
+      "state": "playing",
+      "checkpoint": -1,
+      "missingAssets": [],
+      "animation": "idle",
+      "seed": 1646880574,
+      "time": 25726.9
+    }
+  },
+  {
+    "id": "no_runtime_exceptions",
+    "passed": true,
+    "critical": true,
+    "category": "runtime",
+    "details": []
+  }
+]

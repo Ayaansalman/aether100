@@ -1,0 +1,62 @@
+{
+  "genre": "platformer",
+  "loop": "Engage in a thrilling one-on-one boss duel, dodge attacks, and deplete the boss health bar to win.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "One-on-one epic boss duel",
+      "meaning": "A direct combat encounter against a single boss entity in a dedicated arena",
+      "capability": "boss_duel",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "Verify that a boss spawns in the arena and player can engage it directly",
+      "biomes": [],
+      "count": null,
+      "scope": "game"
+    },
+    {
+      "source": "boss duel",
+      "meaning": "Display a visible health bar for the boss that decreases as the player inflicts damage",
+      "capability": "boss_health_bar",
+      "status": "planned",
+      "depends_on": [
+        "boss_duel"
+      ],
+      "verification": "Check that the boss health bar updates on hits and triggers defeat at zero",
+      "biomes": [],
+      "count": null,
+      "scope": "game"
+    },
+    {
+      "source": "epic boss duel",
+      "meaning": "Boss executes distinct combat patterns and phases to challenge the player",
+      "capability": "boss_patterns",
+      "status": "planned",
+      "depends_on": [
+        "boss_duel"
+      ],
+      "verification": "Observe boss cycling through multiple distinct attack behaviors",
+      "biomes": [],
+      "count": null,
+      "scope": "game"
+    },
+    {
+      "source": "boss duel",
+      "meaning": "Defeating the boss concludes the encounter and awards victory",
+      "capability": "boss_defeat",
+      "status": "planned",
+      "depends_on": [
+        "boss_health_bar"
+      ],
+      "verification": "Verify win state triggers when boss health reaches zero",
+      "biomes": [],
+      "count": null,
+      "scope": "game"
+    }
+  ],
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true
+  }
+}

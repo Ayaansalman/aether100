@@ -1,0 +1,202 @@
+{
+  "genre": "adventure",
+  "title": "The Healer's Herbs",
+  "premise": "Explore the peaceful woodland village, chat with the villagers, find three missing magical herbs, and return them to the local healer.",
+  "theme": "woodland",
+  "areas": [
+    {
+      "name": "Willowbrook Village",
+      "environment": "village"
+    }
+  ],
+  "actors": [
+    {
+      "id": "village_square",
+      "kind": "landmark",
+      "name": "Village Square",
+      "area": 0,
+      "role": "Central gathering place",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "piper",
+      "kind": "npc",
+      "name": "Piper",
+      "area": 0,
+      "role": "Village Baker",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Hello there, traveler! Enjoying the sunny village breeze?"
+        ],
+        "active": [
+          "Have you checked near the gardens for the lost herbs?"
+        ],
+        "completed": [
+          "Thank you for helping our healer! The village appreciates you."
+        ]
+      }
+    },
+    {
+      "id": "eliza",
+      "kind": "npc",
+      "name": "Eliza",
+      "area": 0,
+      "role": "Village Healer",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, friend. I am in dire need of three magical herbs for my remedies."
+        ],
+        "active": [
+          "Please bring back all three magical herbs so I can prepare the medicine."
+        ],
+        "completed": [
+          "Wonderful! These herbs are fresh and full of magic. Thank you so much!"
+        ]
+      }
+    },
+    {
+      "id": "herb_one",
+      "kind": "item",
+      "name": "Sunpetal Leaf",
+      "area": 0,
+      "role": "Magical Herb",
+      "item": "sunpetal",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "herb_two",
+      "kind": "item",
+      "name": "Moonmint Sprig",
+      "area": 0,
+      "role": "Magical Herb",
+      "item": "moonmint",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "herb_three",
+      "kind": "item",
+      "name": "Stardrop Blossom",
+      "area": 0,
+      "role": "Magical Herb",
+      "item": "stardrop",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "explore",
+      "target": "village_square",
+      "count": 1,
+      "text": "Explore the cozy Village Square.",
+      "item": ""
+    },
+    {
+      "kind": "talk",
+      "target": "piper",
+      "count": 1,
+      "text": "Chat with Piper the baker about the village.",
+      "item": ""
+    },
+    {
+      "kind": "talk",
+      "target": "eliza",
+      "count": 1,
+      "text": "Speak with Eliza the healer to learn about the missing herbs.",
+      "item": ""
+    },
+    {
+      "kind": "collect",
+      "target": "herb_one",
+      "count": 1,
+      "text": "Find the Sunpetal Leaf near the gardens.",
+      "item": "sunpetal"
+    },
+    {
+      "kind": "collect",
+      "target": "herb_two",
+      "count": 1,
+      "text": "Find the Moonmint Sprig by the stream.",
+      "item": "moonmint"
+    },
+    {
+      "kind": "collect",
+      "target": "herb_three",
+      "count": 1,
+      "text": "Find the Stardrop Blossom under the old oak tree.",
+      "item": "stardrop"
+    },
+    {
+      "kind": "deliver",
+      "target": "eliza",
+      "count": 1,
+      "text": "Deliver the magical herbs to Eliza the healer.",
+      "item": "sunpetal"
+    }
+  ],
+  "combat": false,
+  "unsupported": [
+    "Cozy non-combat gameplay mechanics beyond basic adventure goals",
+    "Time of day transitions"
+  ]
+}

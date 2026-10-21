@@ -1,0 +1,12 @@
+{
+  "original_prompt": "Create a fast-paced endless 2D runner in a neon cyberpunk city. My character should automatically run forward while I jump over spikes, gaps, and laser obstacles. Make the course become gradually faster and more challenging. Track my distance, and let me instantly restart after crashing.",
+  "genre": "runner",
+  "control": "ground",
+  "endless": true,
+  "semantic": {
+    "genre": "runner",
+    "loop": "Deterministic fixture interpretation",
+    "control": "auto_jump",
+    "requirements": []
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "title": "The Verdant Passage",
+  "premise": "Create a colorful forest platformer with collectible crystals, patrolling creatures, and a glowing shrine at the end.",
+  "genre": "platformer",
+  "theme": "forest",
+  "difficulty": "balanced",
+  "objective": "collect_and_exit",
+  "abilities": [],
+  "checkpoints": true,
+  "moving_platforms": false,
+  "slippery": false,
+  "falling_icicles": false,
+  "timed_hazards": false,
+  "exit_indicator": "glow",
+  "collectible": "crystals",
+  "level_count": 1,
+  "topology": "journey",
+  "sections": [
+    {
+      "kind": "meadow",
+      "length": 5,
+      "elevation": -1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "ruins",
+      "length": 7,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": true,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "meadow",
+      "length": 5,
+      "elevation": -1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "ruins",
+      "length": 7,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "meadow",
+      "length": 5,
+      "elevation": -1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol"
+    }
+  ],
+  "unsupported": [],
+  "design_notes": [
+    "Offline fixture: keyword interpretation and seeded construction; no model was called."
+  ],
+  "requested_features": []
+}

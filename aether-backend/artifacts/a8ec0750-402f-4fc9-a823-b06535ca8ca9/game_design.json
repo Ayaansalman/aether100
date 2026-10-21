@@ -1,0 +1,84 @@
+{
+  "title": "Subway Surfers Retro",
+  "premise": "A platformer interpretation of endless subway running through an industrial transit network.",
+  "genre": "platformer",
+  "theme": "industrial",
+  "difficulty": "balanced",
+  "objective": "collect_and_exit",
+  "abilities": [
+    "dash"
+  ],
+  "checkpoints": true,
+  "moving_platforms": true,
+  "slippery": false,
+  "falling_icicles": false,
+  "icicle_trigger": "mixed",
+  "hazard_period_ms": 2200,
+  "timed_hazards": true,
+  "exit_indicator": "glow",
+  "exit_style": "gate",
+  "collectible": "crystals",
+  "level_count": 1,
+  "topology": "journey",
+  "sections": [
+    {
+      "kind": "bridge",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "factory",
+      "length": 8,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 8,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "chase"
+    },
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "shooter"
+    },
+    {
+      "kind": "ruins",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol"
+    }
+  ],
+  "unsupported": [
+    "endless runner mechanics",
+    "True 3-lane endless runner genre is not directly supported by the 2D platformer engine, adapted as an industrial platformer."
+  ],
+  "design_notes": [
+    "Interpreted the endless runner request into an industrial platformer adventure with dash ability and factory hazards."
+  ],
+  "requested_features": [
+    {
+      "source": "subway surfers",
+      "capability": "unsupported",
+      "description": "True 3-lane endless runner genre is not directly supported by the 2D platformer engine, adapted as an industrial platformer."
+    }
+  ]
+}

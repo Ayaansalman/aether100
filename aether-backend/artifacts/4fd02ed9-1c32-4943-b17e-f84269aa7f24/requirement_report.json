@@ -1,0 +1,49 @@
+{
+  "overall": "PASS",
+  "requirements": [
+    {
+      "id": "quest_0",
+      "source": "Speak with Elena in the green garden area to learn about the trial.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_1",
+      "source": "Defeat the crypt slime lurking in the dark ruins.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_2",
+      "source": "Defeat the shadow bat in the dark ruins.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_3",
+      "source": "Collect the ancient key hidden within the dark crypt.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_4",
+      "source": "Activate the magical switch located in the green garden half.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_5",
+      "source": "Use the key and switch power to unlock the final chamber door.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_6",
+      "source": "Claim the ultimate treasure inside the final chamber to win!",
+      "constructed": true,
+      "status": "verified"
+    }
+  ],
+  "scope": "Validated planned quest coverage; browser replays each planned goal. Arbitrary prompt semantic coverage is not certified.",
+  "unsupported": []
+}

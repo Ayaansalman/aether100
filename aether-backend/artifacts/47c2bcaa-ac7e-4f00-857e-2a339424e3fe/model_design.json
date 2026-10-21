@@ -1,0 +1,154 @@
+{
+  "genre": "adventure",
+  "title": "Frozen Depths of the Dark Realm",
+  "premise": "Venture into the dark forest and icy ruins on a single continuous map, gather frost herbs for the hermit, and retrieve the crystal relic.",
+  "theme": "dark",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "name": "Frostwood Domain",
+      "environment": "forest",
+      "regions": [
+        {
+          "id": "outer_forest",
+          "name": "Outer Forest",
+          "biome": "forest",
+          "x": 1,
+          "y": 1,
+          "width": 22,
+          "height": 30,
+          "slippery": false
+        },
+        {
+          "id": "deep_snow",
+          "name": "Deep Snow",
+          "biome": "snow",
+          "x": 23,
+          "y": 1,
+          "width": 12,
+          "height": 30,
+          "slippery": true
+        },
+        {
+          "id": "icy_ruins_zone",
+          "name": "Icy Ruins",
+          "biome": "icy_ruins",
+          "x": 35,
+          "y": 1,
+          "width": 12,
+          "height": 30,
+          "slippery": true
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "id": "hermit",
+      "kind": "npc",
+      "name": "Elder Vane",
+      "area": 0,
+      "region": "outer_forest",
+      "role": "Village Healer",
+      "dialogue": {
+        "greeting": [
+          "Welcome to the frost, traveler.",
+          "We need frost herbs to survive the cold."
+        ],
+        "active": [
+          "Have you found the frost herbs yet?",
+          "Look deep in the snow region."
+        ],
+        "completed": [
+          "Thank you! You have saved our village.",
+          "The path to the icy ruins is now open."
+        ]
+      }
+    },
+    {
+      "id": "herb_1",
+      "kind": "item",
+      "name": "Frost Herb",
+      "area": 0,
+      "region": "deep_snow",
+      "item": "herb",
+      "quantity": 1
+    },
+    {
+      "id": "herb_2",
+      "kind": "item",
+      "name": "Frost Herb",
+      "area": 0,
+      "region": "deep_snow",
+      "item": "herb",
+      "quantity": 1
+    },
+    {
+      "id": "ruin_door",
+      "kind": "door",
+      "name": "Ancient Ice Gate",
+      "area": 0,
+      "region": "icy_ruins_zone",
+      "item": "herb",
+      "quantity": 2,
+      "requires": [
+        "herb_1",
+        "herb_2"
+      ]
+    },
+    {
+      "id": "relic",
+      "kind": "treasure",
+      "name": "Crystal Relic",
+      "area": 0,
+      "region": "icy_ruins_zone",
+      "item": "relic",
+      "quantity": 1
+    }
+  ],
+  "quests": [
+    {
+      "kind": "talk",
+      "target": "hermit",
+      "text": "Speak with Elder Vane in the outer forest."
+    },
+    {
+      "kind": "collect",
+      "target": "herb_1",
+      "count": 1,
+      "item": "herb",
+      "text": "Collect the first frost herb in the snow."
+    },
+    {
+      "kind": "collect",
+      "target": "herb_2",
+      "count": 1,
+      "item": "herb",
+      "text": "Collect the second frost herb in the snow."
+    },
+    {
+      "kind": "deliver",
+      "target": "hermit",
+      "count": 2,
+      "item": "herb",
+      "delivery_items": {
+        "herb": 2
+      },
+      "text": "Deliver the frost herbs to Elder Vane."
+    },
+    {
+      "kind": "unlock",
+      "target": "ruin_door",
+      "text": "Unlock the Ancient Ice Gate."
+    },
+    {
+      "kind": "collect",
+      "target": "relic",
+      "count": 1,
+      "item": "relic",
+      "text": "Claim the Crystal Relic within the icy ruins."
+    }
+  ],
+  "combat": false,
+  "unsupported": []
+}

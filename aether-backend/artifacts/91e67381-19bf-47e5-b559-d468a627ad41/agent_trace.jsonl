@@ -1,0 +1,8 @@
+{"ts": "2026-10-20T13:55:32.686432+00:00", "game_id": "91e67381-19bf-47e5-b559-d468a627ad41", "event": "PLANNING_START", "payload": {"prompt": "a 3D open-world MMORPG racing game with 64 players and cross-platform multiplayer"}}
+{"ts": "2026-10-20T13:55:32.740578+00:00", "game_id": "91e67381-19bf-47e5-b559-d468a627ad41", "event": "PLANNING_SUCCESS", "payload": {"title": "Enchanted Arena Survival", "limitations": ["[MOCK PROVIDER: not a real model, results are not evidence] Synthesized by offline mock provider.", "3D graphics requested; adapted to top-down 2D arena survival.", "Multiplayer requested; adapted to single-player arena survival.", "Non-arena genre / gravity platformer requested; adapted to top-down 2D arena survival."]}}
+{"ts": "2026-10-20T13:55:32.784267+00:00", "game_id": "91e67381-19bf-47e5-b559-d468a627ad41", "event": "VALIDATING_START", "payload": {}}
+{"ts": "2026-10-20T13:55:32.802756+00:00", "game_id": "91e67381-19bf-47e5-b559-d468a627ad41", "event": "VALIDATING_SUCCESS", "payload": {"valid": true}}
+{"ts": "2026-10-20T13:55:32.865455+00:00", "game_id": "91e67381-19bf-47e5-b559-d468a627ad41", "event": "BUILDING_START", "payload": {}}
+{"ts": "2026-10-20T13:55:32.921752+00:00", "game_id": "91e67381-19bf-47e5-b559-d468a627ad41", "event": "BUILDING_SUCCESS", "payload": {"game_url": "http://localhost:5173/play/91e67381-19bf-47e5-b559-d468a627ad41"}}
+{"ts": "2026-10-20T13:55:32.972521+00:00", "game_id": "91e67381-19bf-47e5-b559-d468a627ad41", "event": "TESTING_START", "payload": {"attempt": 1}}
+{"ts": "2026-10-20T13:55:33.054211+00:00", "game_id": "91e67381-19bf-47e5-b559-d468a627ad41", "event": "COMPLETED", "payload": {"status": "READY", "qa_summary": {"passed": 5, "failed": 0, "critical_failed": []}, "attempt": 1}}

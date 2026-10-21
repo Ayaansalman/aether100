@@ -1,0 +1,81 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "ice_environment",
+      "source": "frozen",
+      "span": [
+        9,
+        15
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "ice_composition",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "ice_environment",
+        "qa": "ice_composition"
+      }
+    },
+    {
+      "id": "falling_icicles",
+      "source": "falling icicles",
+      "span": [
+        44,
+        59
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "falling_icicle_cycle",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "falling_icicles",
+        "qa": "falling_icicle_cycle"
+      }
+    },
+    {
+      "id": "exit_indicator",
+      "source": "flashing light",
+      "span": [
+        84,
+        98
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "exit_indicator_animation",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "exit_indicator",
+        "qa": "exit_indicator_animation"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "field": "icicle_trigger",
+      "before": "mixed",
+      "after": "timer",
+      "reason": "Explicit requested capability"
+    },
+    {
+      "field": "hazard_period_ms",
+      "before": 2200,
+      "after": 1500,
+      "reason": "Explicit requested capability"
+    },
+    {
+      "field": "exit_style",
+      "before": "gate",
+      "after": "beacon",
+      "reason": "Explicit requested capability"
+    }
+  ],
+  "unsupported": [],
+  "overall": "PASS"
+}

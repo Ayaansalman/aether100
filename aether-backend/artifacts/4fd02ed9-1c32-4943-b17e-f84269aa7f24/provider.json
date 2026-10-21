@@ -1,0 +1,7 @@
+{
+  "provider": "saved_design_rebuild",
+  "model": "gemini-3.5-flash-lite",
+  "live": false,
+  "model_calls": 0,
+  "source_job": "ebf92a09-24b3-46a8-8519-587b9e6cc00b"
+}

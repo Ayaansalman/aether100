@@ -1,0 +1,8 @@
+{"ts": "2026-10-20T15:36:52.231029+00:00", "game_id": "2a345baa-9802-406c-a691-937c4b72be2e", "event": "PLANNING_START", "payload": {"prompt": "a spooky wizard collecting glowing crystals in a dark dungeon while ghosts chase me"}}
+{"ts": "2026-10-20T15:36:52.267049+00:00", "game_id": "2a345baa-9802-406c-a691-937c4b72be2e", "event": "PLANNING_SUCCESS", "payload": {"title": "Fake Game 1", "limitations": []}}
+{"ts": "2026-10-20T15:36:52.303568+00:00", "game_id": "2a345baa-9802-406c-a691-937c4b72be2e", "event": "VALIDATING_START", "payload": {}}
+{"ts": "2026-10-20T15:36:52.318562+00:00", "game_id": "2a345baa-9802-406c-a691-937c4b72be2e", "event": "VALIDATING_SUCCESS", "payload": {"valid": true}}
+{"ts": "2026-10-20T15:36:52.375574+00:00", "game_id": "2a345baa-9802-406c-a691-937c4b72be2e", "event": "BUILDING_START", "payload": {}}
+{"ts": "2026-10-20T15:36:52.415095+00:00", "game_id": "2a345baa-9802-406c-a691-937c4b72be2e", "event": "BUILDING_SUCCESS", "payload": {"game_url": "http://localhost:5173/play/2a345baa-9802-406c-a691-937c4b72be2e"}}
+{"ts": "2026-10-20T15:36:52.452106+00:00", "game_id": "2a345baa-9802-406c-a691-937c4b72be2e", "event": "TESTING_START", "payload": {"attempt": 1}}
+{"ts": "2026-10-20T15:36:52.509984+00:00", "game_id": "2a345baa-9802-406c-a691-937c4b72be2e", "event": "COMPLETED", "payload": {"status": "READY", "qa_summary": {"passed": 5, "failed": 0, "critical_failed": []}, "attempt": 1}}

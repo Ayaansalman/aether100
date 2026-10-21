@@ -1,0 +1,44 @@
+{
+  "url": "http://localhost:5173/play/7d9c8a79-7e70-4869-b634-bc75f567c91b?test=1",
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "canvas_mounted",
+      "passed": true,
+      "critical": true,
+      "patchable": false,
+      "details": "Canvas mounted"
+    },
+    {
+      "id": "hook_ready",
+      "passed": true,
+      "critical": true,
+      "patchable": false,
+      "details": "Hook ready"
+    },
+    {
+      "id": "player_movement",
+      "passed": true,
+      "critical": true,
+      "patchable": false,
+      "details": "Movement verified"
+    },
+    {
+      "id": "enemy_spawning",
+      "passed": true,
+      "critical": true,
+      "patchable": false,
+      "details": "Enemies active"
+    },
+    {
+      "id": "objective_progress",
+      "passed": true,
+      "critical": true,
+      "patchable": false,
+      "details": "Objective operational"
+    }
+  ],
+  "page_errors": [],
+  "screenshot_path": "C:\\Users\\ayaan\\Downloads\\aether-fyp-60-main\\aether-fyp-60-main\\aether-backend\\artifacts\\7d9c8a79-7e70-4869-b634-bc75f567c91b\\screenshot.png",
+  "repair_recommended": false
+}

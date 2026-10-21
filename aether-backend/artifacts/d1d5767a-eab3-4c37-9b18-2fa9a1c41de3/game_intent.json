@@ -1,0 +1,24 @@
+{
+  "original_prompt": "flappy bird style game\n",
+  "genre": "runner",
+  "control": "flap",
+  "endless": true,
+  "semantic": {
+    "genre": "runner",
+    "loop": "Press space or tap to flap wings, navigate through vertical pipes without hitting them or the ground, and survive as long as possible for a high score.",
+    "control": "flap",
+    "requirements": [
+      {
+        "source": "flappy bird style",
+        "meaning": "Automatic forward movement with vertical flap impulse mechanics",
+        "capability": "flap",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "Verify that pressing the input key applies an upward velocity impulse to the bird.",
+        "biomes": [],
+        "count": null,
+        "scope": "game"
+      }
+    ]
+  }
+}

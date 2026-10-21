@@ -1,0 +1,102 @@
+{
+  "genre": "adventure",
+  "title": "The Crystal of the Frozen Reaches",
+  "premise": "Explore the connected lush forest and icy ruins, speak to the forest villager, and retrieve the magical crystal from the ruins without combat.",
+  "theme": "fantasy",
+  "art_style": "auto",
+  "combat": false,
+  "areas": [
+    {
+      "name": "Enchanted Woodlands and Icy Ruins",
+      "environment": "forest",
+      "regions": [
+        {
+          "id": "outer_forest",
+          "name": "Enchanted Forest",
+          "biome": "forest",
+          "x": 1,
+          "y": 1,
+          "width": 46,
+          "height": 30,
+          "slippery": false
+        },
+        {
+          "id": "inner_lake",
+          "name": "Frozen Lake",
+          "biome": "frozen_lake",
+          "x": 15,
+          "y": 10,
+          "width": 16,
+          "height": 12,
+          "slippery": true
+        },
+        {
+          "id": "deep_ruins",
+          "name": "Icy Ruins",
+          "biome": "icy_ruins",
+          "x": 32,
+          "y": 6,
+          "width": 14,
+          "height": 18,
+          "slippery": false
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "id": "villager",
+      "kind": "npc",
+      "name": "Elder Rowan",
+      "role": "Forest Guardian",
+      "region": "outer_forest",
+      "dialogue": {
+        "greeting": [
+          "Welcome to our woods, traveler.",
+          "Could you help me with a delicate task?"
+        ],
+        "active": [
+          "Please find the magical crystal hidden within the icy ruins.",
+          "Cross the frozen lake carefully\u2014it is quite slippery!"
+        ],
+        "completed": [
+          "You found the magical crystal! Our sanctuary is safe.",
+          "Thank you for your wondrous journey."
+        ]
+      }
+    },
+    {
+      "id": "magical_crystal",
+      "kind": "item",
+      "name": "Magical Crystal",
+      "item": "crystal",
+      "quantity": 1,
+      "region": "deep_ruins"
+    }
+  ],
+  "quests": [
+    {
+      "kind": "talk",
+      "target": "villager",
+      "text": "Speak with Elder Rowan in the forest."
+    },
+    {
+      "kind": "collect",
+      "target": "magical_crystal",
+      "count": 1,
+      "item": "crystal",
+      "text": "Retrieve the magical crystal from the icy ruins."
+    },
+    {
+      "kind": "deliver",
+      "target": "villager",
+      "count": 1,
+      "item": "crystal",
+      "text": "Return the magical crystal to Elder Rowan."
+    }
+  ],
+  "unsupported": [
+    "slippery terrain physics modifier",
+    "seamless biome transition without loading screens"
+  ]
+}

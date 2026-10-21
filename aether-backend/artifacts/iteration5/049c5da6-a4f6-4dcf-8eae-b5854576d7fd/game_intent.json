@@ -1,0 +1,89 @@
+{
+  "original_prompt": "Make a platformer set inside a frozen underground cavern. The player must navigate slippery platforms, avoid falling icicles, collect ancient relics, and reach the exit. Make it challenging but fair, with a cold atmospheric environment.",
+  "genre": "platformer",
+  "setting": "ice",
+  "gameplay": {
+    "objectives": [],
+    "campaign_objectives": [],
+    "interactions": [],
+    "player_attack": "stomp"
+  },
+  "level_count": 1,
+  "progression": [],
+  "requested_mechanics": [
+    {
+      "id": "ice_environment",
+      "source": "frozen",
+      "span": [
+        31,
+        37
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "ice_composition"
+    },
+    {
+      "id": "slippery",
+      "source": "slippery",
+      "span": [
+        83,
+        91
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "slippery_momentum"
+    },
+    {
+      "id": "falling_icicles",
+      "source": "falling icicles",
+      "span": [
+        109,
+        124
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "falling_icicle_cycle"
+    },
+    {
+      "id": "collectibles",
+      "source": "collect ancient relic",
+      "span": [
+        126,
+        147
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "collectible_overlap"
+    }
+  ],
+  "model_requests": [
+    {
+      "source": "frozen underground cavern",
+      "capability": "ice_environment",
+      "description": "Ice themed environment with cold underground cavern topology"
+    },
+    {
+      "source": "slippery platforms",
+      "capability": "slippery",
+      "description": "Slippery terrain physics on platforms"
+    },
+    {
+      "source": "avoid falling icicles",
+      "capability": "falling_icicles",
+      "description": "Proximity-triggered falling icicle hazards"
+    },
+    {
+      "source": "collect ancient relics",
+      "capability": "collectibles",
+      "description": "Collect ancient relics objective items"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "openai_compat",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 7065,
+    "fallbacks": []
+  }
+}

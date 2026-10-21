@@ -1,0 +1,57 @@
+{
+  "genre": "runner",
+  "loop": "Survive as long as possible by flying through gaps in obstacles, earning points for each gap passed until crashing.",
+  "control": "flap",
+  "requirements": [
+    {
+      "source": "world scrolls from right to left",
+      "meaning": "The environment moves continuously from right to left to simulate forward flight.",
+      "capability": "endless_obstacles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "Verify obstacles spawn off-screen right and move leftward toward the player."
+    },
+    {
+      "source": "pressing Space or tapping the screen makes the creature flap upward against gravity",
+      "meaning": "User input applies an upward velocity impulse counteracting constant downward gravity.",
+      "capability": "flap",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "Verify pressing Space or tapping causes an instant upward hop followed by gravity pulling the creature down."
+    },
+    {
+      "source": "fly between gaps in obstacles",
+      "meaning": "Procedurally generated vertical barriers contain openings through which the player must navigate.",
+      "capability": "endless_obstacles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "Verify obstacles have distinct top and bottom collision bounds with clear vertical gaps."
+    },
+    {
+      "source": "earn points for each gap passed",
+      "meaning": "Passing successfully through an obstacle's horizontal span increments the score counter.",
+      "capability": "gap_score",
+      "status": "planned",
+      "depends_on": [
+        "endless_obstacles"
+      ],
+      "verification": "Verify score increases by 1 each time the creature clears an obstacle."
+    },
+    {
+      "source": "survive as long as possible",
+      "meaning": "Endless survival gameplay loop ending on collision with obstacles or screen boundaries, triggering a restart option.",
+      "capability": "restart",
+      "status": "planned",
+      "depends_on": [
+        "endless_obstacles",
+        "flap"
+      ],
+      "verification": "Verify hitting the ground, ceiling, or any obstacle ends the run and allows restarting."
+    }
+  ],
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true
+  }
+}

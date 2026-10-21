@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "title": "Wizard Crystal Rush",
+  "genre": "arena_survival",
+  "premise": "Collect crystals while ghosts chase the player in the arena.",
+  "theme": "spooky",
+  "arena_layout": "open",
+  "visual_overrides": {
+    "player_label": "WIZARD",
+    "enemy_label": "GHOST",
+    "collectible_label": "CRYSTAL",
+    "player_shape": "triangle",
+    "enemy_shape": "circle",
+    "accent_hex": "#a855f7"
+  },
+  "player": {
+    "move_speed": 220.0,
+    "max_health": 3,
+    "attack_mode": "projectile"
+  },
+  "enemies": [
+    {
+      "type": "chaser",
+      "count": 5,
+      "speed": 75.0
+    }
+  ],
+  "collectibles": [
+    {
+      "type": "crystal",
+      "count": 10
+    }
+  ],
+  "objective": {
+    "type": "collect_count",
+    "target": 8
+  },
+  "difficulty": 3,
+  "controls": {
+    "movement": "WASD or arrow keys",
+    "attack": "Space"
+  },
+  "seed": 42
+}

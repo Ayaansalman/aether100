@@ -1,0 +1,139 @@
+{
+  "genre": "adventure",
+  "title": "Whispers of the Wild",
+  "premise": "Create an Ansimuz Tiny RPG top-down forest adventure. Explore a mysterious grove, fight monsters, and collect a gem.",
+  "theme": "woodland",
+  "art_style": "auto",
+  "areas": [
+    {
+      "name": "Whispering Forest",
+      "environment": "forest"
+    }
+  ],
+  "actors": [
+    {
+      "id": "guardian",
+      "kind": "enemy",
+      "name": "Ruins Guardian",
+      "area": 0,
+      "role": "",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "patrol",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "stalker",
+      "kind": "enemy",
+      "name": "Cave Stalker",
+      "area": 0,
+      "role": "",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "relic",
+      "kind": "item",
+      "name": "Lost Artifact",
+      "area": 0,
+      "role": "",
+      "item": "artifact",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "vista",
+      "kind": "landmark",
+      "name": "Hidden Sanctuary",
+      "area": 0,
+      "role": "",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "defeat",
+      "target": "guardian",
+      "count": 1,
+      "text": "Defeat the patrolling guardian",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "defeat",
+      "target": "stalker",
+      "count": 1,
+      "text": "Defeat the stalking monster",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "relic",
+      "count": 1,
+      "text": "Recover the lost artifact",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "explore",
+      "target": "vista",
+      "count": 1,
+      "text": "Discover the hidden sanctuary",
+      "item": "",
+      "delivery_items": {}
+    }
+  ],
+  "combat": true,
+  "unsupported": []
+}

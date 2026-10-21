@@ -1,0 +1,41 @@
+{
+  "original_prompt": "One-on-one epic boss duel that feel great",
+  "genre": "platformer",
+  "setting": "twilight",
+  "gameplay": {
+    "objectives": [],
+    "campaign_objectives": [],
+    "interactions": [],
+    "player_attack": "projectile"
+  },
+  "level_count": 1,
+  "progression": [],
+  "requested_mechanics": [
+    {
+      "id": "boss_duel",
+      "source": "boss",
+      "span": [
+        16,
+        20
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "boss_duel"
+    }
+  ],
+  "model_requests": [
+    {
+      "source": "One-on-one epic boss duel",
+      "capability": "boss_duel",
+      "description": "Engage in a direct combat encounter against a single boss entity in a dedicated arena."
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "openai_compat",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 3288,
+    "fallbacks": []
+  }
+}

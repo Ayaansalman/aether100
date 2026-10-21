@@ -1,0 +1,67 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "route_0_1",
+      "passed": true,
+      "category": "level_layout",
+      "critical": true,
+      "details": {
+        "gap_with_margin": 108,
+        "safe_range": 149.9,
+        "rise": 72
+      }
+    },
+    {
+      "id": "route_1_2",
+      "passed": true,
+      "category": "level_layout",
+      "critical": true,
+      "details": {
+        "gap_with_margin": 108,
+        "safe_range": 172.1,
+        "rise": 36
+      }
+    },
+    {
+      "id": "route_2_3",
+      "passed": true,
+      "category": "level_layout",
+      "critical": true,
+      "details": {
+        "gap_with_margin": 144,
+        "safe_range": 149.9,
+        "rise": 72
+      }
+    },
+    {
+      "id": "route_3_4",
+      "passed": true,
+      "category": "level_layout",
+      "critical": true,
+      "details": {
+        "gap_with_margin": 108,
+        "safe_range": 149.9,
+        "rise": 72
+      }
+    },
+    {
+      "id": "route_4_5",
+      "passed": true,
+      "category": "level_layout",
+      "critical": true,
+      "details": {
+        "gap_with_margin": 144,
+        "safe_range": 172.1,
+        "rise": 36
+      }
+    },
+    {
+      "id": "objective_consistent",
+      "passed": true,
+      "category": "specification",
+      "critical": true
+    }
+  ],
+  "scope": "Conservative ballistic route checks; does not certify gameplay difficulty or visual quality."
+}

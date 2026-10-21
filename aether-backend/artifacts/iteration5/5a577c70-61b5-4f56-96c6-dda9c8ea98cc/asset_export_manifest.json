@@ -1,0 +1,72 @@
+{
+  "pack_id": "tiny_rpg_forest",
+  "source": "https://ansimuz.itch.io/tiny-rpg-forest",
+  "redistribution": "CC0 allowlist; excludes raw downloads, demo source and unreviewed resources",
+  "files": [
+    {
+      "url": "/assets/adventure/library/tiny_rpg_forest/collectible/tiny_bush.png",
+      "sha256": "19c9aae5363398ff65f040ec1ef81126856aefc8247b3ab6fdfdf41e0cf6ff4a",
+      "license": "CC0-1.0",
+      "source_path": "Assets/PNG/environment/sliced-objects/bush.png"
+    },
+    {
+      "url": "/assets/adventure/library/tiny_rpg_forest/collectible/tiny_gem.png",
+      "sha256": "11a17ee1b96112ac7d4a341681e49c16966c50c3ec56fdce56ef7285bfe61d66",
+      "license": "CC0-1.0",
+      "source_path": "Assets/PNG/spritesheets/misc/gem.png"
+    },
+    {
+      "url": "/assets/adventure/library/tiny_rpg_forest/character/tiny_hero.png",
+      "sha256": "75de3a7f55b8c06879452571208b7e4c6f7845373368a0c5e29c449b2ecd457f",
+      "license": "CC0-1.0",
+      "source_path": "Assets/PNG/spritesheets/hero/walk/hero-walk-side.png"
+    },
+    {
+      "url": "/assets/adventure/library/tiny_rpg_forest/enemy/tiny_mole.png",
+      "sha256": "7669fba97888b09f531bcedc8b8c42adb584e8360043e4ad8f66c545372749d5",
+      "license": "CC0-1.0",
+      "source_path": "Assets/PNG/spritesheets/mole/walk/mole-walk-side.png"
+    },
+    {
+      "url": "/assets/adventure/library/tiny_rpg_forest/decoration/tiny_monument.png",
+      "sha256": "d1cd24704fd6c87645af2b88ed6b18ff77afd56be1cd3c08c0cf355b388a193e",
+      "license": "CC0-1.0",
+      "source_path": "Assets/PNG/environment/sliced-objects/rock-monument.png"
+    },
+    {
+      "url": "/assets/adventure/library/tiny_rpg_forest/vfx/tiny_projectile.png",
+      "sha256": "651f6d18647ce8d19b207a5dc93aa2580c74f76c2b533395aeec25ed77f6e59b",
+      "license": "CC0-1.0",
+      "source_path": "Assets/PNG/sprites/misc/arrow.png"
+    },
+    {
+      "url": "/assets/adventure/library/tiny_rpg_forest/vfx/tiny_smoke.png",
+      "sha256": "8b043166c85f8f10200c5ecffb0d630be92b6678d201b7ac48efbc7a2075dd32",
+      "license": "CC0-1.0",
+      "source_path": "Assets/PNG/spritesheets/misc/enemy-death.png"
+    },
+    {
+      "url": "/assets/adventure/library/tiny_rpg_forest/environment/tiny_terrain.png",
+      "sha256": "3deb07710ebde414f74d46c8df42d06a0896f3022a70f606760d063d415723ad",
+      "license": "CC0-1.0",
+      "source_path": "Assets/PNG/environment/tileset.png"
+    },
+    {
+      "url": "/assets/adventure/library/tiny_rpg_forest/enemy/tiny_treant.png",
+      "sha256": "e4ac29b3c164383102f7a0c88b1847cfd96eb856479ead20844d1ca965425885",
+      "license": "CC0-1.0",
+      "source_path": "Assets/PNG/spritesheets/treant/walk/treant-walk-side.png"
+    },
+    {
+      "url": "/assets/adventure/library/tiny_rpg_forest/decoration/tiny_tree.png",
+      "sha256": "dab5eeba2c0bee255620c47e63a1697a7b13bcbfa1015ce7733de234f8b70410",
+      "license": "CC0-1.0",
+      "source_path": "Assets/PNG/environment/sliced-objects/tree-pink.png"
+    },
+    {
+      "url": "/assets/adventure/library/tiny_rpg_forest/public-license.pdf",
+      "license": "CC0-1.0",
+      "sha256": "8f390318202d99975d873f49e7b3390c88d6be36e68e921824c562521d8afb53"
+    }
+  ]
+}

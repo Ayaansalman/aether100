@@ -1,0 +1,988 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "canvas_and_assets",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": {
+        "missing": [],
+        "http_failures": []
+      }
+    },
+    {
+      "id": "horizontal_movement",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.6000797344441254,
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 664.083333333332,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "behavior": "patrol",
+              "x": 1240.083333333336,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 726278652,
+          "time": 3832.8
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.927754021304235,
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 651.0833333333316,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "behavior": "patrol",
+              "x": 1227.083333333337,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 117.27777777777779,
+          "y": 480,
+          "vx": 250,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 726278652,
+          "time": 4216.1
+        }
+      }
+    },
+    {
+      "id": "jump_gravity_landing",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.8655509708850784,
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 690.0833333333329,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "behavior": "patrol",
+              "x": 1266.0833333333342,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 726278652,
+          "time": 4649.5
+        },
+        "airborne": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.5313699646600378,
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 674.9166666666657,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "behavior": "patrol",
+              "x": 1250.9166666666686,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 405.83333333333337,
+          "vx": 0,
+          "vy": -270.0000000000002,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 726278652,
+          "time": 5066.1
+        },
+        "landed": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.933502206466938,
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 629.4166666666641,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "behavior": "patrol",
+              "x": 1205.4166666666717,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 726278652,
+          "time": 6266
+        }
+      }
+    },
+    {
+      "id": "environment_composition",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "theme": "forest",
+        "method": "Runtime theme/asset witness; screenshots require human visual review"
+      }
+    },
+    {
+      "id": "exit_indicator_animation",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "mode": "glow",
+        "observed_alpha": [
+          0.8720545242880602,
+          0.7481520211508863,
+          0.6223422017047733,
+          0.5234013636640391,
+          0.5019713246713806,
+          0.5533137654916291,
+          0.6579688618288305,
+          0.7922994316408273
+        ]
+      }
+    },
+    {
+      "id": "enemy_patrol",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+        "before": {
+          "behavior": "patrol",
+          "x": 693.333333333333,
+          "y": 449.3,
+          "vx": -65
+        },
+        "after": {
+          "behavior": "patrol",
+          "x": 665.1666666666654,
+          "y": 449.3,
+          "vx": -65
+        }
+      }
+    },
+    {
+      "id": "enemy_behaviors",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "behaviors": [
+          "patrol"
+        ]
+      }
+    },
+    {
+      "id": "mandatory_route_edges",
+      "passed": true,
+      "critical": true,
+      "category": "level_layout",
+      "details": {
+        "method": "Isolated launch positions; actual keyboard jumps, physics and landing for each destination section, including registered moving alternates. This is not a full autonomous playthrough.",
+        "edges": [
+          {
+            "from": 0,
+            "to": 9,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "exitAlpha": 0.9224792195313521,
+              "enemies": [
+                {
+                  "behavior": "patrol",
+                  "x": 603.4166666666632,
+                  "y": 449.3,
+                  "vx": -65
+                },
+                {
+                  "behavior": "patrol",
+                  "x": 1179.4166666666736,
+                  "y": 413.3,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [],
+              "movingPlatforms": [],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "forest",
+              "terrainTexture": "terrain",
+              "generation": 5,
+              "landedPlatforms": [
+                0,
+                1
+              ],
+              "x": 398.05555555555594,
+              "y": 480,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 3,
+              "crystals": 1,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 726278652,
+              "time": 10315.9
+            }
+          },
+          {
+            "from": 9,
+            "to": 16,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "exitAlpha": 0.8394481993479076,
+              "enemies": [
+                {
+                  "behavior": "patrol",
+                  "x": 609.9166666666634,
+                  "y": 449.3,
+                  "vx": -65
+                },
+                {
+                  "behavior": "patrol",
+                  "x": 1185.916666666673,
+                  "y": 413.3,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [],
+              "movingPlatforms": [],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "forest",
+              "terrainTexture": "terrain",
+              "generation": 6,
+              "landedPlatforms": [
+                0,
+                1,
+                2
+              ],
+              "x": 655.7222222222217,
+              "y": 444,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 3,
+              "crystals": 1,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 726278652,
+              "time": 11815.8
+            }
+          },
+          {
+            "from": 16,
+            "to": 23,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "exitAlpha": 0.6485972876718159,
+              "enemies": [
+                {
+                  "behavior": "patrol",
+                  "x": 1130.666666666677,
+                  "y": 413.3,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [],
+              "movingPlatforms": [],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "forest",
+              "terrainTexture": "terrain",
+              "generation": 7,
+              "landedPlatforms": [
+                0,
+                2,
+                3
+              ],
+              "x": 919.2777777777759,
+              "y": 444,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 2,
+              "crystals": 1,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 726278652,
+              "time": 14182.4
+            }
+          },
+          {
+            "from": 23,
+            "to": 30,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "exitAlpha": 0.8307607748048493,
+              "enemies": [
+                {
+                  "behavior": "patrol",
+                  "x": 609.9166666666634,
+                  "y": 449.3,
+                  "vx": -65
+                },
+                {
+                  "behavior": "patrol",
+                  "x": 1185.916666666673,
+                  "y": 413.3,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [],
+              "movingPlatforms": [],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "forest",
+              "terrainTexture": "terrain",
+              "generation": 8,
+              "landedPlatforms": [
+                0,
+                3,
+                4
+              ],
+              "x": 1155.5555555555568,
+              "y": 408,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 3,
+              "crystals": 1,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 726278652,
+              "time": 15682.4
+            }
+          },
+          {
+            "from": 30,
+            "to": 38,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "exitAlpha": 0.6152640607994309,
+              "enemies": [
+                {
+                  "behavior": "patrol",
+                  "x": 629.4166666666641,
+                  "y": 449.3,
+                  "vx": 65
+                }
+              ],
+              "icicles": [],
+              "machines": [],
+              "movingPlatforms": [],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "forest",
+              "terrainTexture": "terrain",
+              "generation": 9,
+              "landedPlatforms": [
+                0,
+                4,
+                5
+              ],
+              "x": 1445.277777777781,
+              "y": 408,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 2,
+              "crystals": 1,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 726278652,
+              "time": 18082.2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collectible_overlap",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled placement into a real crystal overlap",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.7859112565615571,
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 673.8333333333323,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "behavior": "patrol",
+              "x": 1249.8333333333353,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 10,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 378,
+          "y": 476.66666666666663,
+          "vx": 0,
+          "vy": 275,
+          "grounded": false,
+          "health": 3,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 726278652,
+          "time": 18615.6
+        }
+      }
+    },
+    {
+      "id": "checkpoint_respawn",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled overlap and fall; actual checkpoint/respawn logic",
+        "activated": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.5986050054142357,
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 659.7499999999985,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "behavior": "patrol",
+              "x": 1235.750000000003,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 10,
+          "landedPlatforms": [
+            0,
+            1,
+            2
+          ],
+          "x": 604.8000000000001,
+          "y": 444,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": 2,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 726278652,
+          "time": 18832.2
+        },
+        "respawn": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.51139391096084,
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 635.9166666666644,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "behavior": "patrol",
+              "x": 1211.9166666666713,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 10,
+          "landedPlatforms": [
+            0,
+            1,
+            2
+          ],
+          "x": 604.8000000000001,
+          "y": 444,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 2,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 2,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 726278652,
+          "time": 19165.5
+        }
+      }
+    },
+    {
+      "id": "locked_exit",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled exit overlap without required crystals",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.8704384185254288,
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 681.416666666666,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "behavior": "patrol",
+              "x": 1257.416666666668,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 11,
+          "landedPlatforms": [
+            0,
+            5
+          ],
+          "x": 1584,
+          "y": 408,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 726278652,
+          "time": 19582.2
+        }
+      }
+    },
+    {
+      "id": "win_condition",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled collection and gate overlaps through all stages, not an autonomous completion",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.9938779919951092,
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 609.9166666666634,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "behavior": "patrol",
+              "x": 1185.916666666673,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 11,
+          "landedPlatforms": [
+            0,
+            5
+          ],
+          "x": 1584,
+          "y": 396,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 11,
+          "state": "won",
+          "checkpoint": 2,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 726278652,
+          "time": 21048.8
+        }
+      }
+    },
+    {
+      "id": "hazard_damage",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled overlap with real hazard or enemy",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.8157454221194906,
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 1252.0000000000018,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            2
+          ],
+          "x": 696.8888888888889,
+          "y": 425.97222222222223,
+          "vx": 0,
+          "vy": -281.6666666666667,
+          "grounded": false,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 726278652,
+          "time": 21532.1
+        }
+      }
+    },
+    {
+      "id": "loss_condition",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Test hook invokes damage to exercise health exhaustion",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.6860393056013911,
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 1248.750000000002,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            2
+          ],
+          "x": 694.7777777777778,
+          "y": 414.47222222222223,
+          "vx": 0,
+          "vy": 0,
+          "grounded": false,
+          "health": 0,
+          "crystals": 1,
+          "state": "lost",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 726278652,
+          "time": 21665.4
+        }
+      }
+    },
+    {
+      "id": "restart_reset",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "exitAlpha": 0.988048035489807,
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 694.4166666666664,
+            "y": 449.3,
+            "vx": -65
+          },
+          {
+            "behavior": "patrol",
+            "x": 1270.4166666666672,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [],
+        "movingPlatforms": [],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "forest",
+        "terrainTexture": "terrain",
+        "generation": 13,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 726278652,
+        "time": 21882.1
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": []
+    }
+  ],
+  "page_errors": [],
+  "screenshot": "gameplay.png",
+  "scope": "Functional browser verification; visual coherence and game quality require screenshot/play review."
+}

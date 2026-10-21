@@ -1,0 +1,67 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "factory_environment",
+      "source": "factory",
+      "span": [
+        19,
+        26
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "environment_composition",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "factory_environment",
+        "qa": "environment_composition"
+      }
+    },
+    {
+      "id": "multiple_levels",
+      "source": "two-level",
+      "span": [
+        9,
+        18
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "level_transitions",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "multiple_levels",
+        "qa": "level_transitions"
+      }
+    },
+    {
+      "id": "switches",
+      "source": "switches",
+      "span": [
+        60,
+        68
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "switch_door",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "switches",
+        "qa": "switch_door"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "field": "levels",
+      "reason": "Expanded campaign defaults into explicit progressive level specifications"
+    }
+  ],
+  "unsupported": [],
+  "overall": "PASS"
+}

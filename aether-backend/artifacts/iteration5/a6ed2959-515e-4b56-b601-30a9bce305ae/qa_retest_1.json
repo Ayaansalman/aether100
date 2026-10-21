@@ -1,0 +1,836 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "genre_assets_gravity",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "snapshot": {
+          "ready": true,
+          "generation": 1,
+          "genre": "adventure",
+          "area": 0,
+          "x": 112,
+          "y": 432,
+          "vx": 0,
+          "vy": 0,
+          "gravity": 0,
+          "inventory": {},
+          "quests": [
+            "ACTIVE",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED"
+          ],
+          "objective": "Explore the cozy Village Square.",
+          "health": 5,
+          "won": false,
+          "lost": false,
+          "dialogue": [],
+          "unlocked": [],
+          "activated": [],
+          "actors": [
+            {
+              "id": "village_square",
+              "kind": "landmark",
+              "x": 816,
+              "y": 240,
+              "health": 2
+            },
+            {
+              "id": "piper",
+              "kind": "npc",
+              "x": 400,
+              "y": 368,
+              "health": 2
+            },
+            {
+              "id": "eliza",
+              "kind": "npc",
+              "x": 304,
+              "y": 240,
+              "health": 2
+            },
+            {
+              "id": "herb_one",
+              "kind": "item",
+              "x": 848,
+              "y": 688,
+              "health": 2
+            },
+            {
+              "id": "herb_two",
+              "kind": "item",
+              "x": 240,
+              "y": 720,
+              "health": 2
+            },
+            {
+              "id": "herb_three",
+              "kind": "item",
+              "x": 592,
+              "y": 176,
+              "health": 2
+            }
+          ],
+          "missingAssets": []
+        },
+        "asset_http_failures": []
+      }
+    },
+    {
+      "id": "top_down_horizontal_movement",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "before": 112,
+        "after": 142.99999999999994
+      }
+    },
+    {
+      "id": "top_down_vertical_movement",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "before_y": 80,
+        "after_y": 56.74999999999999
+      }
+    },
+    {
+      "id": "environment_collision",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "adjacent_wall": [
+          1,
+          1,
+          -1,
+          0,
+          "ArrowLeft"
+        ],
+        "after": [
+          42,
+          48
+        ]
+      }
+    },
+    {
+      "id": "quest_0_explore",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 783,
+        "y": 240,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Chat with Piper the baker about the village.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "village_square",
+            "kind": "landmark",
+            "x": 816,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "piper",
+            "kind": "npc",
+            "x": 400,
+            "y": 368,
+            "health": 2
+          },
+          {
+            "id": "eliza",
+            "kind": "npc",
+            "x": 304,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "herb_one",
+            "kind": "item",
+            "x": 848,
+            "y": 688,
+            "health": 2
+          },
+          {
+            "id": "herb_two",
+            "kind": "item",
+            "x": 240,
+            "y": 720,
+            "health": 2
+          },
+          {
+            "id": "herb_three",
+            "kind": "item",
+            "x": 592,
+            "y": 176,
+            "health": 2
+          }
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "dialogue_1",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": [
+        "Piper\nHello there, traveler! Enjoying the sunny village breeze?"
+      ]
+    },
+    {
+      "id": "quest_1_talk",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 367,
+        "y": 368,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Speak with Eliza the healer to learn about the missing herbs.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "village_square",
+            "kind": "landmark",
+            "x": 816,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "piper",
+            "kind": "npc",
+            "x": 400,
+            "y": 368,
+            "health": 2
+          },
+          {
+            "id": "eliza",
+            "kind": "npc",
+            "x": 304,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "herb_one",
+            "kind": "item",
+            "x": 848,
+            "y": 688,
+            "health": 2
+          },
+          {
+            "id": "herb_two",
+            "kind": "item",
+            "x": 240,
+            "y": 720,
+            "health": 2
+          },
+          {
+            "id": "herb_three",
+            "kind": "item",
+            "x": 592,
+            "y": 176,
+            "health": 2
+          }
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "dialogue_2",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": [
+        "Eliza\nWelcome, friend. I am in dire need of three magical herbs for my remedies."
+      ]
+    },
+    {
+      "id": "quest_2_talk",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 271,
+        "y": 240,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Find Sunpetal Leaf",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "village_square",
+            "kind": "landmark",
+            "x": 816,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "piper",
+            "kind": "npc",
+            "x": 400,
+            "y": 368,
+            "health": 2
+          },
+          {
+            "id": "eliza",
+            "kind": "npc",
+            "x": 304,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "herb_one",
+            "kind": "item",
+            "x": 848,
+            "y": 688,
+            "health": 2
+          },
+          {
+            "id": "herb_two",
+            "kind": "item",
+            "x": 240,
+            "y": 720,
+            "health": 2
+          },
+          {
+            "id": "herb_three",
+            "kind": "item",
+            "x": 592,
+            "y": 176,
+            "health": 2
+          }
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "inventory_3",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "sunpetal": 1
+      }
+    },
+    {
+      "id": "quest_3_collect",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 848,
+        "y": 688,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "sunpetal": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Find Moonmint Sprig",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "village_square",
+            "kind": "landmark",
+            "x": 816,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "piper",
+            "kind": "npc",
+            "x": 400,
+            "y": 368,
+            "health": 2
+          },
+          {
+            "id": "eliza",
+            "kind": "npc",
+            "x": 304,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "herb_two",
+            "kind": "item",
+            "x": 240,
+            "y": 720,
+            "health": 2
+          },
+          {
+            "id": "herb_three",
+            "kind": "item",
+            "x": 592,
+            "y": 176,
+            "health": 2
+          }
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "inventory_4",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "sunpetal": 1,
+        "moonmint": 1
+      }
+    },
+    {
+      "id": "quest_4_collect",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 240,
+        "y": 720,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "sunpetal": 1,
+          "moonmint": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED"
+        ],
+        "objective": "Find Stardrop Blossom",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "village_square",
+            "kind": "landmark",
+            "x": 816,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "piper",
+            "kind": "npc",
+            "x": 400,
+            "y": 368,
+            "health": 2
+          },
+          {
+            "id": "eliza",
+            "kind": "npc",
+            "x": 304,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "herb_three",
+            "kind": "item",
+            "x": 592,
+            "y": 176,
+            "health": 2
+          }
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "inventory_5",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "sunpetal": 1,
+        "moonmint": 1,
+        "stardrop": 1
+      }
+    },
+    {
+      "id": "quest_5_collect",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 592,
+        "y": 176,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "sunpetal": 1,
+          "moonmint": 1,
+          "stardrop": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE"
+        ],
+        "objective": "Deliver the magical herbs to Eliza the healer.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "village_square",
+            "kind": "landmark",
+            "x": 816,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "piper",
+            "kind": "npc",
+            "x": 400,
+            "y": 368,
+            "health": 2
+          },
+          {
+            "id": "eliza",
+            "kind": "npc",
+            "x": 304,
+            "y": 240,
+            "health": 2
+          }
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "dialogue_6",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": [
+        "Eliza\nWonderful! These herbs are fresh and full of magic. Thank you so much!"
+      ]
+    },
+    {
+      "id": "quest_6_deliver",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 271,
+        "y": 240,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "sunpetal": 0,
+          "moonmint": 0,
+          "stardrop": 0
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED"
+        ],
+        "objective": "All quests complete \u2014 use the glowing exit.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "village_square",
+            "kind": "landmark",
+            "x": 816,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "piper",
+            "kind": "npc",
+            "x": 400,
+            "y": 368,
+            "health": 2
+          },
+          {
+            "id": "eliza",
+            "kind": "npc",
+            "x": 304,
+            "y": 240,
+            "health": 2
+          }
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "adventure_completion",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 1104,
+        "y": 432,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "sunpetal": 0,
+          "moonmint": 0,
+          "stardrop": 0
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED"
+        ],
+        "objective": "All quests complete \u2014 use the glowing exit.",
+        "health": 5,
+        "won": true,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "village_square",
+            "kind": "landmark",
+            "x": 816,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "piper",
+            "kind": "npc",
+            "x": 400,
+            "y": 368,
+            "health": 2
+          },
+          {
+            "id": "eliza",
+            "kind": "npc",
+            "x": 304,
+            "y": 240,
+            "health": 2
+          }
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "whole_game_restart",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 112,
+        "y": 432,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Explore the cozy Village Square.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "village_square",
+            "kind": "landmark",
+            "x": 816,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "piper",
+            "kind": "npc",
+            "x": 400,
+            "y": 368,
+            "health": 2
+          },
+          {
+            "id": "eliza",
+            "kind": "npc",
+            "x": 304,
+            "y": 240,
+            "health": 2
+          },
+          {
+            "id": "herb_one",
+            "kind": "item",
+            "x": 848,
+            "y": 688,
+            "health": 2
+          },
+          {
+            "id": "herb_two",
+            "kind": "item",
+            "x": 240,
+            "y": 720,
+            "health": 2
+          },
+          {
+            "id": "herb_three",
+            "kind": "item",
+            "x": 592,
+            "y": 176,
+            "health": 2
+          }
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": []
+    }
+  ],
+  "page_errors": [],
+  "scope": "Controlled placement, real keyboard movement/collision/interactions/projectiles. Not autonomous navigation or arbitrary prompt fidelity certification."
+}

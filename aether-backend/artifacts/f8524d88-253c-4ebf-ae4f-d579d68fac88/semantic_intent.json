@@ -1,0 +1,10 @@
+{
+  "genre": "runner",
+  "loop": "Deterministic fixture interpretation",
+  "control": "auto_jump",
+  "requirements": [],
+  "provenance": {
+    "provider": "fixture",
+    "live": false
+  }
+}

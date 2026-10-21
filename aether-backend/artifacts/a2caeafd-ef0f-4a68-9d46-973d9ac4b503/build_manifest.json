@@ -1,0 +1,11 @@
+{
+  "runtime": "Phaser 3 Arcade",
+  "genre": "platformer",
+  "schema_version": "2.0",
+  "seed": 3791054245,
+  "game_url": "http://localhost:5173/studio/play/a2caeafd-ef0f-4a68-9d46-973d9ac4b503",
+  "capabilities": [
+    "double_jump"
+  ],
+  "moving_platforms": false
+}

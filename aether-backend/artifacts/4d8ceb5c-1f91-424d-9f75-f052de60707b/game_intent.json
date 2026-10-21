@@ -1,0 +1,115 @@
+{
+  "original_prompt": "make a top down game \nGAMELOOP:\nplayer has to evade enemy bullets and survive for as long as player can \n\nplayer has 3 health \neach enemy spawn at random places \nenemies have different types (enemies can chase player, shoot bullets )\nthe enemy spawned will have its type(chaser , or bullet shooting ) at random \n\nthe enemy type can shoot will shoot 5 bullets after 1 second each and then die",
+  "genre": "arena_survival",
+  "semantic": {
+    "genre": "arena_survival",
+    "loop": "Player has to evade enemy bullets and survive for as long as player can",
+    "control": "top_down",
+    "requirements": [
+      {
+        "source": "player has to evade enemy bullets and survive for as long as player can",
+        "meaning": "Survive as long as possible by dodging enemy bullets in a top-down arena",
+        "capability": "endless_survival",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "Check that the game runs indefinitely until the player's health is depleted.",
+        "biomes": [],
+        "count": null,
+        "interval_ms": null,
+        "enemy_types": [],
+        "scope": "game"
+      },
+      {
+        "source": "each enemy spawn at random places",
+        "meaning": "Enemies spawn dynamically at random locations across the map",
+        "capability": "random_enemy_spawns",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "Verify that enemies appear at varying, randomized screen coordinates.",
+        "biomes": [],
+        "count": null,
+        "interval_ms": null,
+        "enemy_types": [],
+        "scope": "game"
+      },
+      {
+        "source": "enemies have different types (enemies can chase player, shoot bullets )",
+        "meaning": "Two enemy roles exist: chasers that follow the player and shooters that fire projectiles",
+        "capability": "enemy_chaser",
+        "status": "planned",
+        "depends_on": [
+          "random_enemy_spawns"
+        ],
+        "verification": "Confirm both chaser and shooter enemy behaviors function as intended.",
+        "biomes": [],
+        "count": null,
+        "interval_ms": null,
+        "enemy_types": [
+          "chaser",
+          "shooter"
+        ],
+        "scope": "game"
+      },
+      {
+        "source": "enemies have different types (enemies can chase player, shoot bullets )",
+        "meaning": "Shooter enemies spawn and fire projectiles toward the player",
+        "capability": "enemy_shooter",
+        "status": "planned",
+        "depends_on": [
+          "random_enemy_spawns"
+        ],
+        "verification": "Confirm that shooter enemies fire bullets at the player.",
+        "biomes": [],
+        "count": null,
+        "interval_ms": null,
+        "enemy_types": [
+          "shooter"
+        ],
+        "scope": "game"
+      },
+      {
+        "source": "the enemy type can shoot will shoot 5 bullets after 1 second each and then die",
+        "meaning": "Shooter emits 5 shots spaced 1000ms apart before lifecycle ends in death",
+        "capability": "emitter_lifecycle",
+        "status": "planned",
+        "depends_on": [
+          "enemy_shooter"
+        ],
+        "verification": "Verify shooter fires exactly 5 bullets at 1s intervals and is destroyed afterward.",
+        "biomes": [],
+        "count": 5,
+        "interval_ms": 1000,
+        "enemy_types": [],
+        "scope": "game"
+      },
+      {
+        "source": "player has 3 health",
+        "meaning": "Player starts with 3 health points and takes damage from enemy attacks",
+        "capability": "player_health",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "Verify player takes 3 hits before game over.",
+        "biomes": [],
+        "count": 3,
+        "interval_ms": null,
+        "enemy_types": [],
+        "scope": "game"
+      },
+      {
+        "source": "survive for as long as player can",
+        "meaning": "Score increases based on survival duration",
+        "capability": "survival_score",
+        "status": "planned",
+        "depends_on": [
+          "endless_survival"
+        ],
+        "verification": "Verify that a timer score increments while surviving.",
+        "biomes": [],
+        "count": null,
+        "interval_ms": null,
+        "enemy_types": [],
+        "scope": "game"
+      }
+    ]
+  }
+}

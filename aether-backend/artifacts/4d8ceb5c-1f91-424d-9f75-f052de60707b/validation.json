@@ -1,0 +1,10 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "typed_survival_contract",
+      "passed": true
+    }
+  ],
+  "scope": "Strict typed contract; runtime checks follow"
+}

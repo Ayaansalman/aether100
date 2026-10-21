@@ -1,0 +1,61 @@
+{
+  "title": "Whispering Woods",
+  "premise": "A tranquil journey through a peaceful forest filled with glowing crystals and gentle breezes. No dangers await, allowing for a relaxing exploration.",
+  "genre": "platformer",
+  "theme": "forest",
+  "difficulty": "relaxed",
+  "objective": "collect_and_exit",
+  "abilities": [
+    "double_jump"
+  ],
+  "checkpoints": true,
+  "moving_platforms": false,
+  "sections": [
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false
+    },
+    {
+      "kind": "meadow",
+      "length": 7,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false
+    },
+    {
+      "kind": "meadow",
+      "length": 8,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false
+    },
+    {
+      "kind": "ruins",
+      "length": 6,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false
+    },
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false
+    }
+  ],
+  "unsupported": [],
+  "design_notes": [
+    "Enemies and hazards have been entirely excluded to ensure a peaceful experience.",
+    "Crystals serve as the primary collectible objective across all meadow and ruin sections.",
+    "Checkpoints are placed liberally to maintain the relaxed atmosphere."
+  ]
+}

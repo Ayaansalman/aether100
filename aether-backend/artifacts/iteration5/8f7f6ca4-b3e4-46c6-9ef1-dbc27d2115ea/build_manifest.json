@@ -1,0 +1,11 @@
+{
+  "runtime": "Phaser 3 Arcade",
+  "adapter": "AdventureScene",
+  "genre": "adventure",
+  "schema_version": "2.1",
+  "seed": 42,
+  "game_url": "http://localhost:5174/studio/play/8f7f6ca4-b3e4-46c6-9ef1-dbc27d2115ea",
+  "area_count": 1,
+  "combat": false,
+  "gravity": 0
+}

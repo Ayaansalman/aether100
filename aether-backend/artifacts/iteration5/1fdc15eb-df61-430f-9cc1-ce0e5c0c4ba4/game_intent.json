@@ -1,0 +1,83 @@
+{
+  "original_prompt": "Create a dark top-down dungeon adventure where I explore ancient ruins, fight monsters, collect a key, activate a magical switch, and unlock the final chamber containing a treasure.",
+  "genre": "adventure",
+  "setting": "dark",
+  "gameplay": {
+    "combat": true,
+    "quests": [
+      {
+        "kind": "talk",
+        "target": "hermit",
+        "count": 1,
+        "text": "Speak with Eldrin the hermit to learn of the dungeon's perils.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "defeat",
+        "target": "shadow_fiend",
+        "count": 1,
+        "text": "Defeat the Shadow Fiend guarding the outer ruins.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "dungeon_key",
+        "count": 1,
+        "text": "Collect the Ancient Key from the ruins floor.",
+        "item": "dungeon_key",
+        "delivery_items": {}
+      },
+      {
+        "kind": "explore",
+        "target": "portal_landmark",
+        "count": 1,
+        "text": "Explore the Sanctuary Gate to enter the Inner Sanctuary.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "activate",
+        "target": "magic_switch",
+        "count": 1,
+        "text": "Activate the Runed Switch in the inner chamber.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "unlock",
+        "target": "inner_door",
+        "count": 1,
+        "text": "Unlock the Vault Door using the key and activated switch.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "golden_chalice",
+        "count": 1,
+        "text": "Claim the Golden Chalice from the final chamber.",
+        "item": "golden_chalice",
+        "delivery_items": {}
+      }
+    ]
+  },
+  "areas": [
+    {
+      "name": "Ruined Antechamber",
+      "environment": "ruins"
+    },
+    {
+      "name": "Inner Sanctuary",
+      "environment": "dungeon"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 3985
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "changes": [
+    {
+      "field": "quest.text",
+      "before": "Explore the ancient ruin shrine in the verdant garden.",
+      "after": "Discover Ancient Ruin Shrine",
+      "reason": "Removed spatial claim not represented by a placed actor"
+    }
+  ],
+  "scope": "Bounded explicit feature/resource guards, not general semantic fidelity certification"
+}

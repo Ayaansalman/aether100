@@ -1,0 +1,1863 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "genre_assets_gravity",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "snapshot": {
+          "ready": true,
+          "generation": 1,
+          "genre": "adventure",
+          "area": 0,
+          "x": 112,
+          "y": 464,
+          "vx": 0,
+          "vy": 0,
+          "gravity": 0,
+          "inventory": {},
+          "quests": [
+            "ACTIVE",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED"
+          ],
+          "objective": "Defeat the shadow fiend guarding the corridors.",
+          "health": 5,
+          "won": false,
+          "lost": false,
+          "dialogue": [],
+          "unlocked": [],
+          "activated": [],
+          "actors": [
+            {
+              "id": "shadow_guardian",
+              "kind": "enemy",
+              "x": 304,
+              "y": 720,
+              "health": 2,
+              "body": {
+                "x": 294,
+                "y": 710,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            },
+            {
+              "id": "cell_key",
+              "kind": "item",
+              "x": 208,
+              "y": 432,
+              "health": 2,
+              "body": {
+                "x": 196,
+                "y": 424,
+                "width": 24,
+                "height": 16,
+                "enabled": true
+              }
+            },
+            {
+              "id": "heavy_door",
+              "kind": "door",
+              "x": 624,
+              "y": 464,
+              "health": 2,
+              "body": {
+                "x": 608,
+                "y": 448,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            }
+          ],
+          "assetPack": "ninja_adventure",
+          "playerTexture": "ninja_ninjablue",
+          "playerFrame": 0,
+          "animation": "ninja_ninjablue:down:idle",
+          "selectedAssets": [
+            "ninja_chest",
+            "ninja_gem",
+            "ninja_hearts",
+            "ninja_herb",
+            "ninja_key",
+            "ninja_ninjablue",
+            "ninja_projectile",
+            "ninja_skullblue",
+            "ninja_smoke",
+            "ninja_terrain"
+          ],
+          "missingAssets": []
+        },
+        "asset_http_failures": []
+      }
+    },
+    {
+      "id": "top_down_horizontal_movement",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "before": 112,
+        "after": 140.4166666666666
+      }
+    },
+    {
+      "id": "top_down_vertical_movement",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "before_y": 400,
+        "after_y": 379.3333333333335
+      }
+    },
+    {
+      "id": "registered_animation_frames",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "observed_frames": [
+          7,
+          11,
+          11,
+          15,
+          7,
+          11,
+          11
+        ],
+        "asset": "ninja_ninjablue"
+      }
+    },
+    {
+      "id": "directional_art_and_pack",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "directions": [
+          "ninja_ninjablue:left:idle",
+          "ninja_ninjablue:up:idle",
+          "ninja_ninjablue:down:idle"
+        ],
+        "selected_assets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ]
+      }
+    },
+    {
+      "id": "environment_collision",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "adjacent_wall": [
+          3,
+          11,
+          -1,
+          0,
+          "ArrowLeft"
+        ],
+        "after": [
+          106,
+          368
+        ]
+      }
+    },
+    {
+      "id": "enemy_movement",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "before": {
+          "id": "shadow_guardian",
+          "kind": "enemy",
+          "x": 304,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 294,
+            "y": 710,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        "after": {
+          "id": "shadow_guardian",
+          "kind": "enemy",
+          "x": 278.6999999999995,
+          "y": 720,
+          "health": 2,
+          "body": {
+            "x": 268.6999999999995,
+            "y": 710,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        }
+      }
+    },
+    {
+      "id": "combat_health_loss",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 274.2999999999994,
+        "y": 720,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Defeat the shadow fiend guarding the corridors.",
+        "health": 0,
+        "won": false,
+        "lost": true,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "shadow_guardian",
+            "kind": "enemy",
+            "x": 277.59999999999945,
+            "y": 720,
+            "health": 2,
+            "body": {
+              "x": 267.59999999999945,
+              "y": 710,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "cell_key",
+            "kind": "item",
+            "x": 208,
+            "y": 432,
+            "health": 2,
+            "body": {
+              "x": 196,
+              "y": 424,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "heavy_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "restart_after_loss",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 112,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Defeat the shadow fiend guarding the corridors.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "shadow_guardian",
+            "kind": "enemy",
+            "x": 304,
+            "y": 720,
+            "health": 2,
+            "body": {
+              "x": 294,
+              "y": 710,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "cell_key",
+            "kind": "item",
+            "x": 208,
+            "y": 432,
+            "health": 2,
+            "body": {
+              "x": 196,
+              "y": 424,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "heavy_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "locked_door_requires_resources",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 590,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Defeat the shadow fiend guarding the corridors.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [
+          "Garden Gate\nGarden Gate is sealed. Requires: iron_key."
+        ],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "shadow_guardian",
+            "kind": "enemy",
+            "x": 304,
+            "y": 720,
+            "health": 2,
+            "body": {
+              "x": 294,
+              "y": 710,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "cell_key",
+            "kind": "item",
+            "x": 208,
+            "y": 432,
+            "health": 2,
+            "body": {
+              "x": 196,
+              "y": 424,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "heavy_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "combat_shadow_guardian",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 209.61666666666613,
+        "y": 720,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Collect the iron key from the dark depths.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "cell_key",
+            "kind": "item",
+            "x": 208,
+            "y": 432,
+            "health": 2,
+            "body": {
+              "x": 196,
+              "y": 424,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "heavy_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_0_defeat",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 209.61666666666613,
+        "y": 720,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Collect the iron key from the dark depths.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "cell_key",
+            "kind": "item",
+            "x": 208,
+            "y": 432,
+            "health": 2,
+            "body": {
+              "x": 196,
+              "y": 424,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "heavy_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "inventory_1",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "iron_key": 1
+      }
+    },
+    {
+      "id": "quest_1_collect",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 208,
+        "y": 432,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "iron_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Unlock the garden gate using the iron key.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "heavy_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "sealed_passage_collision",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 600,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "iron_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Unlock the garden gate using the iron key.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "heavy_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "unlocked_passage_traversal",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 681.416666666668,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "iron_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Defeat the thorn crawler in the overgrown ruins.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "heavy_door"
+        ],
+        "activated": [],
+        "actors": [
+          {
+            "id": "heavy_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": false
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_2_unlock",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 681.416666666668,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "iron_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Defeat the thorn crawler in the overgrown ruins.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "heavy_door"
+        ],
+        "activated": [],
+        "actors": [
+          {
+            "id": "heavy_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": false
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "area_transition",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 112,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "iron_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Defeat the thorn crawler in the overgrown ruins.",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "heavy_door"
+        ],
+        "activated": [],
+        "actors": [
+          {
+            "id": "plant_beast",
+            "kind": "enemy",
+            "x": 368,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 358,
+              "y": 678,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "magical_switch",
+            "kind": "switch",
+            "x": 176,
+            "y": 496,
+            "health": 2,
+            "body": {
+              "x": 160,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "final_vault",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "golden_treasure",
+            "kind": "treasure",
+            "x": 432,
+            "y": 752,
+            "health": 2,
+            "body": {
+              "x": 416,
+              "y": 736,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "combat_plant_beast",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 270.6999999999989,
+        "y": 688,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "iron_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED"
+        ],
+        "objective": "Activate the ancient magical switch in the garden.",
+        "health": 3,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "heavy_door"
+        ],
+        "activated": [],
+        "actors": [
+          {
+            "id": "magical_switch",
+            "kind": "switch",
+            "x": 176,
+            "y": 496,
+            "health": 2,
+            "body": {
+              "x": 160,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "final_vault",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "golden_treasure",
+            "kind": "treasure",
+            "x": 432,
+            "y": 752,
+            "health": 2,
+            "body": {
+              "x": 416,
+              "y": 736,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_3_defeat",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 270.6999999999989,
+        "y": 688,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "iron_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED"
+        ],
+        "objective": "Activate the ancient magical switch in the garden.",
+        "health": 3,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "heavy_door"
+        ],
+        "activated": [],
+        "actors": [
+          {
+            "id": "magical_switch",
+            "kind": "switch",
+            "x": 176,
+            "y": 496,
+            "health": 2,
+            "body": {
+              "x": 160,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "final_vault",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "golden_treasure",
+            "kind": "treasure",
+            "x": 432,
+            "y": 752,
+            "health": 2,
+            "body": {
+              "x": 416,
+              "y": 736,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_4_activate",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 143,
+        "y": 496,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "iron_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE"
+        ],
+        "objective": "Unlock the vault door to access the final chamber.",
+        "health": 3,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "heavy_door"
+        ],
+        "activated": [
+          "magical_switch"
+        ],
+        "actors": [
+          {
+            "id": "magical_switch",
+            "kind": "switch",
+            "x": 176,
+            "y": 496,
+            "health": 2,
+            "body": {
+              "x": 160,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "final_vault",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "golden_treasure",
+            "kind": "treasure",
+            "x": 432,
+            "y": 752,
+            "health": 2,
+            "body": {
+              "x": 416,
+              "y": 736,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "sealed_passage_collision",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 600,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "iron_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE"
+        ],
+        "objective": "Unlock the vault door to access the final chamber.",
+        "health": 3,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "heavy_door"
+        ],
+        "activated": [
+          "magical_switch"
+        ],
+        "actors": [
+          {
+            "id": "magical_switch",
+            "kind": "switch",
+            "x": 176,
+            "y": 496,
+            "health": 2,
+            "body": {
+              "x": 160,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "final_vault",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "golden_treasure",
+            "kind": "treasure",
+            "x": 432,
+            "y": 752,
+            "health": 2,
+            "body": {
+              "x": 416,
+              "y": 736,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "unlocked_passage_traversal",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 686.5833333333347,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "iron_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED"
+        ],
+        "objective": "All quests complete \u2014 use the glowing exit.",
+        "health": 3,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "heavy_door",
+          "final_vault"
+        ],
+        "activated": [
+          "magical_switch"
+        ],
+        "actors": [
+          {
+            "id": "magical_switch",
+            "kind": "switch",
+            "x": 176,
+            "y": 496,
+            "health": 2,
+            "body": {
+              "x": 160,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "final_vault",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": false
+            }
+          },
+          {
+            "id": "golden_treasure",
+            "kind": "treasure",
+            "x": 432,
+            "y": 752,
+            "health": 2,
+            "body": {
+              "x": 416,
+              "y": 736,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_5_unlock",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 686.5833333333347,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "iron_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED"
+        ],
+        "objective": "All quests complete \u2014 use the glowing exit.",
+        "health": 3,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "heavy_door",
+          "final_vault"
+        ],
+        "activated": [
+          "magical_switch"
+        ],
+        "actors": [
+          {
+            "id": "magical_switch",
+            "kind": "switch",
+            "x": 176,
+            "y": 496,
+            "health": 2,
+            "body": {
+              "x": 160,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "final_vault",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": false
+            }
+          },
+          {
+            "id": "golden_treasure",
+            "kind": "treasure",
+            "x": 432,
+            "y": 752,
+            "health": 2,
+            "body": {
+              "x": 416,
+              "y": 736,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "adventure_completion",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 4,
+        "genre": "adventure",
+        "area": 1,
+        "x": 976,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "iron_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED"
+        ],
+        "objective": "All quests complete \u2014 use the glowing exit.",
+        "health": 3,
+        "won": true,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "heavy_door",
+          "final_vault"
+        ],
+        "activated": [
+          "magical_switch"
+        ],
+        "actors": [
+          {
+            "id": "magical_switch",
+            "kind": "switch",
+            "x": 176,
+            "y": 496,
+            "health": 2,
+            "body": {
+              "x": 160,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "final_vault",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": false
+            }
+          },
+          {
+            "id": "golden_treasure",
+            "kind": "treasure",
+            "x": 432,
+            "y": 752,
+            "health": 2,
+            "body": {
+              "x": 416,
+              "y": 736,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "whole_game_restart",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 5,
+        "genre": "adventure",
+        "area": 0,
+        "x": 112,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Defeat the shadow fiend guarding the corridors.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "shadow_guardian",
+            "kind": "enemy",
+            "x": 304,
+            "y": 720,
+            "health": 2,
+            "body": {
+              "x": 294,
+              "y": 710,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "cell_key",
+            "kind": "item",
+            "x": 208,
+            "y": 432,
+            "health": 2,
+            "body": {
+              "x": 196,
+              "y": 424,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "heavy_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": []
+    }
+  ],
+  "page_errors": [],
+  "scope": "Controlled placement, real keyboard movement/collision/interactions/projectiles. Not autonomous navigation or arbitrary prompt fidelity certification."
+}

@@ -1,0 +1,15 @@
+{
+  "changes": [
+    {
+      "field": "unsupported",
+      "before": "Player attacks, weapons, and offensive abilities",
+      "reason": "This category was not requested by the user; raw model response retained"
+    },
+    {
+      "field": "unsupported",
+      "before": "Quests, NPCs, doors, inventory, and collectibles",
+      "reason": "This category was not requested by the user; raw model response retained"
+    }
+  ],
+  "scope": "Known unsolicited warning categories only; unknown limitations are retained"
+}

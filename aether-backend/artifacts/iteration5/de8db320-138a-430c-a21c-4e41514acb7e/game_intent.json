@@ -1,0 +1,75 @@
+{
+  "original_prompt": "Create a dual themed top-down dungeon adventure with one half of the dungeon in dark themed and the other half in flower greenish garden themed area where I explore ancient ruins, fight monsters, collect a key, activate a magical switch, and unlock the final chamber containing a treasure.",
+  "genre": "adventure",
+  "setting": "dark",
+  "gameplay": {
+    "combat": true,
+    "quests": [
+      {
+        "kind": "defeat",
+        "target": "shadow_guardian",
+        "count": 1,
+        "text": "Defeat the shadow fiend guarding the corridors.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "cell_key",
+        "count": 1,
+        "text": "Collect the iron key from the dark depths.",
+        "item": "iron_key",
+        "delivery_items": {}
+      },
+      {
+        "kind": "unlock",
+        "target": "heavy_door",
+        "count": 1,
+        "text": "Unlock the garden gate using the iron key.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "defeat",
+        "target": "plant_beast",
+        "count": 1,
+        "text": "Defeat the thorn crawler in the overgrown ruins.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "activate",
+        "target": "magical_switch",
+        "count": 1,
+        "text": "Activate the ancient magical switch in the garden.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "unlock",
+        "target": "final_vault",
+        "count": 1,
+        "text": "Unlock the vault door to access the final chamber.",
+        "item": "",
+        "delivery_items": {}
+      }
+    ]
+  },
+  "areas": [
+    {
+      "name": "Shadowed Halls",
+      "environment": "dungeon"
+    },
+    {
+      "name": "Verdant Garden",
+      "environment": "ruins"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 3443
+  }
+}

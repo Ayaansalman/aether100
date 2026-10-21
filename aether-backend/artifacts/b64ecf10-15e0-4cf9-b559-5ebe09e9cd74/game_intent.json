@@ -1,0 +1,12 @@
+{
+  "original_prompt": "Make a platformer set inside a frozen underground cavern. The player must navigate slippery platforms, avoid falling icicles, collect ancient relics, and reach the exit. Make it challenging but fair, with a cold atmospheric environment.",
+  "genre": "platformer",
+  "setting": "forest",
+  "requested_mechanics": [],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "fixture",
+    "model": null,
+    "live": false
+  }
+}

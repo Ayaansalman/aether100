@@ -1,0 +1,105 @@
+{
+  "title": "Factory Floor Overdrive",
+  "premise": "Navigate through a hazard-filled industrial complex guarded by rogue robotic units and dangerous moving machinery to shut down the central core.",
+  "genre": "platformer",
+  "theme": "industrial",
+  "difficulty": "balanced",
+  "objective": "collect_and_exit",
+  "abilities": [
+    "double_jump",
+    "dash"
+  ],
+  "checkpoints": true,
+  "moving_platforms": true,
+  "slippery": false,
+  "falling_icicles": false,
+  "timed_hazards": true,
+  "exit_indicator": "pulse",
+  "collectible": "relics",
+  "level_count": 3,
+  "topology": "journey",
+  "sections": [
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "bridge",
+      "length": 6,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "factory",
+      "length": 8,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "chase"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 8,
+      "elevation": 2,
+      "gap": 3,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "shooter"
+    },
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol"
+    }
+  ],
+  "unsupported": [],
+  "design_notes": [
+    "Industrial aesthetic with dark metallic tiles and glowing hazard lights.",
+    "Gradual difficulty scaling from simple patrol encounters to complex moving platform timed hazards."
+  ],
+  "requested_features": [
+    {
+      "source": "industrial",
+      "capability": "factory_environment",
+      "description": "Industrial theme requested for the setting."
+    },
+    {
+      "source": "robotic enemies",
+      "capability": "robots",
+      "description": "Enemies themed as robots across encounters."
+    },
+    {
+      "source": "moving platforms",
+      "capability": "moving_platforms",
+      "description": "Moving platforms enabled throughout the stages."
+    },
+    {
+      "source": "dangerous machinery",
+      "capability": "timed_hazards",
+      "description": "Timed machinery hazards implemented in the factory sections."
+    },
+    {
+      "source": "checkpoints",
+      "capability": "checkpoints",
+      "description": "Checkpoints enabled for progress saving."
+    },
+    {
+      "source": "multiple stages",
+      "capability": "multiple_levels",
+      "description": "Set level count to multiple stages."
+    }
+  ]
+}

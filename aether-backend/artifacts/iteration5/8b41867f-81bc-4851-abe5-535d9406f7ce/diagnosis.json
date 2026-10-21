@@ -1,0 +1,127 @@
+{
+  "failures": [
+    {
+      "id": "restart_after_loss",
+      "passed": false,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 112,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Defeat the patrolling guardian",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "guardian",
+            "kind": "enemy",
+            "x": 318.6666666666671,
+            "y": 752,
+            "health": 2,
+            "body": {
+              "x": 308.6666666666671,
+              "y": 742,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "stalker",
+            "kind": "enemy",
+            "x": 126.88801589528566,
+            "y": 478.88801589528566,
+            "health": 2,
+            "body": {
+              "x": 116.88801589528566,
+              "y": 468.88801589528566,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "relic",
+            "kind": "item",
+            "x": 240,
+            "y": 688,
+            "health": 2,
+            "body": {
+              "x": 228,
+              "y": 680,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "rune",
+            "kind": "switch",
+            "x": 144,
+            "y": 752,
+            "health": 2,
+            "body": {
+              "x": 128,
+              "y": 736,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "seal",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skullblue",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    }
+  ],
+  "repairs_applied": 0
+}

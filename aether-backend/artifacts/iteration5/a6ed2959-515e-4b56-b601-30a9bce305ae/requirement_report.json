@@ -1,0 +1,48 @@
+{
+  "overall": "PASS",
+  "requirements": [
+    {
+      "id": "quest_0",
+      "source": "Explore the cozy Village Square.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_1",
+      "source": "Chat with Piper the baker about the village.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_2",
+      "source": "Speak with Eliza the healer to learn about the missing herbs.",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_3",
+      "source": "Find Sunpetal Leaf",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_4",
+      "source": "Find Moonmint Sprig",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_5",
+      "source": "Find Stardrop Blossom",
+      "constructed": true,
+      "status": "verified"
+    },
+    {
+      "id": "quest_6",
+      "source": "Deliver the magical herbs to Eliza the healer.",
+      "constructed": true,
+      "status": "verified"
+    }
+  ],
+  "scope": "Developer rebuild; browser re-verification pending"
+}

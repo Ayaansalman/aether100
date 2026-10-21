@@ -1,0 +1,54 @@
+{
+  "original_prompt": "Create an Ansimuz Tiny RPG top-down forest adventure. Explore a mysterious grove, fight monsters, and collect a gem.",
+  "genre": "adventure",
+  "setting": "woodland",
+  "gameplay": {
+    "combat": true,
+    "quests": [
+      {
+        "kind": "defeat",
+        "target": "guardian",
+        "count": 1,
+        "text": "Defeat the patrolling guardian",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "defeat",
+        "target": "stalker",
+        "count": 1,
+        "text": "Defeat the stalking monster",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "relic",
+        "count": 1,
+        "text": "Recover the lost artifact",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "explore",
+        "target": "vista",
+        "count": 1,
+        "text": "Discover the hidden sanctuary",
+        "item": "",
+        "delivery_items": {}
+      }
+    ]
+  },
+  "areas": [
+    {
+      "name": "Whispering Forest",
+      "environment": "forest"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "fixture",
+    "model": null,
+    "live": false
+  }
+}

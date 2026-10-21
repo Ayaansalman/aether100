@@ -1,0 +1,72 @@
+{
+  "pack_id": "ninja_adventure",
+  "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+  "redistribution": "CC0 allowlist; excludes raw downloads, demo source and unreviewed resources",
+  "files": [
+    {
+      "url": "/assets/adventure/library/ninja_adventure/interactive_object/ninja_chest.png",
+      "sha256": "e34fcd94b0224f06c7740adb5e20ed4a6a9309340025f5ed281e4dae73f31895",
+      "license": "CC0-1.0",
+      "source_path": "Items/Treasure/LittleTreasureChest.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/collectible/ninja_gem.png",
+      "sha256": "5a2d46af4249646dedf54b6c864029af17c283a0fabdc2efa2348a90fd20f3b8",
+      "license": "CC0-1.0",
+      "source_path": "Items/Resource/GemGreen.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/ui/ninja_hearts.png",
+      "sha256": "f1163b91560c5097ac1de4f26470abaa9e3461f3bc4a8685fd7daae2d8cabb61",
+      "license": "CC0-1.0",
+      "source_path": "Ui/Receptacle/Heart.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/collectible/ninja_herb.png",
+      "sha256": "1f507bb591e0b2fb4eea40ca7a39c99929ab446e15ab9373dd4e8d89418b9a75",
+      "license": "CC0-1.0",
+      "source_path": "Items/Resource/Grass.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/collectible/ninja_key.png",
+      "sha256": "4f2d60167a4c2584a9e47b7fd505475de89eb4a592e10b21beebfd71e4864aa7",
+      "license": "CC0-1.0",
+      "source_path": "Items/Treasure/GoldKey.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/character/ninja_ninjablue.png",
+      "sha256": "f2dd61a264c251b81e63da7a28ab0fdccd261b807e5fa7d1832a468e14a21078",
+      "license": "CC0-1.0",
+      "source_path": "Actor/Character/NinjaBlue/SpriteSheet.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/vfx/ninja_projectile.png",
+      "sha256": "584ac848f5ff1998db2a28bb160482387cd3a59a5ec8a486684bf617d4e04829",
+      "license": "CC0-1.0",
+      "source_path": "Items/Projectile/Kunai.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/enemy/ninja_skull.png",
+      "sha256": "6d2e9470a95303610de245e172c39d039aca53c74dbea56f4075fe8d8e92857f",
+      "license": "CC0-1.0",
+      "source_path": "Actor/Monster/Skull/SpriteSheet.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/vfx/ninja_smoke.png",
+      "sha256": "33b2fc9c855a3dfc620f3bc5e494ab08e559b29737d72ea0b80283b779e5023d",
+      "license": "CC0-1.0",
+      "source_path": "Fx/Smoke/Smoke/SpriteSheet.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/environment/ninja_terrain.png",
+      "sha256": "c881ef263704424aebf8410f0f59deccaf6eeb1c40e756f7e4bc462068cac792",
+      "license": "CC0-1.0",
+      "source_path": "Backgrounds/Tilesets/TilesetField.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/LICENSE.txt",
+      "license": "CC0-1.0",
+      "sha256": "9bc2cd77030dd73fd2497c5729556a11524fa04099d8351bc527fd4d4c31b916"
+    }
+  ]
+}

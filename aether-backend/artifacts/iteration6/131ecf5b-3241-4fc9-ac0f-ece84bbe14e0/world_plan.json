@@ -1,0 +1,86 @@
+{
+  "seed": 42,
+  "areas": [
+    {
+      "name": "Woodland Village",
+      "zones": [
+        {
+          "name": "Village square",
+          "x": 13,
+          "y": 17
+        },
+        {
+          "name": "Herbalist clearing",
+          "x": 36,
+          "y": 9
+        },
+        {
+          "name": "Deepwood grove",
+          "x": 38,
+          "y": 24
+        }
+      ],
+      "buildings": [
+        {
+          "x": 19,
+          "y": 10,
+          "variant": 0
+        },
+        {
+          "x": 5,
+          "y": 23,
+          "variant": 1
+        },
+        {
+          "x": 5,
+          "y": 10,
+          "variant": 0
+        }
+      ],
+      "relationships": [
+        {
+          "actor": "healer_elena",
+          "kind": "npc",
+          "x": 20,
+          "y": 14,
+          "requires": []
+        },
+        {
+          "actor": "villager_bram",
+          "kind": "npc",
+          "x": 16,
+          "y": 16,
+          "requires": []
+        },
+        {
+          "actor": "village_square",
+          "kind": "landmark",
+          "x": 13,
+          "y": 15,
+          "requires": []
+        },
+        {
+          "actor": "herb_one",
+          "kind": "item",
+          "x": 35,
+          "y": 8,
+          "requires": []
+        },
+        {
+          "actor": "herb_two",
+          "kind": "item",
+          "x": 36,
+          "y": 17,
+          "requires": []
+        },
+        {
+          "actor": "herb_three",
+          "kind": "item",
+          "x": 36,
+          "y": 25,
+          "requires": []
+        }
+      ]
+    }
+  ]
+}

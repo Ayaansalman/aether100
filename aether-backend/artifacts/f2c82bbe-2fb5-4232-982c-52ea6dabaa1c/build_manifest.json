@@ -1,0 +1,17 @@
+{
+  "runtime": "Phaser 3 Arcade",
+  "genre": "platformer",
+  "schema_version": "2.0",
+  "seed": 3134479180,
+  "game_url": "http://localhost:5173/studio/play/f2c82bbe-2fb5-4232-982c-52ea6dabaa1c",
+  "capabilities": [
+    "factory_environment",
+    "multiple_levels",
+    "switches"
+  ],
+  "moving_platforms": false,
+  "level_count": 2,
+  "topology": "terraces",
+  "exit_style": "gate",
+  "exit_indicator": "none"
+}

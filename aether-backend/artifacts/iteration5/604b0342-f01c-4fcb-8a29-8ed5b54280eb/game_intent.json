@@ -1,0 +1,75 @@
+{
+  "original_prompt": "Create a dark top-down dungeon adventure where I explore ancient ruins but it has a mix with nature and ice , so it's dark but half nature half ice but in a dark setting , fight monsters, collect a key, activate a magical switch, and unlock the final chamber containing a treasure.",
+  "genre": "adventure",
+  "setting": "dark",
+  "gameplay": {
+    "combat": true,
+    "quests": [
+      {
+        "kind": "defeat",
+        "target": "frost_goblin",
+        "count": 1,
+        "text": "Defeat the frost goblin guarding the crypts.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "vault_key",
+        "count": 1,
+        "text": "Collect the vault key hidden within the frost ruins.",
+        "item": "vault_key",
+        "delivery_items": {}
+      },
+      {
+        "kind": "activate",
+        "target": "ancient_switch",
+        "count": 1,
+        "text": "Activate the magical switch to power the mechanism.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "unlock",
+        "target": "sealed_vault_door",
+        "count": 1,
+        "text": "Unlock the sealed vault door using the key and activated switch.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "defeat",
+        "target": "ice_wraith",
+        "count": 1,
+        "text": "Defeat the ice wraith protecting the inner sanctum.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "final_treasure",
+        "count": 1,
+        "text": "Claim the ancient relic from the final chamber.",
+        "item": "final_treasure",
+        "delivery_items": {}
+      }
+    ]
+  },
+  "areas": [
+    {
+      "name": "Overgrown Frost Crypts",
+      "environment": "dungeon"
+    },
+    {
+      "name": "The Inner Vault",
+      "environment": "ruins"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 3914
+  }
+}

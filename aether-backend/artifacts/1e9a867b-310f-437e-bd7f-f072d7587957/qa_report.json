@@ -1,0 +1,97 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "runner_input",
+      "passed": true,
+      "critical": true,
+      "details": [
+        {
+          "mode": "ground",
+          "state": "playing",
+          "score": 0,
+          "distance": 6.667708333333334,
+          "y": 430,
+          "vy": 0,
+          "active": 1,
+          "serial": 1,
+          "generation": 2
+        },
+        {
+          "mode": "ground",
+          "state": "playing",
+          "score": 6,
+          "distance": 63.39930555555555,
+          "y": 357.04166666666634,
+          "vy": -395,
+          "active": 1,
+          "serial": 1,
+          "generation": 2
+        }
+      ]
+    },
+    {
+      "id": "bounds_death",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "mode": "ground",
+        "state": "lost",
+        "score": 0,
+        "distance": 3.3336805555555555,
+        "y": 10.125,
+        "vy": 15,
+        "active": 0,
+        "serial": 1,
+        "generation": 3
+      }
+    },
+    {
+      "id": "rapid_restart",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "mode": "ground",
+        "state": "playing",
+        "score": 1,
+        "distance": 10.002083333333333,
+        "y": 430,
+        "vy": 0,
+        "active": 1,
+        "serial": 1,
+        "generation": 4
+      }
+    },
+    {
+      "id": "score_once",
+      "passed": true,
+      "critical": true,
+      "details": [
+        40,
+        40
+      ]
+    },
+    {
+      "id": "obstacle_collision",
+      "passed": true,
+      "critical": true,
+      "details": "lost"
+    },
+    {
+      "id": "endless_bounded_state",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "active": 2,
+        "serial": 1126
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "details": []
+    }
+  ],
+  "scope": "Real keyboard/pointer input plus disclosed controlled state for collision/scoring and accelerated generation; not autonomous survival."
+}

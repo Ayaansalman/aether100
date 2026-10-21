@@ -1,0 +1,2 @@
+{"ts": "2026-10-20T15:26:36.342495+00:00", "game_id": "afd8860c-526f-4ff1-8757-d7436ca29de6", "event": "PLANNING_START", "payload": {"prompt": "a robot surviving against waves of flying drones while gathering energy batteries"}}
+{"ts": "2026-10-20T15:26:36.393026+00:00", "game_id": "afd8860c-526f-4ff1-8757-d7436ca29de6", "event": "PLANNING_FAILED", "payload": {"error_code": "MODEL_HTTP_ERROR", "errors": ["HTTP 429: You exceeded your current quota."]}}

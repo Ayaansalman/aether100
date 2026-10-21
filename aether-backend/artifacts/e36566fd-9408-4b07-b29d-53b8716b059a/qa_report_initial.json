@@ -1,0 +1,2393 @@
+{
+  "overall": "FAIL",
+  "checks": [
+    {
+      "id": "canvas_and_assets",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": {
+        "missing": [],
+        "http_failures": []
+      }
+    },
+    {
+      "id": "horizontal_movement",
+      "passed": false,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.7131745754863406,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 451.33333333333394,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1063.3333333333358,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1639.3333333333358,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 436.1126072416059,
+              "y": 333
+            },
+            {
+              "x": 1075.9075307101307,
+              "y": 225
+            },
+            {
+              "x": 1556.7542555613247,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 2225185322,
+          "time": 4496.4
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.9985653297737311,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 442.6666666666674,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1054.6666666666697,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1630.6666666666697,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 429.72231179338326,
+              "y": 333
+            },
+            {
+              "x": 1080.368854468175,
+              "y": 225
+            },
+            {
+              "x": 1548.581412309561,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 101.08333333333333,
+          "y": 480,
+          "vx": 190,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 2225185322,
+          "time": 4929.7
+        }
+      }
+    },
+    {
+      "id": "jump_gravity_landing",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.8254946056364464,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 473.0000000000002,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1085.000000000001,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1661.000000000001,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 466.98659238065255,
+              "y": 333
+            },
+            {
+              "x": 1041.271826051313,
+              "y": 225
+            },
+            {
+              "x": 1577.8823503298065,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 2225185322,
+          "time": 5479.7
+        },
+        "airborne": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.5025926806818966,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 457.8333333333338,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1069.8333333333353,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1645.8333333333353,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 472.73668057815104,
+              "y": 333
+            },
+            {
+              "x": 1031.775923569967,
+              "y": 225
+            },
+            {
+              "x": 1577.5437309445026,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 405.83333333333337,
+          "vx": 0,
+          "vy": -270.0000000000002,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 2225185322,
+          "time": 5913
+        },
+        "landed": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.7703055597845405,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 413.41666666666794,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1025.4166666666697,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1601.4166666666717,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 512.674574610781,
+              "y": 333
+            },
+            {
+              "x": 992.0392700952517,
+              "y": 225
+            },
+            {
+              "x": 1611.985928633722,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 2225185322,
+          "time": 7229.6
+        }
+      }
+    },
+    {
+      "id": "double_jump",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before_second_jump": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.714088743438443,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 457.8333333333338,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1069.8333333333353,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1645.8333333333353,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 480.97477667230794,
+              "y": 333
+            },
+            {
+              "x": 1038.639640117981,
+              "y": 225
+            },
+            {
+              "x": 1605.783536176614,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 3,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 380.83333333333337,
+          "vx": 0,
+          "vy": -123.3333333333335,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 2225185322,
+          "time": 7829.6
+        },
+        "after_second_jump": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.5521784219766368,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 443.75000000000074,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1055.750000000003,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1631.750000000003,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 482.36239620028084,
+              "y": 333
+            },
+            {
+              "x": 1041.3344217732265,
+              "y": 225
+            },
+            {
+              "x": 1612.6995570252618,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 3,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 315.9166666666667,
+          "vx": 0,
+          "vy": -325.00000000000017,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 2225185322,
+          "time": 8046.3
+        }
+      }
+    },
+    {
+      "id": "dash",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.9754137518913741,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 475.16666666666686,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1087.1666666666674,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1663.1666666666674,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 465.57395889432155,
+              "y": 333
+            },
+            {
+              "x": 1049.3580431804958,
+              "y": 225
+            },
+            {
+              "x": 1586.0396643089944,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 4,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 2225185322,
+          "time": 8296.2
+        },
+        "peak": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.9064908763339679,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 467.58333333333366,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1079.5833333333346,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1655.5833333333346,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 462.61162510187734,
+              "y": 333
+            },
+            {
+              "x": 1054.2033852878944,
+              "y": 225
+            },
+            {
+              "x": 1586.1484889398046,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 4,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 131.33333333333331,
+          "y": 480,
+          "vx": 620,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 2225185322,
+          "time": 8412.9
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.6223422017047733,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 447.0000000000007,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1059.0000000000027,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1635.0000000000027,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 450.16118039041487,
+              "y": 333
+            },
+            {
+              "x": 1070.7960361906632,
+              "y": 225
+            },
+            {
+              "x": 1581.3124307237404,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 4,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 211.11111111111114,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 2225185322,
+          "time": 8746.2
+        }
+      }
+    },
+    {
+      "id": "environment_composition",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "theme": "industrial",
+        "method": "Runtime theme/asset witness; screenshots require human visual review"
+      }
+    },
+    {
+      "id": "exit_indicator_animation",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "mode": "glow",
+        "style": "gate",
+        "observed_alpha": [
+          0.9831180573510889,
+          0.9006586590948141,
+          0.7758257840350373,
+          0.6485972876718161,
+          0.5341122740508288,
+          0.5,
+          0.5516147998150516,
+          0.6571103809089665
+        ]
+      }
+    },
+    {
+      "id": "moving_platform_motion",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "before": [
+          {
+            "x": 385.6410285137229,
+            "y": 333
+          },
+          {
+            "x": 1116.9089254142548,
+            "y": 225
+          },
+          {
+            "x": 1500.2945136682872,
+            "y": 117
+          }
+        ],
+        "after": [
+          {
+            "x": 380.7092540889134,
+            "y": 333
+          },
+          {
+            "x": 1111.9060201737418,
+            "y": 225
+          },
+          {
+            "x": 1482.1341289510608,
+            "y": 117
+          }
+        ]
+      }
+    },
+    {
+      "id": "enemy_chase",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+        "before": {
+          "behavior": "chase",
+          "x": 1058.0000000000018,
+          "y": 305.3,
+          "vx": -125
+        },
+        "after": {
+          "behavior": "chase",
+          "x": 1066.3333333333348,
+          "y": 305.3,
+          "vx": 125
+        }
+      }
+    },
+    {
+      "id": "enemy_patrol",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+        "before": {
+          "behavior": "patrol",
+          "x": 477.3333333333335,
+          "y": 413.3,
+          "vx": -65
+        },
+        "after": {
+          "behavior": "patrol",
+          "x": 451.33333333333394,
+          "y": 413.3,
+          "vx": -65
+        }
+      }
+    },
+    {
+      "id": "enemy_shooter",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.9649499628620931,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 475.16666666666686,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1087.1666666666674,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1663.1666666666674,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 478.05621315483927,
+              "y": 333
+            },
+            {
+              "x": 1035.51374565148,
+              "y": 225
+            },
+            {
+              "x": 1594.8045539178356,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 8,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 674,
+          "y": 372,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 2225185322,
+          "time": 12446
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.7840814614723425,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 401.5000000000015,
+              "y": 413.3,
+              "vx": 65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 959.333333333335,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1535.333333333343,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 472.02907374615717,
+              "y": 333
+            },
+            {
+              "x": 1070.3081194077158,
+              "y": 225
+            },
+            {
+              "x": 1630.0207559818,
+              "y": 117
+            }
+          ],
+          "shotsFired": 1,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 8,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 668.8888888888889,
+          "y": 369.5,
+          "vx": 0,
+          "vy": 166.66666666666666,
+          "grounded": false,
+          "health": 2,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 2225185322,
+          "time": 14396
+        }
+      }
+    },
+    {
+      "id": "enemy_behaviors",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "behaviors": [
+          "chase",
+          "patrol",
+          "shooter"
+        ]
+      }
+    },
+    {
+      "id": "timed_hazard_cycle",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "observed_active": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "timed_hazard_damage",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "method": "Controlled positioning in real timed hazard; actual collision and damage",
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.8954472521204642,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 503.33333333333303,
+              "y": 413.3,
+              "vx": 65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1043.8333333333371,
+              "y": 305.3,
+              "vx": 125
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1548.3333333333421,
+              "y": 197.29999999999998,
+              "vx": 65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 500.32339483204953,
+              "y": 333
+            },
+            {
+              "x": 988.382735863599,
+              "y": 225
+            },
+            {
+              "x": 1578.9567867229803,
+              "y": 117
+            }
+          ],
+          "shotsFired": 2,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 9,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 1074.2888888888888,
+          "y": 296.97222222222223,
+          "vx": -126.66666666666666,
+          "vy": -181.66666666666666,
+          "grounded": true,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 2225185322,
+          "time": 18195.8
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.9372219220023613,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 440.5000000000006,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1654.5000000000014,
+              "y": 197.29999999999998,
+              "vx": 65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 469.24212893661957,
+              "y": 333
+            },
+            {
+              "x": 1042.6194698191237,
+              "y": 225
+            },
+            {
+              "x": 1584.8681913869848,
+              "y": 117
+            }
+          ],
+          "shotsFired": 4,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 9,
+          "landedPlatforms": [
+            0,
+            4
+          ],
+          "x": 1066.1777777777777,
+          "y": 290.0833333333333,
+          "vx": 0,
+          "vy": 111.66666666666664,
+          "grounded": false,
+          "health": 1,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 2225185322,
+          "time": 19829.1
+        }
+      }
+    },
+    {
+      "id": "mandatory_route_edges",
+      "passed": true,
+      "critical": true,
+      "category": "level_layout",
+      "details": {
+        "method": "Isolated launch positions; actual keyboard jumps, physics, observed landings or an actual destination exit collision. Registered alternate surfaces are included. This is not a full autonomous playthrough.",
+        "edges": [
+          {
+            "from": 0,
+            "to": 10,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "exitAlpha": 1,
+              "exitStyle": "gate",
+              "enemies": [
+                {
+                  "behavior": "shooter",
+                  "x": 774,
+                  "y": 377.3,
+                  "vx": 0
+                },
+                {
+                  "behavior": "chase",
+                  "x": 982.0833333333358,
+                  "y": 305.3,
+                  "vx": -65
+                },
+                {
+                  "behavior": "shooter",
+                  "x": 1314,
+                  "y": 233.29999999999998,
+                  "vx": 0
+                },
+                {
+                  "behavior": "chase",
+                  "x": 1558.0833333333414,
+                  "y": 197.29999999999998,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [
+                {
+                  "active": false,
+                  "x": 1076.3999999999999,
+                  "y": 308
+                }
+              ],
+              "movingPlatforms": [
+                {
+                  "x": 476.5079257896222,
+                  "y": 333
+                },
+                {
+                  "x": 1008.3212308184841,
+                  "y": 225
+                },
+                {
+                  "x": 1553.146012956466,
+                  "y": 117
+                }
+              ],
+              "shotsFired": 1,
+              "slippery": false,
+              "environment": "industrial",
+              "terrainTexture": "industrial",
+              "generation": 11,
+              "landedPlatforms": [
+                0,
+                1
+              ],
+              "x": 443.8888888888895,
+              "y": 408,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 3,
+              "crystals": 1,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 2225185322,
+              "time": 22329.1
+            }
+          },
+          {
+            "from": 10,
+            "to": 17,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "exitAlpha": 0.6648809788897558,
+              "exitStyle": "gate",
+              "enemies": [
+                {
+                  "behavior": "shooter",
+                  "x": 774,
+                  "y": 377.3,
+                  "vx": 0
+                },
+                {
+                  "behavior": "chase",
+                  "x": 952.8333333333348,
+                  "y": 305.3,
+                  "vx": -65
+                },
+                {
+                  "behavior": "shooter",
+                  "x": 1314,
+                  "y": 233.29999999999998,
+                  "vx": 0
+                },
+                {
+                  "behavior": "chase",
+                  "x": 1528.8333333333435,
+                  "y": 197.29999999999998,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [
+                {
+                  "active": true,
+                  "x": 1076.3999999999999,
+                  "y": 308
+                }
+              ],
+              "movingPlatforms": [
+                {
+                  "x": 528.623579578876,
+                  "y": 333
+                },
+                {
+                  "x": 1011.379793664675,
+                  "y": 225
+                },
+                {
+                  "x": 1675.15207693072,
+                  "y": 117
+                }
+              ],
+              "shotsFired": 1,
+              "slippery": false,
+              "environment": "industrial",
+              "terrainTexture": "industrial",
+              "generation": 12,
+              "landedPlatforms": [
+                0,
+                1,
+                3
+              ],
+              "x": 686.6111111111101,
+              "y": 372,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 2,
+              "crystals": 0,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 2225185322,
+              "time": 24662.3
+            }
+          },
+          {
+            "from": 17,
+            "to": 26,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "exitAlpha": 0.7287736360375772,
+              "exitStyle": "gate",
+              "enemies": [
+                {
+                  "behavior": "patrol",
+                  "x": 406.91666666666805,
+                  "y": 413.3,
+                  "vx": 65
+                },
+                {
+                  "behavior": "shooter",
+                  "x": 1314,
+                  "y": 233.29999999999998,
+                  "vx": 0
+                },
+                {
+                  "behavior": "chase",
+                  "x": 1529.9166666666767,
+                  "y": 197.29999999999998,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [
+                {
+                  "active": false,
+                  "x": 1076.3999999999999,
+                  "y": 308
+                }
+              ],
+              "movingPlatforms": [
+                {
+                  "x": 377.68291382800237,
+                  "y": 333
+                },
+                {
+                  "x": 1114.1276644473894,
+                  "y": 225
+                },
+                {
+                  "x": 1478.4163379815925,
+                  "y": 117
+                }
+              ],
+              "shotsFired": 1,
+              "slippery": false,
+              "environment": "industrial",
+              "terrainTexture": "industrial",
+              "generation": 13,
+              "landedPlatforms": [
+                0,
+                3,
+                4
+              ],
+              "x": 1011.1944444444424,
+              "y": 300,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 2,
+              "crystals": 2,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 2225185322,
+              "time": 26945.5
+            }
+          },
+          {
+            "from": 26,
+            "to": 34,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "exitAlpha": 0.5022097141233207,
+              "exitStyle": "gate",
+              "enemies": [
+                {
+                  "behavior": "patrol",
+                  "x": 432.9166666666676,
+                  "y": 413.3,
+                  "vx": 65
+                },
+                {
+                  "behavior": "shooter",
+                  "x": 774,
+                  "y": 377.3,
+                  "vx": 0
+                },
+                {
+                  "behavior": "chase",
+                  "x": 1488.416666666678,
+                  "y": 197.29999999999998,
+                  "vx": 0
+                }
+              ],
+              "icicles": [],
+              "machines": [
+                {
+                  "active": false,
+                  "x": 1076.3999999999999,
+                  "y": 308
+                }
+              ],
+              "movingPlatforms": [
+                {
+                  "x": 571.4276234190821,
+                  "y": 333
+                },
+                {
+                  "x": 956.0084461783562,
+                  "y": 225
+                },
+                {
+                  "x": 1694.126642508429,
+                  "y": 117
+                }
+              ],
+              "shotsFired": 2,
+              "slippery": false,
+              "environment": "industrial",
+              "terrainTexture": "industrial",
+              "generation": 14,
+              "landedPlatforms": [
+                0,
+                4,
+                6
+              ],
+              "x": 1306.9444444444484,
+              "y": 228,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 2,
+              "crystals": 2,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 2225185322,
+              "time": 29645.4
+            }
+          },
+          {
+            "from": 34,
+            "to": 41,
+            "landed": true,
+            "route": "registered alternate",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "exitAlpha": 0.9902019049996358,
+              "exitStyle": "gate",
+              "enemies": [
+                {
+                  "behavior": "patrol",
+                  "x": 376.58333333333525,
+                  "y": 413.3,
+                  "vx": -65
+                },
+                {
+                  "behavior": "shooter",
+                  "x": 774,
+                  "y": 377.3,
+                  "vx": 0
+                },
+                {
+                  "behavior": "chase",
+                  "x": 1074.2500000000034,
+                  "y": 305.3,
+                  "vx": -65
+                },
+                {
+                  "behavior": "chase",
+                  "x": 1557.583333333341,
+                  "y": 197.29999999999998,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [
+                {
+                  "active": false,
+                  "x": 1076.3999999999999,
+                  "y": 308
+                }
+              ],
+              "movingPlatforms": [
+                {
+                  "x": 376.9038578379991,
+                  "y": 333
+                },
+                {
+                  "x": 1135.2782630179668,
+                  "y": 225
+                },
+                {
+                  "x": 1506.3390013939097,
+                  "y": 117
+                }
+              ],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "industrial",
+              "terrainTexture": "industrial",
+              "generation": 15,
+              "landedPlatforms": [
+                0,
+                6
+              ],
+              "x": 1541.776855549383,
+              "y": 84,
+              "vx": 16.666666666666615,
+              "vy": 0,
+              "grounded": true,
+              "health": 2,
+              "crystals": 1,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "run",
+              "seed": 2225185322,
+              "time": 31445.3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collectible_overlap",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled placement into a real crystal overlap",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.8411714000749838,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 462.1666666666671,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1074.1666666666683,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1650.1666666666683,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 459.909112048708,
+              "y": 333
+            },
+            {
+              "x": 1045.3475234597938,
+              "y": 225
+            },
+            {
+              "x": 1567.6161809466978,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 16,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 414,
+          "y": 393.80555555555554,
+          "vx": 0,
+          "vy": 238.33333333333337,
+          "grounded": false,
+          "health": 3,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 2225185322,
+          "time": 31928.7
+        }
+      }
+    },
+    {
+      "id": "checkpoint_respawn",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled overlap and fall; actual checkpoint/respawn logic",
+        "activated": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.6798086881947518,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 451.33333333333394,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1063.3333333333358,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1639.3333333333358,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 459.54616873749467,
+              "y": 333
+            },
+            {
+              "x": 1042.58317315096,
+              "y": 225
+            },
+            {
+              "x": 1562.9169672410371,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 16,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 640.8000000000001,
+          "y": 372,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 2225185322,
+          "time": 32112
+        },
+        "respawn": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.5003840990081415,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 429.66666666666765,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1041.6666666666706,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1617.6666666666706,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 464.988537747198,
+              "y": 333
+            },
+            {
+              "x": 1031.37572054427,
+              "y": 225
+            },
+            {
+              "x": 1559.4813473111362,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 16,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 640.8000000000001,
+          "y": 372,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 2225185322,
+          "time": 32445.3
+        }
+      }
+    },
+    {
+      "id": "win_condition",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled collection and gate overlaps through all stages, not an autonomous completion",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.6727457514062631,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1045.083333333337,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 453.6200966204058,
+              "y": 333
+            },
+            {
+              "x": 1074.6496896292874,
+              "y": 225
+            },
+            {
+              "x": 1594.5332309208645,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 18,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 1692,
+          "y": 180.6111111111111,
+          "vx": 0,
+          "vy": 18.333333333333332,
+          "grounded": false,
+          "health": 2,
+          "crystals": 7,
+          "state": "won",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 2225185322,
+          "time": 35678.4
+        }
+      }
+    },
+    {
+      "id": "hazard_damage",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled overlap with real hazard or enemy",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.835119021110244,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 462.1666666666671,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1074.1666666666683,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1650.1666666666683,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 444.42259002854547,
+              "y": 333
+            },
+            {
+              "x": 1067.1134113200494,
+              "y": 225
+            },
+            {
+              "x": 1563.1825436708248,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 19,
+          "landedPlatforms": [
+            0,
+            1
+          ],
+          "x": 480.8888888888889,
+          "y": 393.4166666666667,
+          "vx": 0,
+          "vy": 56.66666666666666,
+          "grounded": false,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 2225185322,
+          "time": 36161.8
+        }
+      }
+    },
+    {
+      "id": "loss_condition",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Test hook invokes damage to exercise health exhaustion",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "exitAlpha": 0.7013407051320086,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 774,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1070.9166666666686,
+              "y": 305.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1314,
+              "y": 233.29999999999998,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1646.9166666666686,
+              "y": 197.29999999999998,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1076.3999999999999,
+              "y": 308
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 441.21320150456324,
+              "y": 333
+            },
+            {
+              "x": 1070.0417552034874,
+              "y": 225
+            },
+            {
+              "x": 1560.0430690215053,
+              "y": 117
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 19,
+          "landedPlatforms": [
+            0,
+            1
+          ],
+          "x": 478.7777777777778,
+          "y": 386.94444444444446,
+          "vx": 0,
+          "vy": 0,
+          "grounded": false,
+          "health": 0,
+          "crystals": 1,
+          "state": "lost",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 2225185322,
+          "time": 36328.5
+        }
+      }
+    },
+    {
+      "id": "restart_reset",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "exitAlpha": 0.9874769747197443,
+        "exitStyle": "gate",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 477.3333333333335,
+            "y": 413.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 774,
+            "y": 377.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1089.333333333334,
+            "y": 305.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1314,
+            "y": 233.29999999999998,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1665.333333333334,
+            "y": 197.29999999999998,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [
+          {
+            "active": true,
+            "x": 1076.3999999999999,
+            "y": 308
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 460.58993026210317,
+            "y": 333
+          },
+          {
+            "x": 1049.808484275155,
+            "y": 225
+          },
+          {
+            "x": 1575.4143679743838,
+            "y": 117
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "industrial",
+        "terrainTexture": "industrial",
+        "generation": 20,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 2225185322,
+        "time": 36595.1
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": []
+    }
+  ],
+  "page_errors": [],
+  "screenshot": "gameplay.png",
+  "scope": "Functional browser verification; visual coherence and game quality require screenshot/play review."
+}

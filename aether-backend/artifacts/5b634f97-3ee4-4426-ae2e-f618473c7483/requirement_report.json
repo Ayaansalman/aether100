@@ -1,0 +1,193 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "factory_environment",
+      "source": "factory",
+      "span": [
+        73,
+        80
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "environment_composition",
+      "model_sources": [
+        "steampunk platformer set inside an abandoned clockwork factory"
+      ],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "factory_environment",
+        "qa": null
+      }
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        102,
+        112
+      ],
+      "supported": true,
+      "status": "construction_failed",
+      "runtime_check": "enemy_patrol",
+      "model_sources": [
+        "patrolling robot guards"
+      ],
+      "constructed": false,
+      "verified": false,
+      "evidence": {
+        "spec": "patrol",
+        "qa": null
+      }
+    },
+    {
+      "id": "chase",
+      "source": "chase",
+      "span": [
+        500,
+        505
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "enemy_chase",
+      "model_sources": [
+        "aggressive guardian robot that chases the player and attacks"
+      ],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "chase",
+        "qa": null
+      }
+    },
+    {
+      "id": "ranged",
+      "source": "ranged",
+      "span": [
+        252,
+        258
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "enemy_shooter",
+      "model_sources": [
+        "ranged enemies that fire projectiles"
+      ],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "ranged",
+        "qa": null
+      }
+    },
+    {
+      "id": "moving_platforms",
+      "source": "moving platforms",
+      "span": [
+        290,
+        306
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "moving_platform_motion",
+      "model_sources": [
+        "moving platforms over dangerous machinery"
+      ],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "moving_platforms",
+        "qa": null
+      }
+    },
+    {
+      "id": "timed_hazards",
+      "source": "dangerous machinery",
+      "span": [
+        312,
+        331
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "timed_hazard_cycle",
+      "model_sources": [
+        "pressure plates that open mechanical doors",
+        "timed steam traps"
+      ],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "timed_hazards",
+        "qa": null
+      }
+    },
+    {
+      "id": "checkpoints",
+      "source": "checkpoints",
+      "span": [
+        702,
+        713
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "checkpoint_respawn",
+      "model_sources": [
+        "Include checkpoints"
+      ],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "checkpoints",
+        "qa": null
+      }
+    },
+    {
+      "id": "multiple_levels",
+      "source": "3-level",
+      "description": "Game features 3 connected sequential levels.",
+      "supported": true,
+      "runtime_check": "level_transitions",
+      "constructed": true,
+      "verified": false,
+      "status": "implemented_unverified",
+      "evidence": {
+        "spec": "multiple_levels",
+        "qa": null
+      }
+    },
+    {
+      "id": "unsupported",
+      "source": "health",
+      "supported": false,
+      "status": "unsupported",
+      "verified": false
+    },
+    {
+      "id": "unsupported",
+      "source": "Player health bar/system is not supported by the platformer engine.",
+      "supported": false,
+      "status": "unsupported",
+      "verified": false
+    }
+  ],
+  "changes": [
+    {
+      "field": "topology",
+      "before": "journey",
+      "after": "terraces",
+      "reason": "Explicit requested capability"
+    },
+    {
+      "field": "level_count",
+      "before": 3,
+      "after": 2,
+      "reason": "Explicit requested capability"
+    }
+  ],
+  "unsupported": [
+    "health",
+    "Player health bar/system is not supported by the platformer engine."
+  ],
+  "overall": "FAIL"
+}

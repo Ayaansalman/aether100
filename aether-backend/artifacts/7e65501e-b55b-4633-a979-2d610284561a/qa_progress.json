@@ -1,0 +1,474 @@
+[
+  {
+    "id": "canvas_and_assets",
+    "passed": true,
+    "critical": true,
+    "category": "runtime",
+    "details": {
+      "missing": [],
+      "http_failures": []
+    }
+  },
+  {
+    "id": "horizontal_movement",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "before": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 3,
+        "exitAlpha": 1,
+        "enemies": [
+          {
+            "behavior": "chase",
+            "x": 660.8333333333319,
+            "y": 377.3,
+            "vx": -65
+          },
+          {
+            "behavior": "patrol",
+            "x": 1200.8333333333362,
+            "y": 377.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [
+          {
+            "active": false,
+            "x": 968.4,
+            "y": 416
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 438.7591600792454,
+            "y": 369
+          },
+          {
+            "x": 899.3156307412299,
+            "y": 333
+          },
+          {
+            "x": 1497.6032050785757,
+            "y": 333
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "industrial",
+        "terrainTexture": "industrial",
+        "generation": 1,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 3775277847,
+        "time": 3993
+      },
+      "after": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 3,
+        "exitAlpha": 1,
+        "enemies": [
+          {
+            "behavior": "chase",
+            "x": 645.6666666666647,
+            "y": 377.3,
+            "vx": -65
+          },
+          {
+            "behavior": "patrol",
+            "x": 1185.6666666666706,
+            "y": 377.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [
+          {
+            "active": false,
+            "x": 968.4,
+            "y": 416
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 424.088226160454,
+            "y": 369
+          },
+          {
+            "x": 887.3775529029815,
+            "y": 333
+          },
+          {
+            "x": 1512.6120824791349,
+            "y": 333
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "industrial",
+        "terrainTexture": "industrial",
+        "generation": 1,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 125.61111111111113,
+        "y": 480,
+        "vx": 250,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "run",
+        "seed": 3775277847,
+        "time": 4393.1
+      }
+    }
+  },
+  {
+    "id": "jump_gravity_landing",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "before": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 3,
+        "exitAlpha": 1,
+        "enemies": [
+          {
+            "behavior": "chase",
+            "x": 688.9999999999995,
+            "y": 377.3,
+            "vx": -65
+          },
+          {
+            "behavior": "patrol",
+            "x": 1229.000000000001,
+            "y": 377.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [
+          {
+            "active": true,
+            "x": 968.4,
+            "y": 416
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 458.4854594702751,
+            "y": 369
+          },
+          {
+            "x": 931.0381021102124,
+            "y": 333
+          },
+          {
+            "x": 1487.5263281679677,
+            "y": 333
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "industrial",
+        "terrainTexture": "industrial",
+        "generation": 2,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 3775277847,
+        "time": 4809.7
+      },
+      "airborne": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 3,
+        "exitAlpha": 1,
+        "enemies": [
+          {
+            "behavior": "chase",
+            "x": 672.749999999999,
+            "y": 377.3,
+            "vx": -65
+          },
+          {
+            "behavior": "patrol",
+            "x": 1212.750000000002,
+            "y": 377.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [
+          {
+            "active": true,
+            "x": 968.4,
+            "y": 416
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 452.2688075571599,
+            "y": 369
+          },
+          {
+            "x": 931.6301788983427,
+            "y": 333
+          },
+          {
+            "x": 1497.529516914898,
+            "y": 333
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "industrial",
+        "terrainTexture": "industrial",
+        "generation": 2,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 401.6388888888889,
+        "vx": 0,
+        "vy": -251.66666666666688,
+        "grounded": false,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "jump",
+        "seed": 3775277847,
+        "time": 5226.3
+      },
+      "landed": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 3,
+        "exitAlpha": 1,
+        "enemies": [
+          {
+            "behavior": "chase",
+            "x": 629.4166666666641,
+            "y": 377.3,
+            "vx": -65
+          },
+          {
+            "behavior": "patrol",
+            "x": 1169.4166666666717,
+            "y": 377.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [
+          {
+            "active": false,
+            "x": 968.4,
+            "y": 416
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 470.90135458339273,
+            "y": 369
+          },
+          {
+            "x": 963.8537785955083,
+            "y": 333
+          },
+          {
+            "x": 1489.4685345260436,
+            "y": 333
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "industrial",
+        "terrainTexture": "industrial",
+        "generation": 2,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 3775277847,
+        "time": 6226.3
+      }
+    }
+  },
+  {
+    "id": "environment_composition",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "theme": "industrial",
+      "method": "Runtime theme/asset witness; screenshots require human visual review"
+    }
+  },
+  {
+    "id": "moving_platform_motion",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "before": [
+        {
+          "x": 473.72495328680935,
+          "y": 369
+        },
+        {
+          "x": 967.0920933503193,
+          "y": 333
+        },
+        {
+          "x": 1487.1864095451879,
+          "y": 333
+        }
+      ],
+      "after": [
+        {
+          "x": 503.02746144959434,
+          "y": 369
+        },
+        {
+          "x": 996.1922873769939,
+          "y": 333
+        },
+        {
+          "x": 1460.5978084354226,
+          "y": 333
+        }
+      ]
+    }
+  },
+  {
+    "id": "enemy_chase",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+      "before": {
+        "behavior": "chase",
+        "x": 665.1666666666658,
+        "y": 377.3,
+        "vx": -125
+      },
+      "after": {
+        "behavior": "chase",
+        "x": 675.5833333333327,
+        "y": 377.3,
+        "vx": 125
+      }
+    }
+  },
+  {
+    "id": "enemy_patrol",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+      "before": {
+        "behavior": "patrol",
+        "x": 1235.5000000000005,
+        "y": 377.3,
+        "vx": -65
+      },
+      "after": {
+        "behavior": "patrol",
+        "x": 1209.5000000000023,
+        "y": 377.3,
+        "vx": -65
+      }
+    }
+  },
+  {
+    "id": "enemy_behaviors",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "behaviors": [
+        "chase",
+        "patrol"
+      ]
+    }
+  },
+  {
+    "id": "timed_hazard_cycle",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "observed_active": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    }
+  },
+  {
+    "id": "browser_execution",
+    "passed": false,
+    "critical": true,
+    "category": "runtime",
+    "details": "TimeoutError: Page.wait_for_function: Timeout 4000ms exceeded."
+  }
+]

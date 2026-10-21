@@ -1,0 +1,443 @@
+{
+  "title": "Dual Realms Dungeon",
+  "premise": "Explore a dual-themed dungeon split between an ancient dark ruin and a lush green garden, fighting monsters, collecting relics, activating magical switches, and unlocking the final treasure chamber.",
+  "genre": "platformer",
+  "theme": "forest",
+  "difficulty": "balanced",
+  "objective": "collect_and_exit",
+  "abilities": [
+    "double_jump"
+  ],
+  "checkpoints": true,
+  "moving_platforms": true,
+  "platform_motion": {
+    "axis": "horizontal",
+    "pattern": "sine",
+    "distance": 48,
+    "period_ms": 3000
+  },
+  "player_attack": "stomp",
+  "interactions": [
+    {
+      "trigger": "interact",
+      "section": 0,
+      "door_section": 2
+    }
+  ],
+  "objectives": [
+    {
+      "kind": "activate",
+      "count": 0,
+      "seconds": 30,
+      "enemy_behavior": null
+    },
+    {
+      "kind": "unlock",
+      "count": 0,
+      "seconds": 30,
+      "enemy_behavior": null
+    }
+  ],
+  "campaign_objectives": [],
+  "slippery": false,
+  "falling_icicles": false,
+  "icicle_trigger": "mixed",
+  "hazard_period_ms": 2200,
+  "timed_hazards": true,
+  "exit_indicator": "glow",
+  "exit_style": "shrine",
+  "collectible": "crystals",
+  "level_count": 2,
+  "levels": [
+    {
+      "title": "Ruined Depths",
+      "theme": "twilight",
+      "topology": "journey",
+      "difficulty": "balanced",
+      "objective": "collect_and_exit",
+      "slippery": false,
+      "falling_icicles": false,
+      "timed_hazards": false,
+      "moving_platforms": true,
+      "platform_motion": null,
+      "player_attack": "stomp",
+      "interactions": [
+        {
+          "trigger": "interact",
+          "section": 2,
+          "door_section": 5
+        }
+      ],
+      "objectives": [
+        {
+          "kind": "collect",
+          "count": 4,
+          "seconds": 30,
+          "enemy_behavior": null
+        },
+        {
+          "kind": "defeat",
+          "count": 3,
+          "seconds": 30,
+          "enemy_behavior": "patrol"
+        }
+      ],
+      "checkpoints": true,
+      "icicle_trigger": null,
+      "hazard_period_ms": null,
+      "exit_style": "gate",
+      "exit_indicator": "glow",
+      "collectible": "relics",
+      "briefing": "Navigate the dark ancient ruins, defeat monsters, and activate the magical switch.",
+      "sections": [
+        {
+          "kind": "ruins",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        },
+        {
+          "kind": "gauntlet",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "chase",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "ruins",
+          "length": 7,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "exploration"
+        },
+        {
+          "kind": "bridge",
+          "length": 6,
+          "elevation": 1,
+          "gap": 3,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "moving"
+        },
+        {
+          "kind": "ruins",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "ambusher",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "precision"
+        },
+        {
+          "kind": "gauntlet",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "exploration"
+        }
+      ]
+    },
+    {
+      "title": "Verdant Sanctum",
+      "theme": "forest",
+      "topology": "ascent",
+      "difficulty": "balanced",
+      "objective": "collect_and_exit",
+      "slippery": false,
+      "falling_icicles": false,
+      "timed_hazards": true,
+      "moving_platforms": true,
+      "platform_motion": null,
+      "player_attack": "stomp",
+      "interactions": [
+        {
+          "trigger": "touch",
+          "section": 1,
+          "door_section": 4
+        }
+      ],
+      "objectives": [
+        {
+          "kind": "unlock",
+          "count": 1,
+          "seconds": 30,
+          "enemy_behavior": null
+        },
+        {
+          "kind": "collect",
+          "count": 5,
+          "seconds": 30,
+          "enemy_behavior": null
+        }
+      ],
+      "checkpoints": true,
+      "icicle_trigger": null,
+      "hazard_period_ms": null,
+      "exit_style": "shrine",
+      "exit_indicator": "pulse",
+      "collectible": "relics",
+      "briefing": "Ascend through the lush green garden area, overcome timed hazards, and claim the treasure.",
+      "sections": [
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        },
+        {
+          "kind": "terraces",
+          "length": 7,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": false,
+          "hazards": true,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "hazards"
+        },
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "chase",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "ascent",
+          "length": 8,
+          "elevation": 2,
+          "gap": 3,
+          "enemies": true,
+          "hazards": true,
+          "encounter": "turret",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "moving"
+        },
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "exploration"
+        }
+      ]
+    }
+  ],
+  "topology": "journey",
+  "sections": [
+    {
+      "kind": "ruins",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "traversal"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "chase",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "combat"
+    },
+    {
+      "kind": "ruins",
+      "length": 7,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "exploration"
+    },
+    {
+      "kind": "bridge",
+      "length": 6,
+      "elevation": 1,
+      "gap": 3,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "moving"
+    },
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "turret",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "hazards"
+    }
+  ],
+  "unsupported": [
+    "top-down dungeon adventure",
+    "Engine renders 2D side-scrolling platformers, not top-down dungeon crawlers."
+  ],
+  "design_notes": [
+    "Adapted top-down dungeon adventure request into a side-scrolling platformer campaign featuring dual themes (dark ruins and green garden), combat, key collection, switches, and treasure.",
+    "Level 1 represents the dark ruins half, while Level 2 represents the flower greenish garden half."
+  ],
+  "requested_features": [
+    {
+      "source": "top-down dungeon adventure",
+      "capability": "unsupported",
+      "description": "Engine renders 2D side-scrolling platformers, not top-down dungeon crawlers."
+    },
+    {
+      "source": "one half of the dungeon in dark themed and the other half in flower greenish garden themed area",
+      "capability": "multiple_levels",
+      "description": "Split the adventure into two levels featuring twilight ruins and forest garden themes."
+    },
+    {
+      "source": "explore ancient ruins",
+      "capability": "forest_environment",
+      "description": "Exploration sections themed around ruins and greenery."
+    },
+    {
+      "source": "fight monsters",
+      "capability": "combat_objective",
+      "description": "Combat encounters and defeat objectives against patrol and chase enemies."
+    },
+    {
+      "source": "collect a key",
+      "capability": "collectibles",
+      "description": "Relic collection objectives representing keys and treasures."
+    },
+    {
+      "source": "activate a magical switch",
+      "capability": "switches",
+      "description": "Interactive triggers connected to doors across sections."
+    },
+    {
+      "source": "unlock the final chamber containing a treasure",
+      "capability": "timed_objective",
+      "description": "Unlock and exit objectives leading to the final treasure chamber."
+    }
+  ]
+}

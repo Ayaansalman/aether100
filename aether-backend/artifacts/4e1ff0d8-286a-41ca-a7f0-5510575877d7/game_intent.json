@@ -1,0 +1,18 @@
+{
+  "original_prompt": "A challenging precision jumping platformer with moving platforms, double jump and an ascent to the top of a tower.",
+  "genre": "platformer",
+  "setting": "industrial",
+  "requested_mechanics": [
+    "double_jump"
+  ],
+  "unsupported": [
+    "dash"
+  ],
+  "interpretation_source": {
+    "provider": "openai_compat",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 17686,
+    "fallbacks": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "overall": "PASS",
+  "requirements": [
+    {
+      "source": "world scrolls from right to left",
+      "meaning": "The environment moves continuously from right to left to simulate forward flight.",
+      "capability": "endless_obstacles",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "Verify obstacles spawn off-screen right and move leftward toward the player.",
+      "constructed": true,
+      "ir_path": "endless",
+      "runtime_check": "endless_bounded_state",
+      "runtime_verified": true
+    },
+    {
+      "source": "pressing Space or tapping the screen makes the creature flap upward against gravity",
+      "meaning": "User input applies an upward velocity impulse counteracting constant downward gravity.",
+      "capability": "flap",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "Verify pressing Space or tapping causes an instant upward hop followed by gravity pulling the creature down.",
+      "constructed": true,
+      "ir_path": "mode",
+      "runtime_check": "repeatable_flap",
+      "runtime_verified": true
+    },
+    {
+      "source": "fly between gaps in obstacles",
+      "meaning": "Procedurally generated vertical barriers contain openings through which the player must navigate.",
+      "capability": "endless_obstacles",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "Verify obstacles have distinct top and bottom collision bounds with clear vertical gaps.",
+      "constructed": true,
+      "ir_path": "endless",
+      "runtime_check": "endless_bounded_state",
+      "runtime_verified": true
+    },
+    {
+      "source": "earn points for each gap passed",
+      "meaning": "Passing successfully through an obstacle's horizontal span increments the score counter.",
+      "capability": "gap_score",
+      "status": "verified",
+      "depends_on": [
+        "endless_obstacles"
+      ],
+      "verification": "Verify score increases by 1 each time the creature clears an obstacle.",
+      "constructed": true,
+      "ir_path": "scoring",
+      "runtime_check": "score_once",
+      "runtime_verified": true
+    },
+    {
+      "source": "survive as long as possible",
+      "meaning": "Endless survival gameplay loop ending on collision with obstacles or screen boundaries, triggering a restart option.",
+      "capability": "restart",
+      "status": "verified",
+      "depends_on": [
+        "endless_obstacles",
+        "flap"
+      ],
+      "verification": "Verify hitting the ground, ceiling, or any obstacle ends the run and allows restarting.",
+      "constructed": true,
+      "ir_path": "genre",
+      "runtime_check": "rapid_restart",
+      "runtime_verified": true
+    }
+  ],
+  "scope": "Structured construction witnesses plus specific runtime checks; visual style needs human review."
+}

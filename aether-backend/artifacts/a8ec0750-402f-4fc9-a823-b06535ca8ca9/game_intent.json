@@ -1,0 +1,24 @@
+{
+  "original_prompt": "make subway surfers\n",
+  "genre": "platformer",
+  "setting": "industrial",
+  "requested_mechanics": [],
+  "model_requests": [
+    {
+      "source": "subway surfers",
+      "capability": "unsupported",
+      "description": "True 3-lane endless runner genre is not directly supported by the 2D platformer engine, adapted as an industrial platformer."
+    }
+  ],
+  "unsupported": [
+    "endless runner mechanics",
+    "True 3-lane endless runner genre is not directly supported by the 2D platformer engine, adapted as an industrial platformer."
+  ],
+  "interpretation_source": {
+    "provider": "openai_compat",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 52641,
+    "fallbacks": []
+  }
+}

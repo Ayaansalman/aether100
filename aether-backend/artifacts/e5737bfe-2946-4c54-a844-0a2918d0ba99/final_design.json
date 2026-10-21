@@ -1,0 +1,72 @@
+{
+  "title": "Clockwork Core Escape",
+  "premise": "Navigate the hazardous industrial foundry, evade rogue patrol robots, and utilize the dash ability to escape the automated factory before the core overloads.",
+  "genre": "platformer",
+  "theme": "industrial",
+  "difficulty": "challenging",
+  "objective": "reach_exit",
+  "abilities": [
+    "dash"
+  ],
+  "checkpoints": true,
+  "moving_platforms": true,
+  "sections": [
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false
+    },
+    {
+      "kind": "factory",
+      "length": 8,
+      "elevation": 1,
+      "gap": 1,
+      "enemies": true,
+      "hazards": true
+    },
+    {
+      "kind": "factory",
+      "length": 7,
+      "elevation": 1,
+      "gap": 1,
+      "enemies": true,
+      "hazards": true
+    },
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 1,
+      "gap": 1,
+      "enemies": true,
+      "hazards": true
+    },
+    {
+      "kind": "ascent",
+      "length": 8,
+      "elevation": 1,
+      "gap": 1,
+      "enemies": true,
+      "hazards": false
+    },
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": -1,
+      "gap": 1,
+      "enemies": false,
+      "hazards": true
+    }
+  ],
+  "unsupported": [
+    "combat mechanics beyond dodging enemies",
+    "complex inventory systems"
+  ],
+  "design_notes": [
+    "Used moving platforms to simulate active factory machinery.",
+    "Combined dash ability with wider gaps in the gauntlet section for high-speed momentum challenges.",
+    "Integrated crystal collectibles via thematic placement on industrial hazards."
+  ]
+}

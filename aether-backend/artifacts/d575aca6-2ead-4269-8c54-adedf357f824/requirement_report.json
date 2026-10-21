@@ -1,0 +1,98 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "ice_environment",
+      "source": "frozen",
+      "span": [
+        9,
+        15
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "ice_composition",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "ice_environment",
+        "qa": "ice_composition"
+      }
+    },
+    {
+      "id": "slippery",
+      "source": "slippery",
+      "span": [
+        44,
+        52
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "slippery_momentum",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "slippery",
+        "qa": "slippery_momentum"
+      }
+    },
+    {
+      "id": "falling_icicles",
+      "source": "falling icicles",
+      "span": [
+        62,
+        77
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "falling_icicle_cycle",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "falling_icicles",
+        "qa": "falling_icicle_cycle"
+      }
+    },
+    {
+      "id": "exit_indicator",
+      "source": "flashing light",
+      "span": [
+        105,
+        119
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "exit_indicator_animation",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "exit_indicator",
+        "qa": "exit_indicator_animation"
+      }
+    },
+    {
+      "id": "collectibles",
+      "source": "collectible",
+      "span": [
+        79,
+        90
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "collectible_overlap",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "collectibles",
+        "qa": "collectible_overlap"
+      }
+    }
+  ],
+  "changes": [],
+  "unsupported": [],
+  "overall": "PASS"
+}

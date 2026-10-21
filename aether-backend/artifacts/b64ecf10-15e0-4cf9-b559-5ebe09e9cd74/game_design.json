@@ -1,0 +1,81 @@
+{
+  "title": "The Verdant Passage",
+  "premise": "Make a platformer set inside a frozen underground cavern. The player must navigate slippery platforms, avoid falling icicles, collect ancient relics, and reach the exit. Make it challenging but fair, with a cold atmospheric environment.",
+  "genre": "platformer",
+  "theme": "forest",
+  "difficulty": "balanced",
+  "objective": "collect_and_exit",
+  "abilities": [],
+  "checkpoints": true,
+  "moving_platforms": false,
+  "sections": [
+    {
+      "kind": "meadow",
+      "length": 5,
+      "elevation": -1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false
+    },
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false
+    },
+    {
+      "kind": "ruins",
+      "length": 7,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": true
+    },
+    {
+      "kind": "meadow",
+      "length": 5,
+      "elevation": -1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false
+    },
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false
+    },
+    {
+      "kind": "ruins",
+      "length": 7,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": true
+    },
+    {
+      "kind": "meadow",
+      "length": 5,
+      "elevation": -1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false
+    },
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false
+    }
+  ],
+  "unsupported": [],
+  "design_notes": [
+    "Offline fixture: keyword interpretation and seeded construction; no model was called."
+  ]
+}

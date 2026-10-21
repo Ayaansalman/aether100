@@ -1,0 +1,175 @@
+{
+  "genre": "adventure",
+  "title": "Crypt of the Skeleton King",
+  "premise": "Explore an ancient crypt, defeat skeleton guards, discover a hidden key, unlock a sealed chamber, and claim the magical relic.",
+  "theme": "dark",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "name": "Outer Crypt",
+      "environment": "dungeon"
+    },
+    {
+      "name": "Inner Sanctuary",
+      "environment": "dungeon"
+    }
+  ],
+  "actors": [
+    {
+      "id": "skeleton_guard_1",
+      "kind": "enemy",
+      "name": "Skeleton Guard",
+      "area": 0,
+      "role": "Crypt Guardian",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "skeleton_guard_2",
+      "kind": "enemy",
+      "name": "Skeleton Elite",
+      "area": 0,
+      "role": "Crypt Guardian",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "crypt_key",
+      "kind": "item",
+      "name": "Crypt Key",
+      "area": 0,
+      "role": "Key",
+      "item": "crypt_key",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "sealed_chamber_door",
+      "kind": "door",
+      "name": "Sealed Chamber Door",
+      "area": 0,
+      "role": "Locked Door",
+      "item": "",
+      "quantity": 1,
+      "requires": [
+        "crypt_key"
+      ],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "magical_relic",
+      "kind": "treasure",
+      "name": "Magical Relic",
+      "area": 1,
+      "role": "Objective",
+      "item": "magical_relic",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "defeat",
+      "target": "skeleton_guard_1",
+      "count": 1,
+      "text": "Defeat the skeleton guard patrolling the outer crypt.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "defeat",
+      "target": "skeleton_guard_2",
+      "count": 1,
+      "text": "Defeat the skeleton elite guarding the crypt.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "crypt_key",
+      "count": 1,
+      "text": "Discover the hidden crypt key.",
+      "item": "crypt_key",
+      "delivery_items": {}
+    },
+    {
+      "kind": "unlock",
+      "target": "sealed_chamber_door",
+      "count": 1,
+      "text": "Unlock the sealed chamber door using the crypt key.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "magical_relic",
+      "count": 1,
+      "text": "Claim the magical relic from the inner sanctuary.",
+      "item": "magical_relic",
+      "delivery_items": {}
+    }
+  ],
+  "combat": true,
+  "unsupported": []
+}

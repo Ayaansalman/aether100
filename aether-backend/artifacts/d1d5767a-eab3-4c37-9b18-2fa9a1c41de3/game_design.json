@@ -1,0 +1,22 @@
+{
+  "genre": "runner",
+  "title": "Neon Flap",
+  "mode": "flap",
+  "theme": "neon",
+  "player": "cube",
+  "endless": true,
+  "finish_distance": 3000.0,
+  "speed": 220.0,
+  "max_speed": 300.0,
+  "acceleration": 1.0,
+  "gravity": 1200.0,
+  "jump_impulse": 550.0,
+  "flap_impulse": 320.0,
+  "gap_height": 200.0,
+  "obstacles": [
+    "laser",
+    "barrier"
+  ],
+  "scoring": "gaps",
+  "unsupported": []
+}

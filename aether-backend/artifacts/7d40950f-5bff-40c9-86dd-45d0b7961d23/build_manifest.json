@@ -1,0 +1,23 @@
+{
+  "runtime": "Phaser 3 Arcade",
+  "genre": "platformer",
+  "schema_version": "2.0",
+  "seed": 3064581167,
+  "game_url": "http://localhost:5173/studio/play/7d40950f-5bff-40c9-86dd-45d0b7961d23",
+  "capabilities": [
+    "ice_environment",
+    "slippery",
+    "falling_icicles",
+    "exit_indicator",
+    "collectibles"
+  ],
+  "moving_platforms": true,
+  "developer_revision": "iteration2-reviewed",
+  "level_count": 2,
+  "exit_style": "beacon",
+  "source_sha256": {
+    "aether-backend/services/platformer.py": "414d1fff60f89a85dffe513c5065ee5b2aa063a89b7017a8a02d58737bd381a5",
+    "aether-frontend/src/game/platformer/PlatformerScene.ts": "fae53b65fda6f0c6285234c8fd25613596abe73138faff415849c9f8ecc411ce",
+    "aether-frontend/src/game/platformer/behaviors.ts": "3b8876e9c8aa05c25b3cdd6fa1e0d5b825fdda8c216e6331adbdaf34a56971f5"
+  }
+}

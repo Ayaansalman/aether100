@@ -1,0 +1,12 @@
+{
+  "runtime": "Phaser 3 Arcade",
+  "adapter": "AdventureScene",
+  "genre": "adventure",
+  "schema_version": "2.1",
+  "seed": 1180067252,
+  "game_url": "http://localhost:5174/studio/play/8b41867f-81bc-4851-abe5-535d9406f7ce",
+  "area_count": 2,
+  "combat": true,
+  "gravity": 0,
+  "asset_pack": "ninja_adventure"
+}

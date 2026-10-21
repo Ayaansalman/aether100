@@ -1,0 +1,109 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "runner_input",
+      "passed": true,
+      "critical": true,
+      "details": [
+        {
+          "mode": "flap",
+          "state": "playing",
+          "score": 0,
+          "distance": 3.666875,
+          "y": 250.25,
+          "vy": 20,
+          "active": 1,
+          "serial": 1,
+          "generation": 2
+        },
+        {
+          "mode": "flap",
+          "state": "playing",
+          "score": 0,
+          "distance": 33.011875,
+          "y": 218.91666666666666,
+          "vy": -160,
+          "active": 1,
+          "serial": 1,
+          "generation": 2
+        }
+      ]
+    },
+    {
+      "id": "repeatable_flap",
+      "passed": true,
+      "critical": true,
+      "details": "Real keyboard airborne flap"
+    },
+    {
+      "id": "pointer_flap",
+      "passed": true,
+      "critical": true,
+      "details": "Pointer event applies impulse"
+    },
+    {
+      "id": "bounds_death",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "mode": "flap",
+        "state": "lost",
+        "score": 0,
+        "distance": 1.8334027777777777,
+        "y": 10.083333333333334,
+        "vy": 10,
+        "active": 0,
+        "serial": 1,
+        "generation": 3
+      }
+    },
+    {
+      "id": "rapid_restart",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "mode": "flap",
+        "state": "playing",
+        "score": 0,
+        "distance": 11.001458333333334,
+        "y": 251.75,
+        "vy": 60,
+        "active": 1,
+        "serial": 1,
+        "generation": 4
+      }
+    },
+    {
+      "id": "score_once",
+      "passed": true,
+      "critical": true,
+      "details": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "obstacle_collision",
+      "passed": true,
+      "critical": true,
+      "details": "lost"
+    },
+    {
+      "id": "endless_bounded_state",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "active": 3,
+        "serial": 1636
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "details": []
+    }
+  ],
+  "scope": "Real keyboard/pointer input plus disclosed controlled state for collision/scoring and accelerated generation; not autonomous survival."
+}

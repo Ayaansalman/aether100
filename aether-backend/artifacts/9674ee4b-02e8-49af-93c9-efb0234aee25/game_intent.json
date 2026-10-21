@@ -1,0 +1,17 @@
+{
+  "original_prompt": "An industrial platformer with moving machinery, dangerous obstacles, robot enemies, dash and checkpoints.",
+  "genre": "platformer",
+  "setting": "industrial",
+  "requested_mechanics": [
+    "dash",
+    "double_jump"
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "openai_compat",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 2612,
+    "fallbacks": []
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "genre": "adventure",
+  "title": "The Healer's Woodland Herbs",
+  "premise": "A cozy fantasy adventure where you explore a peaceful woodland village, speak with the village healer, collect three magical herbs from the nearby forest, and return to complete your task.",
+  "theme": "woodland",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "name": "Woodland Village",
+      "environment": "village"
+    },
+    {
+      "name": "Whispering Forest",
+      "environment": "forest"
+    }
+  ],
+  "actors": [
+    {
+      "id": "healer_elena",
+      "kind": "npc",
+      "name": "Elena",
+      "area": 0,
+      "role": "Village Healer",
+      "dialogue": {
+        "greeting": [
+          "Hello, traveler! Could you help me gather some rare herbs?"
+        ],
+        "active": [
+          "Have you found all three magical herbs in the forest yet?"
+        ],
+        "completed": [
+          "Thank you so much! The village is safe thanks to you."
+        ]
+      }
+    },
+    {
+      "id": "villager_bram",
+      "kind": "npc",
+      "name": "Bram",
+      "area": 0,
+      "role": "Village Elder",
+      "dialogue": {
+        "greeting": [
+          "Welcome to our cozy village. Enjoy your stay!"
+        ],
+        "active": [
+          "Elena is waiting for your help with the herbs."
+        ],
+        "completed": [
+          "What a wonderful day for our village."
+        ]
+      }
+    },
+    {
+      "id": "village_square",
+      "kind": "landmark",
+      "name": "Village Square",
+      "area": 0,
+      "role": "Central Hub"
+    },
+    {
+      "id": "herb_one",
+      "kind": "item",
+      "name": "Moonleaf",
+      "area": 1,
+      "item": "moonleaf",
+      "quantity": 1
+    },
+    {
+      "id": "herb_two",
+      "kind": "item",
+      "name": "Sunpetal",
+      "area": 1,
+      "item": "sunpetal",
+      "quantity": 1
+    },
+    {
+      "id": "herb_three",
+      "kind": "item",
+      "name": "Starbloom",
+      "area": 1,
+      "item": "starbloom",
+      "quantity": 1
+    }
+  ],
+  "quests": [
+    {
+      "kind": "explore",
+      "target": "village_square",
+      "text": "Explore the charming village square and take in the sights."
+    },
+    {
+      "kind": "talk",
+      "target": "healer_elena",
+      "text": "Speak with Elena the healer to learn about the missing herbs."
+    },
+    {
+      "kind": "collect",
+      "target": "herb_one",
+      "text": "Collect the Moonleaf from the nearby forest.",
+      "item": "moonleaf",
+      "count": 1
+    },
+    {
+      "kind": "collect",
+      "target": "herb_two",
+      "text": "Collect the Sunpetal from the nearby forest.",
+      "item": "sunpetal",
+      "count": 1
+    },
+    {
+      "kind": "collect",
+      "target": "herb_three",
+      "text": "Collect the Starbloom from the nearby forest.",
+      "item": "starbloom",
+      "count": 1
+    },
+    {
+      "kind": "deliver",
+      "target": "healer_elena",
+      "text": "Return all three magical herbs to Elena in the village.",
+      "delivery_items": {
+        "moonleaf": 1,
+        "sunpetal": 1,
+        "starbloom": 1
+      }
+    }
+  ],
+  "combat": false,
+  "unsupported": []
+}

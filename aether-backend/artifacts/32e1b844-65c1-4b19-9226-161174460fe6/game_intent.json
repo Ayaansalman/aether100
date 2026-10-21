@@ -1,0 +1,20 @@
+{
+  "original_prompt": "Make a platformer set inside a frozen underground cavern. The player must navigate slippery platforms, avoid falling icicles, collect ancient relics, and reach the exit. Make it challenging but fair, with a cold atmospheric environment.",
+  "genre": "platformer",
+  "setting": "twilight",
+  "requested_mechanics": [
+    "double_jump",
+    "dash"
+  ],
+  "unsupported": [
+    "slippery_physics",
+    "falling_icicles"
+  ],
+  "interpretation_source": {
+    "provider": "openai_compat",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 17690,
+    "fallbacks": []
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "ice_environment",
+      "source": "frozen",
+      "span": [
+        9,
+        15
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "ice_composition",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "ice_environment",
+        "qa": null
+      }
+    },
+    {
+      "id": "slippery",
+      "source": "slippery",
+      "span": [
+        44,
+        52
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "slippery_momentum",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "slippery",
+        "qa": null
+      }
+    },
+    {
+      "id": "falling_icicles",
+      "source": "falling icicles",
+      "span": [
+        62,
+        77
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "falling_icicle_cycle",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "falling_icicles",
+        "qa": null
+      }
+    },
+    {
+      "id": "exit_indicator",
+      "source": "flashing light",
+      "span": [
+        105,
+        119
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "exit_indicator_animation",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "exit_indicator",
+        "qa": null
+      }
+    },
+    {
+      "id": "collectibles",
+      "source": "collectible",
+      "span": [
+        79,
+        90
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "collectible_overlap",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "collectibles",
+        "qa": null
+      }
+    }
+  ],
+  "changes": [],
+  "unsupported": [],
+  "overall": "WARN"
+}

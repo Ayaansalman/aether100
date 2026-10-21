@@ -1,0 +1,5670 @@
+[
+  {
+    "id": "canvas_and_assets",
+    "passed": true,
+    "critical": true,
+    "category": "runtime",
+    "details": {
+      "missing": [],
+      "http_failures": []
+    }
+  },
+  {
+    "id": "horizontal_movement",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "before": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.5085153523579018,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 764.4999999999984,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1484.5000000000032,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 442.5916758154681,
+            "y": 441
+          },
+          {
+            "x": 1081.4719147364303,
+            "y": 405
+          },
+          {
+            "x": 1799.1407471739126,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 1,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 3064581167,
+        "time": 3747.9
+      },
+      "after": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.925825556209179,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 746.0833333333311,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1466.0833333333378,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 434.48867061551744,
+            "y": 441
+          },
+          {
+            "x": 1099.4695839084509,
+            "y": 405
+          },
+          {
+            "x": 1803.493355065204,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 1,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 113.33333333333333,
+        "y": 480,
+        "vx": 174.99999999999997,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "run",
+        "seed": 3064581167,
+        "time": 4097.8
+      }
+    }
+  },
+  {
+    "id": "jump_gravity_landing",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "before": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.20493291722409468,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 795.9166666666662,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1515.9166666666677,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": true,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 420.2029586450313,
+            "y": 441
+          },
+          {
+            "x": 1054.5200436507484,
+            "y": 405
+          },
+          {
+            "x": 1759.8393862501143,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 2,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 3064581167,
+        "time": 4514.4
+      },
+      "airborne": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.24218174733326392,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 776.4166666666655,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1496.416666666669,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": true,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 401.21627571162196,
+            "y": 441
+          },
+          {
+            "x": 1063.3555032420168,
+            "y": 405
+          },
+          {
+            "x": 1747.7238492981305,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 2,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 390.8888888888889,
+        "vx": 0,
+        "vy": -196.66666666666686,
+        "grounded": false,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "jump",
+        "seed": 3064581167,
+        "time": 4864.5
+      },
+      "landed": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.9258255562091785,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 736.3333333333308,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1456.3333333333385,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 366.8098406578514,
+            "y": 441
+          },
+          {
+            "x": 1055.7320625570792,
+            "y": 405
+          },
+          {
+            "x": 1709.948458191223,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 2,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 3064581167,
+        "time": 5614.4
+      }
+    }
+  },
+  {
+    "id": "double_jump",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "before_second_jump": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.9357773284257597,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 781.8333333333323,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1501.8333333333353,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 422.55749959797726,
+            "y": 441
+          },
+          {
+            "x": 1021.3773540269997,
+            "y": 405
+          },
+          {
+            "x": 1739.890283203501,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 3,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 380.83333333333337,
+        "vx": 0,
+        "vy": -123.3333333333335,
+        "grounded": false,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "jump",
+        "seed": 3064581167,
+        "time": 6114.4
+      },
+      "after_second_jump": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.5386306213964932,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 772.083333333332,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1492.083333333336,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 422.5111776197207,
+            "y": 441
+          },
+          {
+            "x": 1012.0283643962455,
+            "y": 405
+          },
+          {
+            "x": 1733.5882896815938,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 3,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 329.0277777777778,
+        "vx": 0,
+        "vy": -361.6666666666668,
+        "grounded": false,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "jump",
+        "seed": 3064581167,
+        "time": 6264.4
+      }
+    }
+  },
+  {
+    "id": "dash",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "before": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.8487009581237636,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 804.5833333333331,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1524.5833333333337,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 433.1845309777763,
+            "y": 441
+          },
+          {
+            "x": 1038.5948414810782,
+            "y": 405
+          },
+          {
+            "x": 1761.5067402260652,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 4,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 3064581167,
+        "time": 6414.4
+      },
+      "peak": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.29212608675549356,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 799.1666666666663,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1519.1666666666674,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 434.8599694160235,
+            "y": 441
+          },
+          {
+            "x": 1033.1835593826459,
+            "y": 405
+          },
+          {
+            "x": 1759.475548307943,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 4,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 120.99999999999999,
+        "y": 480,
+        "vx": 620,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "run",
+        "seed": 3064581167,
+        "time": 6531.1
+      },
+      "after": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.9989171487093578,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 779.6666666666656,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1499.6666666666688,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": true,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 444.94816141313873,
+            "y": 441
+          },
+          {
+            "x": 1014.4598280117034,
+            "y": 405
+          },
+          {
+            "x": 1756.5220684125584,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 4,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 236.4166666666667,
+        "y": 480,
+        "vx": 220,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "run",
+        "seed": 3064581167,
+        "time": 6797.7
+      }
+    }
+  },
+  {
+    "id": "environment_composition",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "theme": "ice",
+      "method": "Runtime theme/asset witness; screenshots require human visual review"
+    }
+  },
+  {
+    "id": "ice_composition",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "ready": true,
+      "levelIndex": 0,
+      "levelCount": 2,
+      "exitAlpha": 0.9357773284257597,
+      "exitStyle": "beacon",
+      "enemies": [
+        {
+          "behavior": "patrol",
+          "x": 805.6666666666665,
+          "y": 485.3,
+          "vx": -65
+        },
+        {
+          "behavior": "shooter",
+          "x": 1134,
+          "y": 485.3,
+          "vx": 0
+        },
+        {
+          "behavior": "chase",
+          "x": 1525.666666666667,
+          "y": 413.3,
+          "vx": -65
+        }
+      ],
+      "icicles": [
+        {
+          "state": "waiting",
+          "x": 788.4,
+          "y": 284,
+          "activations": 0,
+          "trigger": "proximity"
+        },
+        {
+          "state": "waiting",
+          "x": 1483.2,
+          "y": 212,
+          "activations": 0,
+          "trigger": "timer"
+        }
+      ],
+      "machines": [
+        {
+          "active": true,
+          "x": 1099.8,
+          "y": 488
+        }
+      ],
+      "movingPlatforms": [
+        {
+          "x": 435.2147938255599,
+          "y": 441
+        },
+        {
+          "x": 1040.3237081626667,
+          "y": 405
+        },
+        {
+          "x": 1764.5919474236694,
+          "y": 369
+        }
+      ],
+      "shotsFired": 0,
+      "slippery": true,
+      "environment": "ice",
+      "terrainTexture": "ice",
+      "generation": 5,
+      "landedPlatforms": [
+        0
+      ],
+      "x": 90,
+      "y": 480,
+      "vx": 0,
+      "vy": 0,
+      "grounded": true,
+      "health": 3,
+      "crystals": 0,
+      "state": "playing",
+      "checkpoint": -1,
+      "missingAssets": [],
+      "animation": "idle",
+      "seed": 3064581167,
+      "time": 6931
+    }
+  },
+  {
+    "id": "exit_indicator_animation",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "mode": "flash",
+      "style": "beacon",
+      "observed_alpha": [
+        0.8578739132445065,
+        0.17471614545320202,
+        0.5932013888608311,
+        0.9563943321938273,
+        0.24598981547838994,
+        0.36075044867504646,
+        0.9664775525738113,
+        0.5750000000000001
+      ]
+    }
+  },
+  {
+    "id": "slippery_momentum",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "released": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.9640752442407476,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 777.4999999999989,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1497.5000000000023,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 449.99649427844406,
+            "y": 441
+          },
+          {
+            "x": 1064.5713154089658,
+            "y": 405
+          },
+          {
+            "x": 1794.8594937586465,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 6,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 147.41666666666663,
+        "y": 480,
+        "vx": 250,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "run",
+        "seed": 3064581167,
+        "time": 8614.3
+      },
+      "after": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.15000000000000002,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 764.4999999999984,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1484.5000000000032,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": true,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 452.39776488243547,
+            "y": 441
+          },
+          {
+            "x": 1076.1641742678635,
+            "y": 405
+          },
+          {
+            "x": 1804.8997481024358,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 6,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 193.51666666666665,
+        "y": 480,
+        "vx": 214,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "run",
+        "seed": 3064581167,
+        "time": 8814.3
+      }
+    }
+  },
+  {
+    "id": "moving_platform_motion",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "before": [
+        {
+          "x": 431.4895429799885,
+          "y": 441
+        },
+        {
+          "x": 1049.322202002579,
+          "y": 405
+        },
+        {
+          "x": 1767.0778326914333,
+          "y": 369
+        }
+      ],
+      "after": [
+        {
+          "x": 417.97281656451827,
+          "y": 441
+        },
+        {
+          "x": 1080.9561594005777,
+          "y": 405
+        },
+        {
+          "x": 1775.4173871170851,
+          "y": 369
+        }
+      ]
+    }
+  },
+  {
+    "id": "enemy_chase",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+      "before": {
+        "behavior": "chase",
+        "x": 1498.5000000000014,
+        "y": 413.3,
+        "vx": -125
+      },
+      "after": {
+        "behavior": "chase",
+        "x": 1506.8333333333344,
+        "y": 413.3,
+        "vx": 125
+      }
+    }
+  },
+  {
+    "id": "enemy_patrol",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+      "before": {
+        "behavior": "patrol",
+        "x": 804.5833333333331,
+        "y": 485.3,
+        "vx": -65
+      },
+      "after": {
+        "behavior": "patrol",
+        "x": 777.4999999999989,
+        "y": 485.3,
+        "vx": -65
+      }
+    }
+  },
+  {
+    "id": "enemy_shooter",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+      "before": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.700547080035935,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 803.4999999999998,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1523.5000000000005,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 426.6779089699068,
+            "y": 441
+          },
+          {
+            "x": 1041.8840934658874,
+            "y": 405
+          },
+          {
+            "x": 1757.5297893704474,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 10,
+        "landedPlatforms": [
+          0,
+          4
+        ],
+        "x": 1034,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 3064581167,
+        "time": 10780.9
+      },
+      "after": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.24986497340007385,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 676.7499999999953,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1396.7500000000093,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 450.55026140707236,
+            "y": 441
+          },
+          {
+            "x": 941.2737201429571,
+            "y": 405
+          },
+          {
+            "x": 1712.852679822958,
+            "y": 369
+          }
+        ],
+        "shotsFired": 1,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 10,
+        "landedPlatforms": [
+          0,
+          4
+        ],
+        "x": 1001.9166666666665,
+        "y": 465.4166666666667,
+        "vx": -118,
+        "vy": 56.66666666666666,
+        "grounded": false,
+        "health": 2,
+        "crystals": 1,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "fall",
+        "seed": 3064581167,
+        "time": 12714.1
+      }
+    }
+  },
+  {
+    "id": "enemy_behaviors",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "behaviors": [
+        "chase",
+        "patrol",
+        "shooter"
+      ]
+    }
+  },
+  {
+    "id": "timed_hazard_cycle",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "observed_active": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "id": "timed_hazard_damage",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "method": "Controlled positioning in real timed hazard; actual collision and damage",
+      "before": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.15038993247505683,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 736.3333333333308,
+            "y": 485.3,
+            "vx": 65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1313.3333333333485,
+            "y": 413.3,
+            "vx": -125
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "spent",
+            "x": 1483.2,
+            "y": 394.0833333333333,
+            "activations": 1,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": true,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 400.5644242371629,
+            "y": 441
+          },
+          {
+            "x": 1146.6198027961195,
+            "y": 405
+          },
+          {
+            "x": 1802.840122899952,
+            "y": 369
+          }
+        ],
+        "shotsFired": 1,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 11,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 1099.8,
+        "y": 480,
+        "vx": -160,
+        "vy": -200,
+        "grounded": true,
+        "health": 2,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "run",
+        "seed": 3064581167,
+        "time": 16130.6
+      },
+      "after": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.948013570566082,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 828.4166666666673,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1431.5000000000068,
+            "y": 413.3,
+            "vx": 65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "spent",
+            "x": 1483.2,
+            "y": 394.0833333333333,
+            "activations": 1,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": true,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 432.5941420610801,
+            "y": 441
+          },
+          {
+            "x": 1044.2944833412314,
+            "y": 405
+          },
+          {
+            "x": 1764.7613192657798,
+            "y": 369
+          }
+        ],
+        "shotsFired": 2,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 11,
+        "landedPlatforms": [
+          0,
+          4
+        ],
+        "x": 1010.4833333333339,
+        "y": 464.3333333333333,
+        "vx": -136,
+        "vy": -53.33333333333333,
+        "grounded": false,
+        "health": 1,
+        "crystals": 2,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "jump",
+        "seed": 3064581167,
+        "time": 18147.3
+      }
+    }
+  },
+  {
+    "id": "falling_icicle_cycle",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "method": "Player enters proximity trigger; real warning, falling physics, terrain collision and player damage",
+      "states": [
+        "falling",
+        "spent",
+        "waiting",
+        "warning"
+      ],
+      "samples": [
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.3154746511549388,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 791.5833333333327,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1511.5833333333346,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "warning",
+              "x": 788.4,
+              "y": 284,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 450.022963054055,
+              "y": 441
+            },
+            {
+              "x": 1042.2453321168987,
+              "y": 405
+            },
+            {
+              "x": 1779.940111098195,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 764.4833333333332,
+          "y": 459.77777777777777,
+          "vx": -130,
+          "vy": -16.666666666666668,
+          "grounded": false,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 3064581167,
+          "time": 18530.5
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.9420451331335917,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 778.5833333333322,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1498.5833333333355,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "warning",
+              "x": 788.4,
+              "y": 284,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 461.4966401763908,
+              "y": 441
+            },
+            {
+              "x": 1044.9155103874791,
+              "y": 405
+            },
+            {
+              "x": 1792.6228991023127,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 742.3833333333331,
+          "y": 480,
+          "vx": -94,
+          "vy": 0,
+          "grounded": true,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 3064581167,
+          "time": 18730.6
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.15000000000000002,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 764.4999999999984,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1484.5000000000032,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "falling",
+              "x": 788.4,
+              "y": 305.6666666666667,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 472.09358853832856,
+              "y": 441
+            },
+            {
+              "x": 1050.8729288606921,
+              "y": 405
+            },
+            {
+              "x": 1806.6735490750991,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 726.5666666666664,
+          "y": 480,
+          "vx": -55,
+          "vy": 0,
+          "grounded": true,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 3064581167,
+          "time": 18913.8
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.9325327514532521,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 753.6666666666647,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1473.6666666666706,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "falling",
+              "x": 788.4,
+              "y": 360.25,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 478.57852360266605,
+              "y": 441
+            },
+            {
+              "x": 1057.4114330212933,
+              "y": 405
+            },
+            {
+              "x": 1817.208387699364,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 720.1499999999996,
+          "y": 480,
+          "vx": -25,
+          "vy": 0,
+          "grounded": true,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 3064581167,
+          "time": 19097.2
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.4379094152935932,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 741.7499999999976,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1461.7500000000048,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "falling",
+              "x": 788.4,
+              "y": 455.58333333333337,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 483.6174665374282,
+              "y": 441
+            },
+            {
+              "x": 1066.383151117716,
+              "y": 405
+            },
+            {
+              "x": 1827.9988482792799,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 718.6166666666662,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 3064581167,
+          "time": 19263.9
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.46109882263381397,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 730.9166666666639,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1450.9166666666722,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "spent",
+              "x": 788.4,
+              "y": 476.8888888888889,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 486.1166528968683,
+              "y": 441
+            },
+            {
+              "x": 1075.8127300120332,
+              "y": 405
+            },
+            {
+              "x": 1836.6840320748,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 718.6166666666662,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 3064581167,
+          "time": 19447.2
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.8797810170225595,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "patrol",
+              "x": 718.9999999999968,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1439.0000000000064,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "spent",
+              "x": 788.4,
+              "y": 476.8888888888889,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 486.3798303189459,
+              "y": 441
+            },
+            {
+              "x": 1087.174832835441,
+              "y": 405
+            },
+            {
+              "x": 1844.5394852909365,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 706.0333333333328,
+          "y": 467.9166666666667,
+          "vx": -145,
+          "vy": -108.33333333333331,
+          "grounded": false,
+          "health": 1,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 3064581167,
+          "time": 19630.5
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.1501733180480196,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1428.1666666666738,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "spent",
+              "x": 788.4,
+              "y": 476.8888888888889,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 484.39530736327583,
+              "y": 441
+            },
+            {
+              "x": 1097.9449515565045,
+              "y": 405
+            },
+            {
+              "x": 1849.8642560893702,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 684.6166666666661,
+          "y": 466.6666666666667,
+          "vx": -115,
+          "vy": -300,
+          "grounded": false,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 3064581167,
+          "time": 19780.5
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.9732036331248988,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1416.250000000008,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "spent",
+              "x": 788.4,
+              "y": 476.8888888888889,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 479.8775022821096,
+              "y": 441
+            },
+            {
+              "x": 1109.7659976473717,
+              "y": 405
+            },
+            {
+              "x": 1853.4868838499967,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 666.8333333333327,
+          "y": 431.8333333333333,
+          "vx": -82,
+          "vy": -98.33333333333331,
+          "grounded": false,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 3064581167,
+          "time": 19963.8
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.33012648331183003,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1403.2500000000089,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "spent",
+              "x": 788.4,
+              "y": 476.8888888888889,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 472.31149612672374,
+              "y": 441
+            },
+            {
+              "x": 1121.9786843071693,
+              "y": 405
+            },
+            {
+              "x": 1854.4770884197253,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 654.3333333333326,
+          "y": 436,
+          "vx": -46,
+          "vy": 121.66666666666664,
+          "grounded": false,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 3064581167,
+          "time": 20163.8
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.5386306213964919,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1392.4166666666763,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "spent",
+              "x": 788.4,
+              "y": 476.8888888888889,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 464.36184998118244,
+              "y": 441
+            },
+            {
+              "x": 1131.2173729143674,
+              "y": 405
+            },
+            {
+              "x": 1853.112259320755,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 649.4166666666658,
+          "y": 473.0833333333333,
+          "vx": -16,
+          "vy": 305,
+          "grounded": false,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 3064581167,
+          "time": 20330.5
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.8797810170225604,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1381.5833333333437,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "spent",
+              "x": 788.4,
+              "y": 476.8888888888889,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "warning",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 455.1352376400344,
+              "y": 441
+            },
+            {
+              "x": 1139.1842383304106,
+              "y": 405
+            },
+            {
+              "x": 1849.6834900068625,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 648.8333333333325,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 3064581167,
+          "time": 20497.1
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.15000000000000002,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1369.6666666666779,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "spent",
+              "x": 788.4,
+              "y": 476.8888888888889,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "warning",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 443.946241027327,
+              "y": 441
+            },
+            {
+              "x": 1146.1312124483286,
+              "y": 405
+            },
+            {
+              "x": 1843.7085435251274,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 648.8333333333325,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 3064581167,
+          "time": 20680.5
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.8578739132445055,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1359.9166666666786,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "spent",
+              "x": 788.4,
+              "y": 476.8888888888889,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "warning",
+              "x": 1483.2,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 434.31383563385816,
+              "y": 441
+            },
+            {
+              "x": 1150.1523369688528,
+              "y": 405
+            },
+            {
+              "x": 1837.253240862559,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 648.8333333333325,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 3064581167,
+          "time": 20830.5
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.5325878118774439,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1349.083333333346,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "spent",
+              "x": 788.4,
+              "y": 476.8888888888889,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "falling",
+              "x": 1483.2,
+              "y": 233.66666666666666,
+              "activations": 1,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 423.50549798225285,
+              "y": 441
+            },
+            {
+              "x": 1152.7195780763418,
+              "y": 405
+            },
+            {
+              "x": 1828.7080729725933,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 648.8333333333325,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 3064581167,
+          "time": 21013.8
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.3929462640718767,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1338.2500000000134,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "spent",
+              "x": 788.4,
+              "y": 476.8888888888889,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "falling",
+              "x": 1483.2,
+              "y": 288.24999999999994,
+              "activations": 1,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 412.9971732471083,
+              "y": 441
+            },
+            {
+              "x": 1153.1487726008386,
+              "y": 405
+            },
+            {
+              "x": 1819.0166371246628,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 648.8333333333325,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 3064581167,
+          "time": 21180.4
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.9325327514532528,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1325.2500000000143,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "spent",
+              "x": 788.4,
+              "y": 476.8888888888889,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "falling",
+              "x": 1483.2,
+              "y": 394.0833333333333,
+              "activations": 1,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 401.4196987021253,
+              "y": 441
+            },
+            {
+              "x": 1150.7015360974644,
+              "y": 405
+            },
+            {
+              "x": 1806.3845151198675,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 648.8333333333325,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 3064581167,
+          "time": 21363.7
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.15000000000000002,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1313.3333333333485,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 788.4,
+              "y": 284,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "spent",
+              "x": 1483.2,
+              "y": 404.88888888888886,
+              "activations": 1,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 392.16987031956455,
+              "y": 441
+            },
+            {
+              "x": 1146.0599258622524,
+              "y": 405
+            },
+            {
+              "x": 1794.4938661687308,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 648.8333333333325,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 3064581167,
+          "time": 21547.1
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.9152300273928523,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1322.0000000000146,
+              "y": 413.3,
+              "vx": 65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 788.4,
+              "y": 284,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "spent",
+              "x": 1483.2,
+              "y": 404.88888888888886,
+              "activations": 1,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 385.3123858951122,
+              "y": 441
+            },
+            {
+              "x": 1139.9036113252992,
+              "y": 405
+            },
+            {
+              "x": 1783.8610830701111,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 648.8333333333325,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 3064581167,
+          "time": 21730.4
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.4552636633423939,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1333.9166666666804,
+              "y": 413.3,
+              "vx": 65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 788.4,
+              "y": 284,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "spent",
+              "x": 1483.2,
+              "y": 404.88888888888886,
+              "activations": 1,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 379.8273179258174,
+              "y": 441
+            },
+            {
+              "x": 1131.2664268889587,
+              "y": 405
+            },
+            {
+              "x": 1772.870910543811,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 648.8333333333325,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 3064581167,
+          "time": 21897.1
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.4436677773906461,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1345.8333333333462,
+              "y": 413.3,
+              "vx": 65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 788.4,
+              "y": 284,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "spent",
+              "x": 1483.2,
+              "y": 404.88888888888886,
+              "activations": 1,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 376.72859714892513,
+              "y": 441
+            },
+            {
+              "x": 1121.0814486944216,
+              "y": 405
+            },
+            {
+              "x": 1763.110759980235,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 648.8333333333325,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 3064581167,
+          "time": 22080.4
+        },
+        {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 2,
+          "exitAlpha": 0.9258255562091797,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "behavior": "shooter",
+              "x": 1134,
+              "y": 485.3,
+              "vx": 0
+            },
+            {
+              "behavior": "chase",
+              "x": 1356.6666666666788,
+              "y": 413.3,
+              "vx": 65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 788.4,
+              "y": 284,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "spent",
+              "x": 1483.2,
+              "y": 404.88888888888886,
+              "activations": 1,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 1099.8,
+              "y": 488
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 376.06751937610517,
+              "y": 441
+            },
+            {
+              "x": 1110.8845465024017,
+              "y": 405
+            },
+            {
+              "x": 1755.657419113155,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 648.8333333333325,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 1,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 3,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 3064581167,
+          "time": 22247.1
+        }
+      ]
+    }
+  },
+  {
+    "id": "falling_icicle_reset",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "method": "Leave proximity volume after terrain collision and observe cooldown/reset",
+      "snapshot": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.19911600432593346,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1537.5833333333328,
+            "y": 413.3,
+            "vx": 65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 1,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 1,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": true,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 485.8859109373905,
+            "y": 441
+          },
+          {
+            "x": 1092.2374070467345,
+            "y": 405
+          },
+          {
+            "x": 1847.459233083075,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 12,
+        "landedPlatforms": [
+          0,
+          3
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 1,
+        "crystals": 2,
+        "state": "playing",
+        "checkpoint": 3,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 3064581167,
+        "time": 25030.3
+      }
+    }
+  },
+  {
+    "id": "timer_icicle",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "ready": true,
+      "levelIndex": 0,
+      "levelCount": 2,
+      "exitAlpha": 0.5085153523578992,
+      "exitStyle": "beacon",
+      "enemies": [
+        {
+          "behavior": "patrol",
+          "x": 729.8333333333305,
+          "y": 485.3,
+          "vx": 65
+        },
+        {
+          "behavior": "shooter",
+          "x": 1134,
+          "y": 485.3,
+          "vx": 0
+        },
+        {
+          "behavior": "chase",
+          "x": 1319.833333333348,
+          "y": 413.3,
+          "vx": -65
+        }
+      ],
+      "icicles": [
+        {
+          "state": "waiting",
+          "x": 788.4,
+          "y": 284,
+          "activations": 0,
+          "trigger": "proximity"
+        },
+        {
+          "state": "spent",
+          "x": 1483.2,
+          "y": 404.8888888888889,
+          "activations": 1,
+          "trigger": "timer"
+        }
+      ],
+      "machines": [
+        {
+          "active": false,
+          "x": 1099.8,
+          "y": 488
+        }
+      ],
+      "movingPlatforms": [
+        {
+          "x": 346.09684226119964,
+          "y": 441
+        },
+        {
+          "x": 1010.5116166608398,
+          "y": 405
+        },
+        {
+          "x": 1660.0097853095988,
+          "y": 369
+        }
+      ],
+      "shotsFired": 0,
+      "slippery": true,
+      "environment": "ice",
+      "terrainTexture": "ice",
+      "generation": 13,
+      "landedPlatforms": [
+        0
+      ],
+      "x": 90,
+      "y": 480,
+      "vx": 0,
+      "vy": 0,
+      "grounded": true,
+      "health": 3,
+      "crystals": 0,
+      "state": "playing",
+      "checkpoint": -1,
+      "missingAssets": [],
+      "animation": "idle",
+      "seed": 3064581167,
+      "time": 28346.8
+    }
+  },
+  {
+    "id": "mandatory_route_edges",
+    "passed": true,
+    "critical": true,
+    "category": "level_layout",
+    "details": {
+      "method": "Isolated launch positions; actual keyboard jumps, physics, observed landings or an actual destination exit collision. Registered alternate surfaces are included. This is not a full autonomous playthrough.",
+      "edges": [
+        {
+          "from": 0,
+          "to": 9,
+          "landed": true,
+          "route": "registered alternate",
+          "snapshot": {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 2,
+            "exitAlpha": 0.9710422124148675,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "behavior": "patrol",
+                "x": 724.4166666666637,
+                "y": 485.3,
+                "vx": -65
+              },
+              {
+                "behavior": "shooter",
+                "x": 1134,
+                "y": 485.3,
+                "vx": 0
+              },
+              {
+                "behavior": "chase",
+                "x": 1444.4166666666727,
+                "y": 413.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "waiting",
+                "x": 788.4,
+                "y": 284,
+                "activations": 0,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1483.2,
+                "y": 212,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [
+              {
+                "active": false,
+                "x": 1099.8,
+                "y": 488
+              }
+            ],
+            "movingPlatforms": [
+              {
+                "x": 489.3848347573357,
+                "y": 441
+              },
+              {
+                "x": 1078.3274731444296,
+                "y": 405
+              },
+              {
+                "x": 1841.4708182357726,
+                "y": 369
+              }
+            ],
+            "shotsFired": 0,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 15,
+            "landedPlatforms": [
+              0
+            ],
+            "x": 432.85558191651256,
+            "y": 408,
+            "vx": 202,
+            "vy": 0,
+            "grounded": true,
+            "health": 3,
+            "crystals": 0,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "run",
+            "seed": 3064581167,
+            "time": 30180.1
+          }
+        },
+        {
+          "from": 9,
+          "to": 18,
+          "landed": true,
+          "route": "static floor",
+          "snapshot": {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 2,
+            "exitAlpha": 0.18119996683939465,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "behavior": "shooter",
+                "x": 1134,
+                "y": 485.3,
+                "vx": 0
+              },
+              {
+                "behavior": "chase",
+                "x": 1401.0833333333424,
+                "y": 413.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "falling",
+                "x": 788.4,
+                "y": 399,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1483.2,
+                "y": 212,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [
+              {
+                "active": false,
+                "x": 1099.8,
+                "y": 488
+              }
+            ],
+            "movingPlatforms": [
+              {
+                "x": 337.88339424055033,
+                "y": 441
+              },
+              {
+                "x": 1106.4756166847244,
+                "y": 405
+              },
+              {
+                "x": 1716.4464470864198,
+                "y": 369
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 16,
+            "landedPlatforms": [
+              0,
+              1,
+              3
+            ],
+            "x": 842.0166666666656,
+            "y": 480,
+            "vx": 109,
+            "vy": 0,
+            "grounded": true,
+            "health": 3,
+            "crystals": 2,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "run",
+            "seed": 3064581167,
+            "time": 32230
+          }
+        },
+        {
+          "from": 18,
+          "to": 26,
+          "landed": true,
+          "route": "registered alternate",
+          "snapshot": {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 2,
+            "exitAlpha": 0.45526366334239177,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "behavior": "patrol",
+                "x": 686.4999999999957,
+                "y": 485.3,
+                "vx": -65
+              },
+              {
+                "behavior": "shooter",
+                "x": 1134,
+                "y": 485.3,
+                "vx": 0
+              },
+              {
+                "behavior": "chase",
+                "x": 1406.5000000000086,
+                "y": 413.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 788.4,
+                "y": 476.8888888888889,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1483.2,
+                "y": 212,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [
+              {
+                "active": false,
+                "x": 1099.8,
+                "y": 488
+              }
+            ],
+            "movingPlatforms": [
+              {
+                "x": 470.6377716891071,
+                "y": 441
+              },
+              {
+                "x": 945.5208659777774,
+                "y": 405
+              },
+              {
+                "x": 1734.770770510262,
+                "y": 369
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 17,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 996.5499991701145,
+            "y": 372,
+            "vx": 244,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "run",
+            "seed": 3064581167,
+            "time": 34196.6
+          }
+        },
+        {
+          "from": 26,
+          "to": 36,
+          "landed": true,
+          "route": "static floor",
+          "snapshot": {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 2,
+            "exitAlpha": 0.96159359802567,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "behavior": "patrol",
+                "x": 692.9999999999959,
+                "y": 485.3,
+                "vx": -65
+              },
+              {
+                "behavior": "shooter",
+                "x": 1134,
+                "y": 485.3,
+                "vx": 0
+              },
+              {
+                "behavior": "chase",
+                "x": 1380.0000000000082,
+                "y": 413.3,
+                "vx": -125
+              }
+            ],
+            "icicles": [
+              {
+                "state": "waiting",
+                "x": 788.4,
+                "y": 284,
+                "activations": 0,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1483.2,
+                "y": 212,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [
+              {
+                "active": true,
+                "x": 1099.8,
+                "y": 488
+              }
+            ],
+            "movingPlatforms": [
+              {
+                "x": 476.5159899112036,
+                "y": 441
+              },
+              {
+                "x": 1113.9942675605932,
+                "y": 405
+              },
+              {
+                "x": 1853.1250940284756,
+                "y": 369
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 18,
+            "landedPlatforms": [
+              0,
+              4,
+              6
+            ],
+            "x": 1361.6000000000038,
+            "y": 408,
+            "vx": -160,
+            "vy": -200,
+            "grounded": true,
+            "health": 1,
+            "crystals": 0,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "run",
+            "seed": 3064581167,
+            "time": 36079.9
+          }
+        },
+        {
+          "from": 36,
+          "to": 46,
+          "landed": true,
+          "route": "registered alternate",
+          "snapshot": {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 2,
+            "exitAlpha": 0.2744796179957164,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "behavior": "patrol",
+                "x": 681.0833333333288,
+                "y": 485.3,
+                "vx": -65
+              },
+              {
+                "behavior": "shooter",
+                "x": 1134,
+                "y": 485.3,
+                "vx": 0
+              },
+              {
+                "behavior": "chase",
+                "x": 1571.583333333332,
+                "y": 413.3,
+                "vx": 0
+              }
+            ],
+            "icicles": [
+              {
+                "state": "waiting",
+                "x": 788.4,
+                "y": 284,
+                "activations": 0,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1483.2,
+                "y": 212,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [
+              {
+                "active": true,
+                "x": 1099.8,
+                "y": 488
+              }
+            ],
+            "movingPlatforms": [
+              {
+                "x": 333.7867638967614,
+                "y": 441
+              },
+              {
+                "x": 1045.5933538758857,
+                "y": 405
+              },
+              {
+                "x": 1671.8030427282606,
+                "y": 369
+              }
+            ],
+            "shotsFired": 0,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 19,
+            "landedPlatforms": [
+              0,
+              6
+            ],
+            "x": 1739.8473060636425,
+            "y": 336,
+            "vx": 229,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "run",
+            "seed": 3064581167,
+            "time": 38113.2
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "collectible_overlap",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "method": "Controlled placement into a real crystal overlap",
+      "snapshot": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.15000000000000002,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 792.6666666666661,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1512.6666666666679,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": true,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 433.9558689318513,
+            "y": 441
+          },
+          {
+            "x": 1026.9687958013637,
+            "y": 405
+          },
+          {
+            "x": 1754.4569876831106,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 20,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 378,
+        "y": 490.80555555555554,
+        "vx": 0,
+        "vy": 183.33333333333334,
+        "grounded": false,
+        "health": 3,
+        "crystals": 1,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "fall",
+        "seed": 3064581167,
+        "time": 38463.1
+      }
+    }
+  },
+  {
+    "id": "checkpoint_respawn",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "method": "Controlled overlap and fall; actual checkpoint/respawn logic",
+      "activated": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 1,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 781.8333333333323,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1501.8333333333353,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 437.9521839769888,
+            "y": 441
+          },
+          {
+            "x": 1016.2136495158784,
+            "y": 405
+          },
+          {
+            "x": 1751.052641456583,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 20,
+        "landedPlatforms": [
+          0,
+          3
+        ],
+        "x": 676.8000000000001,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 1,
+        "state": "playing",
+        "checkpoint": 3,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 3064581167,
+        "time": 38663
+      },
+      "respawn": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.45526366334239243,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 761.2499999999983,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1481.2500000000034,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 450.6583612762114,
+            "y": 441
+          },
+          {
+            "x": 997.3007291259787,
+            "y": 405
+          },
+          {
+            "x": 1750.4585674459456,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 20,
+        "landedPlatforms": [
+          0,
+          3
+        ],
+        "x": 676.8000000000001,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 2,
+        "crystals": 2,
+        "state": "playing",
+        "checkpoint": 3,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 3064581167,
+        "time": 38979.7
+      }
+    }
+  },
+  {
+    "id": "locked_exit",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "method": "Controlled exit overlap without required crystals",
+      "snapshot": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.15000000000000002,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "patrol",
+            "x": 793.7499999999994,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1513.7500000000011,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 433.51464879889113,
+            "y": 441
+          },
+          {
+            "x": 1059.0801285918456,
+            "y": 405
+          },
+          {
+            "x": 1775.5326171806123,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 22,
+        "landedPlatforms": [
+          0,
+          7
+        ],
+        "x": 1800,
+        "y": 444,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 3064581167,
+        "time": 40963
+      }
+    }
+  },
+  {
+    "id": "enemy_chase",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+      "before": {
+        "behavior": "chase",
+        "x": 1532.416666666668,
+        "y": 305.3,
+        "vx": -125
+      },
+      "after": {
+        "behavior": "chase",
+        "x": 1542.8333333333344,
+        "y": 305.3,
+        "vx": 125
+      }
+    }
+  },
+  {
+    "id": "enemy_patrol",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+      "before": {
+        "behavior": "patrol",
+        "x": 1128.5833333333337,
+        "y": 341.3,
+        "vx": -65
+      },
+      "after": {
+        "behavior": "patrol",
+        "x": 1102.5833333333355,
+        "y": 341.3,
+        "vx": -65
+      }
+    }
+  },
+  {
+    "id": "enemy_shooter",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+      "before": {
+        "ready": true,
+        "levelIndex": 1,
+        "levelCount": 2,
+        "exitAlpha": 0.7291932747740224,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "shooter",
+            "x": 810,
+            "y": 413.3,
+            "vx": 0
+          },
+          {
+            "behavior": "patrol",
+            "x": 1127.5000000000005,
+            "y": 341.3,
+            "vx": -65
+          },
+          {
+            "behavior": "chase",
+            "x": 1559.5000000000005,
+            "y": 305.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "warning",
+            "x": 763.1999999999999,
+            "y": 212,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1506.6000000000001,
+            "y": 104,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": true,
+            "x": 1099.8,
+            "y": 344
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 434.7691806247036,
+            "y": 369
+          },
+          {
+            "x": 1037.587955241856,
+            "y": 261
+          },
+          {
+            "x": 1804.38650944172,
+            "y": 189
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 26,
+        "landedPlatforms": [
+          0,
+          3
+        ],
+        "x": 710,
+        "y": 408,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 3064581167,
+        "time": 44012.9
+      },
+      "after": {
+        "ready": true,
+        "levelIndex": 1,
+        "levelCount": 2,
+        "exitAlpha": 0.2660204970697212,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "shooter",
+            "x": 810,
+            "y": 413.3,
+            "vx": 0
+          },
+          {
+            "behavior": "patrol",
+            "x": 1000.750000000005,
+            "y": 341.3,
+            "vx": -65
+          },
+          {
+            "behavior": "chase",
+            "x": 1432.7500000000093,
+            "y": 305.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "spent",
+            "x": 763.1999999999999,
+            "y": 394.0833333333333,
+            "activations": 1,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1506.6000000000001,
+            "y": 104,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 344
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 535.2502819803808,
+            "y": 369
+          },
+          {
+            "x": 1017.6395709620576,
+            "y": 261
+          },
+          {
+            "x": 1897.979591462539,
+            "y": 189
+          }
+        ],
+        "shotsFired": 1,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 26,
+        "landedPlatforms": [
+          0,
+          3
+        ],
+        "x": 679.8833333333332,
+        "y": 392.47222222222223,
+        "vx": -121,
+        "vy": 38.33333333333333,
+        "grounded": false,
+        "health": 2,
+        "crystals": 1,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "fall",
+        "seed": 3064581167,
+        "time": 45962.8
+      }
+    }
+  },
+  {
+    "id": "enemy_behaviors",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "behaviors": [
+        "chase",
+        "patrol",
+        "shooter"
+      ]
+    }
+  },
+  {
+    "id": "mandatory_route_edges",
+    "passed": true,
+    "critical": true,
+    "category": "level_layout",
+    "details": {
+      "method": "Isolated launch positions; actual keyboard jumps, physics, observed landings or an actual destination exit collision. Registered alternate surfaces are included. This is not a full autonomous playthrough.",
+      "edges": [
+        {
+          "from": 0,
+          "to": 9,
+          "landed": true,
+          "route": "static floor",
+          "snapshot": {
+            "ready": true,
+            "levelIndex": 1,
+            "levelCount": 2,
+            "exitAlpha": 0.5265536507965195,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "behavior": "shooter",
+                "x": 810,
+                "y": 413.3,
+                "vx": 0
+              },
+              {
+                "behavior": "patrol",
+                "x": 1038.6666666666733,
+                "y": 341.3,
+                "vx": -65
+              },
+              {
+                "behavior": "chase",
+                "x": 1470.6666666666733,
+                "y": 305.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "waiting",
+                "x": 763.1999999999999,
+                "y": 212,
+                "activations": 0,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1506.6000000000001,
+                "y": 104,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [
+              {
+                "active": false,
+                "x": 1099.8,
+                "y": 344
+              }
+            ],
+            "movingPlatforms": [
+              {
+                "x": 383.3985591886801,
+                "y": 369
+              },
+              {
+                "x": 1123.064322705416,
+                "y": 261
+              },
+              {
+                "x": 1733.3315813865036,
+                "y": 189
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 27,
+            "landedPlatforms": [
+              0,
+              1
+            ],
+            "x": 456.666666666667,
+            "y": 444,
+            "vx": 175,
+            "vy": 0,
+            "grounded": true,
+            "health": 3,
+            "crystals": 2,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "run",
+            "seed": 3064581167,
+            "time": 47512.8
+          }
+        },
+        {
+          "from": 9,
+          "to": 16,
+          "landed": true,
+          "route": "static floor",
+          "snapshot": {
+            "ready": true,
+            "levelIndex": 1,
+            "levelCount": 2,
+            "exitAlpha": 0.700547080035935,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "behavior": "shooter",
+                "x": 810,
+                "y": 413.3,
+                "vx": 0
+              },
+              {
+                "behavior": "patrol",
+                "x": 1040.8333333333399,
+                "y": 341.3,
+                "vx": -65
+              },
+              {
+                "behavior": "chase",
+                "x": 1472.8333333333399,
+                "y": 305.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "warning",
+                "x": 763.1999999999999,
+                "y": 212,
+                "activations": 0,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1506.6000000000001,
+                "y": 104,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [
+              {
+                "active": true,
+                "x": 1099.8,
+                "y": 344
+              }
+            ],
+            "movingPlatforms": [
+              {
+                "x": 376.211552815822,
+                "y": 369
+              },
+              {
+                "x": 1000.8595128351324,
+                "y": 261
+              },
+              {
+                "x": 1764.7489885066425,
+                "y": 189
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 28,
+            "landedPlatforms": [
+              0,
+              1,
+              3
+            ],
+            "x": 682.9166666666663,
+            "y": 408,
+            "vx": 205,
+            "vy": 0,
+            "grounded": true,
+            "health": 3,
+            "crystals": 2,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "run",
+            "seed": 3064581167,
+            "time": 49012.7
+          }
+        },
+        {
+          "from": 16,
+          "to": 26,
+          "landed": true,
+          "route": "static floor",
+          "snapshot": {
+            "ready": true,
+            "levelIndex": 1,
+            "levelCount": 2,
+            "exitAlpha": 0.9420451331335917,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "behavior": "shooter",
+                "x": 810,
+                "y": 413.3,
+                "vx": 0
+              },
+              {
+                "behavior": "chase",
+                "x": 1393.750000000012,
+                "y": 305.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 763.1999999999999,
+                "y": 404.8888888888889,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "warning",
+                "x": 1506.6000000000001,
+                "y": 104,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [
+              {
+                "active": false,
+                "x": 1099.8,
+                "y": 344
+              }
+            ],
+            "movingPlatforms": [
+              {
+                "x": 540.9006094134706,
+                "y": 369
+              },
+              {
+                "x": 1031.2552590183475,
+                "y": 261
+              },
+              {
+                "x": 1898.6994978435348,
+                "y": 189
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 29,
+            "landedPlatforms": [
+              0,
+              3,
+              4
+            ],
+            "x": 1037.933333333332,
+            "y": 336,
+            "vx": -70,
+            "vy": 0,
+            "grounded": true,
+            "health": 1,
+            "crystals": 2,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "run",
+            "seed": 3064581167,
+            "time": 51712.6
+          }
+        },
+        {
+          "from": 26,
+          "to": 36,
+          "landed": true,
+          "route": "static floor",
+          "snapshot": {
+            "ready": true,
+            "levelIndex": 1,
+            "levelCount": 2,
+            "exitAlpha": 0.45526366334239365,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "behavior": "shooter",
+                "x": 810,
+                "y": 413.3,
+                "vx": 0
+              },
+              {
+                "behavior": "patrol",
+                "x": 998.5833333333385,
+                "y": 341.3,
+                "vx": -65
+              },
+              {
+                "behavior": "chase",
+                "x": 1400.5833333333428,
+                "y": 305.3,
+                "vx": -125
+              }
+            ],
+            "icicles": [
+              {
+                "state": "waiting",
+                "x": 763.1999999999999,
+                "y": 212,
+                "activations": 0,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1506.6000000000001,
+                "y": 104,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [
+              {
+                "active": true,
+                "x": 1099.8,
+                "y": 344
+              }
+            ],
+            "movingPlatforms": [
+              {
+                "x": 328.9612015554052,
+                "y": 369
+              },
+              {
+                "x": 1084.96032410062,
+                "y": 261
+              },
+              {
+                "x": 1697.7037639742991,
+                "y": 189
+              }
+            ],
+            "shotsFired": 0,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 30,
+            "landedPlatforms": [
+              0,
+              4,
+              6
+            ],
+            "x": 1370.5666666666714,
+            "y": 300,
+            "vx": 238,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "run",
+            "seed": 3064581167,
+            "time": 53862.4
+          }
+        },
+        {
+          "from": 36,
+          "to": 47,
+          "landed": true,
+          "route": "static floor",
+          "snapshot": {
+            "ready": true,
+            "levelIndex": 1,
+            "levelCount": 2,
+            "exitAlpha": 0.7679459623893086,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "behavior": "shooter",
+                "x": 810,
+                "y": 413.3,
+                "vx": 0
+              },
+              {
+                "behavior": "patrol",
+                "x": 968.2500000000041,
+                "y": 341.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "waiting",
+                "x": 763.1999999999999,
+                "y": 212,
+                "activations": 0,
+                "trigger": "proximity"
+              },
+              {
+                "state": "warning",
+                "x": 1506.6000000000001,
+                "y": 104,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [
+              {
+                "active": false,
+                "x": 1099.8,
+                "y": 344
+              }
+            ],
+            "movingPlatforms": [
+              {
+                "x": 530.7040463126635,
+                "y": 369
+              },
+              {
+                "x": 969.730703127293,
+                "y": 261
+              },
+              {
+                "x": 1908.792027993794,
+                "y": 189
+              }
+            ],
+            "shotsFired": 0,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 31,
+            "landedPlatforms": [
+              0,
+              6,
+              7
+            ],
+            "x": 1795.8000000000047,
+            "y": 264,
+            "vx": 205,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 2,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "run",
+            "seed": 3064581167,
+            "time": 56529
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "win_condition",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "method": "Controlled collection and gate overlaps through all stages, not an autonomous completion",
+      "snapshot": {
+        "ready": true,
+        "levelIndex": 1,
+        "levelCount": 2,
+        "exitAlpha": 0.5871363215873215,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "shooter",
+            "x": 810,
+            "y": 413.3,
+            "vx": 0
+          },
+          {
+            "behavior": "patrol",
+            "x": 1065.7500000000048,
+            "y": 341.3,
+            "vx": -65
+          },
+          {
+            "behavior": "chase",
+            "x": 1492.7500000000048,
+            "y": 305.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "falling",
+            "x": 763.1999999999999,
+            "y": 229.88888888888889,
+            "activations": 1,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1506.6000000000001,
+            "y": 104,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": true,
+            "x": 1099.8,
+            "y": 344
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 418.0375062349966,
+            "y": 369
+          },
+          {
+            "x": 1108.0574347275176,
+            "y": 261
+          },
+          {
+            "x": 1768.102257098128,
+            "y": 189
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 32,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 1836,
+        "y": 252.30555555555554,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 10,
+        "state": "won",
+        "checkpoint": 3,
+        "missingAssets": [],
+        "animation": "fall",
+        "seed": 3064581167,
+        "time": 57879
+      }
+    }
+  },
+  {
+    "id": "level_transitions",
+    "passed": true,
+    "critical": true,
+    "category": "fidelity",
+    "details": {
+      "transitions": [
+        {
+          "from": 0,
+          "to": 1,
+          "snapshot": {
+            "ready": true,
+            "levelIndex": 1,
+            "levelCount": 2,
+            "exitAlpha": 0.9791990194254403,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "behavior": "shooter",
+                "x": 810,
+                "y": 413.05555555555554,
+                "vx": 0
+              },
+              {
+                "behavior": "patrol",
+                "x": 1130.7500000000002,
+                "y": 341.05555555555554,
+                "vx": -65
+              },
+              {
+                "behavior": "chase",
+                "x": 1562.7500000000002,
+                "y": 305.05555555555554,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "waiting",
+                "x": 763.1999999999999,
+                "y": 212,
+                "activations": 0,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1506.6000000000001,
+                "y": 104,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [
+              {
+                "active": true,
+                "x": 1099.8,
+                "y": 344
+              }
+            ],
+            "movingPlatforms": [
+              {
+                "x": 428.75669830774217,
+                "y": 369
+              },
+              {
+                "x": 1044.6940351881924,
+                "y": 261
+              },
+              {
+                "x": 1796.96356928819,
+                "y": 189
+              }
+            ],
+            "shotsFired": 0,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 23,
+            "landedPlatforms": [],
+            "x": 90,
+            "y": 479.05555555555554,
+            "vx": 0,
+            "vy": 73.33333333333333,
+            "grounded": false,
+            "health": 3,
+            "crystals": 0,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "fall",
+            "seed": 3064581167,
+            "time": 42329.6
+          }
+        }
+      ],
+      "method": "Real exit collision, scene transition and final-stage win"
+    }
+  },
+  {
+    "id": "hazard_damage",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "method": "Controlled overlap with real hazard or enemy",
+      "snapshot": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.4264777236703833,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1506.1666666666683,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "warning",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 408.3773591806699,
+            "y": 441
+          },
+          {
+            "x": 1052.2121936457409,
+            "y": 405
+          },
+          {
+            "x": 1747.0649464829828,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 33,
+        "landedPlatforms": [
+          0,
+          3
+        ],
+        "x": 775.9999999999999,
+        "y": 466.6666666666667,
+        "vx": -115,
+        "vy": -300,
+        "grounded": false,
+        "health": 2,
+        "crystals": 1,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "jump",
+        "seed": 3064581167,
+        "time": 58378.9
+      }
+    }
+  },
+  {
+    "id": "loss_condition",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "method": "Test hook invokes damage to exercise health exhaustion",
+      "snapshot": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 2,
+        "exitAlpha": 0.9915350884642672,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "behavior": "shooter",
+            "x": 1134,
+            "y": 485.3,
+            "vx": 0
+          },
+          {
+            "behavior": "chase",
+            "x": 1502.9166666666686,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "warning",
+            "x": 788.4,
+            "y": 284,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1483.2,
+            "y": 212,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1099.8,
+            "y": 488
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 405.16974513037576,
+            "y": 441
+          },
+          {
+            "x": 1052.5943357179635,
+            "y": 405
+          },
+          {
+            "x": 1744.274786283684,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 33,
+        "landedPlatforms": [
+          0,
+          3
+        ],
+        "x": 769.6999999999998,
+        "y": 454.55555555555554,
+        "vx": 0,
+        "vy": 0,
+        "grounded": false,
+        "health": 0,
+        "crystals": 1,
+        "state": "lost",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "jump",
+        "seed": 3064581167,
+        "time": 58495.6
+      }
+    }
+  },
+  {
+    "id": "restart_reset",
+    "passed": true,
+    "critical": true,
+    "category": "gameplay",
+    "details": {
+      "ready": true,
+      "levelIndex": 0,
+      "levelCount": 2,
+      "exitAlpha": 0.8623743326164584,
+      "exitStyle": "beacon",
+      "enemies": [
+        {
+          "behavior": "patrol",
+          "x": 804.5833333333331,
+          "y": 485.3,
+          "vx": -65
+        },
+        {
+          "behavior": "shooter",
+          "x": 1134,
+          "y": 485.3,
+          "vx": 0
+        },
+        {
+          "behavior": "chase",
+          "x": 1524.5833333333337,
+          "y": 413.3,
+          "vx": -65
+        }
+      ],
+      "icicles": [
+        {
+          "state": "waiting",
+          "x": 788.4,
+          "y": 284,
+          "activations": 0,
+          "trigger": "proximity"
+        },
+        {
+          "state": "waiting",
+          "x": 1483.2,
+          "y": 212,
+          "activations": 0,
+          "trigger": "timer"
+        }
+      ],
+      "machines": [
+        {
+          "active": false,
+          "x": 1099.8,
+          "y": 488
+        }
+      ],
+      "movingPlatforms": [
+        {
+          "x": 427.05567691767357,
+          "y": 441
+        },
+        {
+          "x": 1043.2389571850067,
+          "y": 405
+        },
+        {
+          "x": 1758.7954343641397,
+          "y": 369
+        }
+      ],
+      "shotsFired": 0,
+      "slippery": true,
+      "environment": "ice",
+      "terrainTexture": "ice",
+      "generation": 34,
+      "landedPlatforms": [
+        0
+      ],
+      "x": 90,
+      "y": 480,
+      "vx": 0,
+      "vy": 0,
+      "grounded": true,
+      "health": 3,
+      "crystals": 0,
+      "state": "playing",
+      "checkpoint": -1,
+      "missingAssets": [],
+      "animation": "idle",
+      "seed": 3064581167,
+      "time": 58662.3
+    }
+  },
+  {
+    "id": "no_runtime_exceptions",
+    "passed": true,
+    "critical": true,
+    "category": "runtime",
+    "details": []
+  }
+]

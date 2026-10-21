@@ -1,0 +1,19 @@
+{
+  "original_prompt": "Create an industrial platformer with moving machinery, dash, robot enemies, dangerous obstacles, crystals and checkpoints. Reach the factory exit.",
+  "genre": "platformer",
+  "setting": "industrial",
+  "requested_mechanics": [
+    "dash"
+  ],
+  "unsupported": [
+    "combat mechanics beyond dodging enemies",
+    "complex inventory systems"
+  ],
+  "interpretation_source": {
+    "provider": "openai_compat",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 3603,
+    "fallbacks": []
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "Shadowed Halls",
+      "passed": true,
+      "reachable_tiles": 182,
+      "destinations": 5
+    },
+    {
+      "id": "Verdant Garden",
+      "passed": true,
+      "reachable_tiles": 222,
+      "destinations": 5
+    },
+    {
+      "id": "Defeat the shadow fiend guarding the corridors.",
+      "passed": true
+    },
+    {
+      "id": "Collect the iron key from the dark depths.",
+      "passed": true
+    },
+    {
+      "id": "Unlock the garden gate using the iron key.",
+      "passed": true
+    },
+    {
+      "id": "Defeat the thorn crawler in the overgrown ruins.",
+      "passed": true
+    },
+    {
+      "id": "Activate the ancient magical switch in the garden.",
+      "passed": true
+    },
+    {
+      "id": "Unlock the vault door to access the final chamber.",
+      "passed": true
+    }
+  ],
+  "scope": "Flood-fill destinations and ordered resource prerequisites; browser verifies actual gameplay."
+}

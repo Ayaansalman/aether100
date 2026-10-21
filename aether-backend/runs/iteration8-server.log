@@ -1,0 +1,19 @@
+[SEED] Seeding database with Ayaan's data...
+[SEED] Created user: Ayaan (ayaan@test.com / test123)
+[SEED] Created 9 games with comments
+[SEED] Ready to go!
+INFO:     127.0.0.1:55900 - "POST /api/v2/games HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55901 - "GET /api/v2/games/908a1c6e-b131-4e79-8d2c-f1acfd509b1e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55902 - "GET /api/v2/games/908a1c6e-b131-4e79-8d2c-f1acfd509b1e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55905 - "GET /api/v2/games/908a1c6e-b131-4e79-8d2c-f1acfd509b1e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55913 - "GET /api/v2/games/908a1c6e-b131-4e79-8d2c-f1acfd509b1e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55922 - "GET /api/v2/games/908a1c6e-b131-4e79-8d2c-f1acfd509b1e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55923 - "GET /api/v2/games/908a1c6e-b131-4e79-8d2c-f1acfd509b1e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55926 - "GET /api/v2/games/908a1c6e-b131-4e79-8d2c-f1acfd509b1e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55927 - "GET /api/v2/games/908a1c6e-b131-4e79-8d2c-f1acfd509b1e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55928 - "GET /api/v2/games/908a1c6e-b131-4e79-8d2c-f1acfd509b1e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55929 - "GET /api/v2/games/908a1c6e-b131-4e79-8d2c-f1acfd509b1e/spec HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64061 - "GET /api/v2/games/4d8ceb5c-1f91-424d-9f75-f052de60707b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64062 - "GET /api/v2/games/4d8ceb5c-1f91-424d-9f75-f052de60707b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56223 - "GET /api/v2/games/908a1c6e-b131-4e79-8d2c-f1acfd509b1e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56224 - "GET /api/v2/games/908a1c6e-b131-4e79-8d2c-f1acfd509b1e HTTP/1.1" 200 OK

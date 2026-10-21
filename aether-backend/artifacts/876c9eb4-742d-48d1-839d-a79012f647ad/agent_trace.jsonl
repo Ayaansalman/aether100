@@ -1,0 +1,2 @@
+{"ts": "2026-10-20T13:37:40.650658+00:00", "game_id": "876c9eb4-742d-48d1-839d-a79012f647ad", "event": "PLANNING_START", "payload": {"prompt": "a robot surviving against waves of flying drones while gathering energy batteries"}}
+{"ts": "2026-10-20T13:37:40.693319+00:00", "game_id": "876c9eb4-742d-48d1-839d-a79012f647ad", "event": "PLANNING_FAILED", "payload": {"error_code": "MODEL_HTTP_ERROR", "errors": ["HTTP 503: Service Unavailable"]}}

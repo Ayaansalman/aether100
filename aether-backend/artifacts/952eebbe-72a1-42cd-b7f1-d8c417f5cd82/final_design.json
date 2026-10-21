@@ -1,0 +1,94 @@
+{
+  "title": "Crystal Canopy Journey",
+  "premise": "Venture into a vibrant, colorful forest filled with glowing crystals, friendly-looking but patrolling forest creatures, and reach the glowing shrine at the end of the canopy.",
+  "genre": "platformer",
+  "theme": "forest",
+  "difficulty": "balanced",
+  "objective": "collect_and_exit",
+  "abilities": [],
+  "checkpoints": true,
+  "moving_platforms": false,
+  "slippery": false,
+  "falling_icicles": false,
+  "timed_hazards": false,
+  "exit_indicator": "glow",
+  "exit_style": "shrine",
+  "collectible": "crystals",
+  "level_count": 1,
+  "topology": "journey",
+  "sections": [
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "terraces",
+      "length": 6,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "bridge",
+      "length": 5,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "ruins",
+      "length": 7,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol"
+    }
+  ],
+  "unsupported": [],
+  "design_notes": [
+    "Emphasize a vibrant, colorful forest art style with rich greens and glowing flora.",
+    "Place crystals generously across platforms to reward exploration.",
+    "Position the glowing shrine visibly at the final section as a clear exit goal."
+  ],
+  "requested_features": [
+    {
+      "source": "colorful forest platformer",
+      "capability": "forest_environment",
+      "description": "A vibrant forest themed platformer level."
+    },
+    {
+      "source": "collectible crystals",
+      "capability": "collectibles",
+      "description": "Crystals placed throughout the levels for the player to collect."
+    },
+    {
+      "source": "patrolling creatures",
+      "capability": "patrol",
+      "description": "Patrolling creature enemies inhabiting the forest."
+    },
+    {
+      "source": "glowing shrine at the end",
+      "capability": "exit_indicator",
+      "description": "An exit indicator with a glowing effect representing the shrine."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "seed": 3942899343,
+  "areas": [
+    {
+      "name": "Frostwood Valley",
+      "method": "settlement and woodland zones",
+      "zones": [
+        {
+          "name": "Trailhead",
+          "x": 13,
+          "y": 17
+        },
+        {
+          "name": "Herbalist clearing",
+          "x": 36,
+          "y": 9
+        },
+        {
+          "name": "Deepwood grove",
+          "x": 38,
+          "y": 24
+        },
+        {
+          "name": "Frozen Reach",
+          "x": 36,
+          "y": 3
+        }
+      ],
+      "buildings": 0,
+      "trees": 18,
+      "relationships": [
+        {
+          "actor": "herbalist_elena",
+          "role": "npc",
+          "location": {
+            "x": 13,
+            "y": 15
+          },
+          "requires": []
+        },
+        {
+          "actor": "frost_herb_1",
+          "role": "item",
+          "location": {
+            "x": 36,
+            "y": 15
+          },
+          "requires": []
+        },
+        {
+          "actor": "frost_herb_2",
+          "role": "item",
+          "location": {
+            "x": 36,
+            "y": 18
+          },
+          "requires": []
+        },
+        {
+          "actor": "frost_herb_3",
+          "role": "item",
+          "location": {
+            "x": 38,
+            "y": 16
+          },
+          "requires": []
+        },
+        {
+          "actor": "winter_shrine",
+          "role": "landmark",
+          "location": {
+            "x": 33,
+            "y": 16
+          },
+          "requires": []
+        }
+      ]
+    }
+  ]
+}

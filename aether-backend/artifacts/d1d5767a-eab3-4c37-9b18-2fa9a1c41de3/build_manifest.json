@@ -1,0 +1,7 @@
+{
+  "adapter": "RunnerCanvas",
+  "genre": "runner",
+  "mode": "flap",
+  "art": "original canvas primitives",
+  "bounded_active_world": true
+}

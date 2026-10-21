@@ -1,0 +1,10 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "typed_runner_configuration",
+      "passed": true
+    }
+  ],
+  "scope": "Schema and physics constraints; obstacle spacing is calculated at runtime and tested separately"
+}

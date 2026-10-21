@@ -1,0 +1,1185 @@
+{
+  "title": "The Copperworks",
+  "width": 1512,
+  "height": 684,
+  "spawn": {
+    "x": 90.0,
+    "y": 476.0
+  },
+  "objective": {
+    "type": "reach_exit",
+    "required": 0,
+    "total": 10
+  },
+  "platforms": [
+    {
+      "x": 0,
+      "y": 14,
+      "width": 8,
+      "kind": "terraces",
+      "moving": false
+    },
+    {
+      "x": 9,
+      "y": 13,
+      "width": 4,
+      "kind": "terraces",
+      "moving": false
+    },
+    {
+      "x": 10,
+      "y": 10,
+      "width": 4,
+      "kind": "terraces",
+      "moving": true
+    },
+    {
+      "x": 14,
+      "y": 11,
+      "width": 5,
+      "kind": "terraces",
+      "moving": false
+    },
+    {
+      "x": 20,
+      "y": 12,
+      "width": 6,
+      "kind": "terraces",
+      "moving": false
+    },
+    {
+      "x": 21,
+      "y": 9,
+      "width": 4,
+      "kind": "terraces",
+      "moving": true
+    },
+    {
+      "x": 27,
+      "y": 11,
+      "width": 5,
+      "kind": "terraces",
+      "moving": false
+    },
+    {
+      "x": 33,
+      "y": 12,
+      "width": 7,
+      "kind": "terraces",
+      "moving": false
+    },
+    {
+      "x": 34,
+      "y": 9,
+      "width": 4,
+      "kind": "terraces",
+      "moving": true
+    }
+  ],
+  "entities": [
+    {
+      "x": 378.0,
+      "y": 404.0,
+      "kind": "crystal",
+      "platform": 1,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 558.0,
+      "y": 332.0,
+      "kind": "crystal",
+      "platform": 3,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 630.0,
+      "y": 332.0,
+      "kind": "crystal",
+      "platform": 3,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 630.0,
+      "y": 374.0,
+      "kind": "enemy",
+      "platform": 3,
+      "behavior": "chase",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 532.8000000000001,
+      "y": 366.0,
+      "kind": "checkpoint",
+      "platform": 3,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 774.0,
+      "y": 368.0,
+      "kind": "crystal",
+      "platform": 4,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 846.0,
+      "y": 368.0,
+      "kind": "crystal",
+      "platform": 4,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 860.4,
+      "y": 416.0,
+      "kind": "timed_hazard",
+      "platform": 4,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 1026.0,
+      "y": 332.0,
+      "kind": "crystal",
+      "platform": 6,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 1098.0,
+      "y": 332.0,
+      "kind": "crystal",
+      "platform": 6,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 1098.0,
+      "y": 374.0,
+      "kind": "enemy",
+      "platform": 6,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 1242.0,
+      "y": 368.0,
+      "kind": "crystal",
+      "platform": 7,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 1314.0,
+      "y": 368.0,
+      "kind": "crystal",
+      "platform": 7,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 1386.0,
+      "y": 368.0,
+      "kind": "crystal",
+      "platform": 7,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "x": 1404.0,
+      "y": 396.0,
+      "kind": "exit",
+      "platform": 7,
+      "behavior": "patrol",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    }
+  ],
+  "schema_version": "2.0",
+  "genre": "platformer",
+  "theme": "industrial",
+  "seed": 3775277847,
+  "tile_size": 36,
+  "player": {
+    "speed": 250,
+    "jump": 490,
+    "gravity": 1100,
+    "health": 3,
+    "abilities": []
+  },
+  "slippery": false,
+  "exit_indicator": "none",
+  "collectible": "crystals",
+  "camera_mode": "follow",
+  "levels": [
+    {
+      "title": "The Copperworks \u00b7 Stage 1",
+      "width": 1512,
+      "height": 684,
+      "spawn": {
+        "x": 90.0,
+        "y": 476.0
+      },
+      "objective": {
+        "type": "reach_exit",
+        "required": 0,
+        "total": 10
+      },
+      "platforms": [
+        {
+          "x": 0,
+          "y": 14,
+          "width": 8,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 9,
+          "y": 13,
+          "width": 4,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 10,
+          "y": 10,
+          "width": 4,
+          "kind": "terraces",
+          "moving": true
+        },
+        {
+          "x": 14,
+          "y": 11,
+          "width": 5,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 20,
+          "y": 12,
+          "width": 6,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 21,
+          "y": 9,
+          "width": 4,
+          "kind": "terraces",
+          "moving": true
+        },
+        {
+          "x": 27,
+          "y": 11,
+          "width": 5,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 33,
+          "y": 12,
+          "width": 7,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 34,
+          "y": 9,
+          "width": 4,
+          "kind": "terraces",
+          "moving": true
+        }
+      ],
+      "entities": [
+        {
+          "x": 378.0,
+          "y": 404.0,
+          "kind": "crystal",
+          "platform": 1,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 558.0,
+          "y": 332.0,
+          "kind": "crystal",
+          "platform": 3,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 630.0,
+          "y": 332.0,
+          "kind": "crystal",
+          "platform": 3,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 630.0,
+          "y": 374.0,
+          "kind": "enemy",
+          "platform": 3,
+          "behavior": "chase",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 532.8000000000001,
+          "y": 366.0,
+          "kind": "checkpoint",
+          "platform": 3,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 774.0,
+          "y": 368.0,
+          "kind": "crystal",
+          "platform": 4,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 846.0,
+          "y": 368.0,
+          "kind": "crystal",
+          "platform": 4,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 860.4,
+          "y": 416.0,
+          "kind": "timed_hazard",
+          "platform": 4,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1026.0,
+          "y": 332.0,
+          "kind": "crystal",
+          "platform": 6,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1098.0,
+          "y": 332.0,
+          "kind": "crystal",
+          "platform": 6,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1098.0,
+          "y": 374.0,
+          "kind": "enemy",
+          "platform": 6,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1242.0,
+          "y": 368.0,
+          "kind": "crystal",
+          "platform": 7,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1314.0,
+          "y": 368.0,
+          "kind": "crystal",
+          "platform": 7,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1386.0,
+          "y": 368.0,
+          "kind": "crystal",
+          "platform": 7,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1404.0,
+          "y": 396.0,
+          "kind": "exit",
+          "platform": 7,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        }
+      ]
+    },
+    {
+      "title": "The Copperworks \u00b7 Stage 2",
+      "width": 1836,
+      "height": 684,
+      "spawn": {
+        "x": 90.0,
+        "y": 476.0
+      },
+      "objective": {
+        "type": "reach_exit",
+        "required": 0,
+        "total": 13
+      },
+      "platforms": [
+        {
+          "x": 0,
+          "y": 14,
+          "width": 8,
+          "kind": "ascent",
+          "moving": false
+        },
+        {
+          "x": 9,
+          "y": 15,
+          "width": 5,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 10,
+          "y": 12,
+          "width": 4,
+          "kind": "terraces",
+          "moving": true
+        },
+        {
+          "x": 15,
+          "y": 15,
+          "width": 5,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 21,
+          "y": 14,
+          "width": 6,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 22,
+          "y": 11,
+          "width": 4,
+          "kind": "terraces",
+          "moving": true
+        },
+        {
+          "x": 28,
+          "y": 15,
+          "width": 6,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 35,
+          "y": 15,
+          "width": 6,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 36,
+          "y": 12,
+          "width": 4,
+          "kind": "terraces",
+          "moving": true
+        },
+        {
+          "x": 42,
+          "y": 14,
+          "width": 7,
+          "kind": "terraces",
+          "moving": false
+        }
+      ],
+      "entities": [
+        {
+          "x": 378.0,
+          "y": 476.0,
+          "kind": "crystal",
+          "platform": 1,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 450.0,
+          "y": 476.0,
+          "kind": "crystal",
+          "platform": 1,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 594.0,
+          "y": 476.0,
+          "kind": "crystal",
+          "platform": 3,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 666.0,
+          "y": 476.0,
+          "kind": "crystal",
+          "platform": 3,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 666.0,
+          "y": 518.0,
+          "kind": "enemy",
+          "platform": 3,
+          "behavior": "shooter",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 810.0,
+          "y": 440.0,
+          "kind": "crystal",
+          "platform": 4,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 882.0,
+          "y": 440.0,
+          "kind": "crystal",
+          "platform": 4,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 896.4,
+          "y": 488.0,
+          "kind": "timed_hazard",
+          "platform": 4,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 784.8000000000001,
+          "y": 474.0,
+          "kind": "checkpoint",
+          "platform": 4,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1062.0,
+          "y": 476.0,
+          "kind": "crystal",
+          "platform": 6,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1134.0,
+          "y": 476.0,
+          "kind": "crystal",
+          "platform": 6,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1170.0,
+          "y": 518.0,
+          "kind": "enemy",
+          "platform": 6,
+          "behavior": "chase",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1314.0,
+          "y": 476.0,
+          "kind": "crystal",
+          "platform": 7,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1386.0,
+          "y": 476.0,
+          "kind": "crystal",
+          "platform": 7,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1566.0,
+          "y": 440.0,
+          "kind": "crystal",
+          "platform": 9,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1638.0,
+          "y": 440.0,
+          "kind": "crystal",
+          "platform": 9,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1710.0,
+          "y": 440.0,
+          "kind": "crystal",
+          "platform": 9,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1710.0,
+          "y": 482.0,
+          "kind": "enemy",
+          "platform": 9,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1675.8,
+          "y": 488.0,
+          "kind": "timed_hazard",
+          "platform": 9,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1728.0,
+          "y": 468.0,
+          "kind": "exit",
+          "platform": 9,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        }
+      ]
+    },
+    {
+      "title": "The Copperworks \u00b7 Stage 3",
+      "width": 2088,
+      "height": 684,
+      "spawn": {
+        "x": 90.0,
+        "y": 476.0
+      },
+      "objective": {
+        "type": "reach_exit",
+        "required": 0,
+        "total": 14
+      },
+      "platforms": [
+        {
+          "x": 0,
+          "y": 14,
+          "width": 8,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 9,
+          "y": 13,
+          "width": 4,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 10,
+          "y": 10,
+          "width": 4,
+          "kind": "terraces",
+          "moving": true
+        },
+        {
+          "x": 14,
+          "y": 11,
+          "width": 6,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 21,
+          "y": 12,
+          "width": 8,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 22,
+          "y": 9,
+          "width": 4,
+          "kind": "terraces",
+          "moving": true
+        },
+        {
+          "x": 30,
+          "y": 11,
+          "width": 6,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 37,
+          "y": 12,
+          "width": 7,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 38,
+          "y": 9,
+          "width": 4,
+          "kind": "terraces",
+          "moving": true
+        },
+        {
+          "x": 45,
+          "y": 11,
+          "width": 6,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 52,
+          "y": 9,
+          "width": 4,
+          "kind": "terraces",
+          "moving": false
+        },
+        {
+          "x": 53,
+          "y": 6,
+          "width": 4,
+          "kind": "terraces",
+          "moving": true
+        }
+      ],
+      "entities": [
+        {
+          "x": 378.0,
+          "y": 404.0,
+          "kind": "crystal",
+          "platform": 1,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 558.0,
+          "y": 332.0,
+          "kind": "crystal",
+          "platform": 3,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 630.0,
+          "y": 332.0,
+          "kind": "crystal",
+          "platform": 3,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 666.0,
+          "y": 374.0,
+          "kind": "enemy",
+          "platform": 3,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 810.0,
+          "y": 368.0,
+          "kind": "crystal",
+          "platform": 4,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 882.0,
+          "y": 368.0,
+          "kind": "crystal",
+          "platform": 4,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 954.0,
+          "y": 368.0,
+          "kind": "crystal",
+          "platform": 4,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 943.1999999999999,
+          "y": 416.0,
+          "kind": "timed_hazard",
+          "platform": 4,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 784.8000000000001,
+          "y": 402.0,
+          "kind": "checkpoint",
+          "platform": 4,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1134.0,
+          "y": 332.0,
+          "kind": "crystal",
+          "platform": 6,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1206.0,
+          "y": 332.0,
+          "kind": "crystal",
+          "platform": 6,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1242.0,
+          "y": 374.0,
+          "kind": "enemy",
+          "platform": 6,
+          "behavior": "shooter",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1386.0,
+          "y": 368.0,
+          "kind": "crystal",
+          "platform": 7,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1458.0,
+          "y": 368.0,
+          "kind": "crystal",
+          "platform": 7,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1530.0,
+          "y": 368.0,
+          "kind": "crystal",
+          "platform": 7,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1674.0,
+          "y": 332.0,
+          "kind": "crystal",
+          "platform": 9,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1746.0,
+          "y": 332.0,
+          "kind": "crystal",
+          "platform": 9,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1782.0,
+          "y": 374.0,
+          "kind": "enemy",
+          "platform": 9,
+          "behavior": "chase",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1760.3999999999999,
+          "y": 380.0,
+          "kind": "timed_hazard",
+          "platform": 9,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1926.0,
+          "y": 260.0,
+          "kind": "crystal",
+          "platform": 10,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "x": 1980.0,
+          "y": 288.0,
+          "kind": "exit",
+          "platform": 10,
+          "behavior": "patrol",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "factory_environment",
+      "source": "industrial",
+      "span": [
+        10,
+        20
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "environment_composition",
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "factory_environment",
+        "qa": "environment_composition"
+      }
+    },
+    {
+      "id": "robots",
+      "source": "robotic enemies",
+      "span": [
+        37,
+        52
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "enemy_behaviors",
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "robots",
+        "qa": "enemy_behaviors"
+      }
+    },
+    {
+      "id": "moving_platforms",
+      "source": "moving platforms",
+      "span": [
+        54,
+        70
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "moving_platform_motion",
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "moving_platforms",
+        "qa": "moving_platform_motion"
+      }
+    },
+    {
+      "id": "timed_hazards",
+      "source": "dangerous machinery",
+      "span": [
+        72,
+        91
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "timed_hazard_cycle",
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "timed_hazards",
+        "qa": "timed_hazard_cycle"
+      }
+    },
+    {
+      "id": "checkpoints",
+      "source": "checkpoints",
+      "span": [
+        97,
+        108
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "checkpoint_respawn",
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "checkpoints",
+        "qa": "checkpoint_respawn"
+      }
+    },
+    {
+      "id": "multiple_levels",
+      "source": "multiple stages",
+      "span": [
+        116,
+        131
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "level_transitions",
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "multiple_levels",
+        "qa": "level_transitions"
+      }
+    }
+  ],
+  "asset_pack": "kenney_pixel_platformer"
+}

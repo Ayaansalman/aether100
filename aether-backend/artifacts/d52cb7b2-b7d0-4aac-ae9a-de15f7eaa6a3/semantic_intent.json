@@ -1,0 +1,63 @@
+{
+  "genre": "adventure",
+  "loop": "Explore the forest and ice map to complete quests and find items.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "Forest-and-ice adventure",
+      "meaning": "Top-down exploration across forest and ice biomes.",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "Player moves in all four directions through forest and ice tiles.",
+      "biomes": [],
+      "count": null,
+      "scope": "game"
+    },
+    {
+      "source": "Forest-and-ice",
+      "meaning": "Game features forest and ice environmental biomes.",
+      "capability": "biome_regions",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "Distinct forest and ice visual regions are visible on the map.",
+      "biomes": [
+        "forest",
+        "snow"
+      ],
+      "count": null,
+      "scope": "game"
+    },
+    {
+      "source": "adventure",
+      "meaning": "Quests and item delivery mechanics.",
+      "capability": "quest_delivery",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement"
+      ],
+      "verification": "Player picks up items and delivers them to NPCs to complete quests.",
+      "biomes": [],
+      "count": null,
+      "scope": "game"
+    },
+    {
+      "source": "in one map",
+      "meaning": "Entire adventure takes place on a single connected map level.",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement"
+      ],
+      "verification": "No loading screens or separate levels interrupt gameplay.",
+      "biomes": [],
+      "count": null,
+      "scope": "same_level"
+    }
+  ],
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "Outer Crypt",
+      "passed": true,
+      "reachable_tiles": 426,
+      "destinations": 6
+    },
+    {
+      "id": "Inner Sanctuary",
+      "passed": true,
+      "reachable_tiles": 264,
+      "destinations": 2
+    },
+    {
+      "id": "Defeat the skeleton guard patrolling the outer crypt.",
+      "passed": true
+    },
+    {
+      "id": "Defeat the skeleton elite guarding the crypt.",
+      "passed": true
+    },
+    {
+      "id": "Discover the hidden crypt key.",
+      "passed": true
+    },
+    {
+      "id": "Unlock the sealed chamber door using the crypt key.",
+      "passed": true
+    },
+    {
+      "id": "Claim the magical relic from the inner sanctuary.",
+      "passed": true
+    }
+  ],
+  "scope": "Flood-fill destinations and ordered resource prerequisites; browser verifies actual gameplay."
+}

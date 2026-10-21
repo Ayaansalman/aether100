@@ -1,0 +1,46 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "Ruined Antechamber",
+      "passed": true,
+      "reachable_tiles": 352,
+      "destinations": 6
+    },
+    {
+      "id": "Inner Sanctuary",
+      "passed": true,
+      "reachable_tiles": 223,
+      "destinations": 4
+    },
+    {
+      "id": "Speak with Eldrin the hermit to learn of the dungeon's perils.",
+      "passed": true
+    },
+    {
+      "id": "Defeat the Shadow Fiend guarding the outer ruins.",
+      "passed": true
+    },
+    {
+      "id": "Collect the Ancient Key from the ruins floor.",
+      "passed": true
+    },
+    {
+      "id": "Explore the Sanctuary Gate to enter the Inner Sanctuary.",
+      "passed": true
+    },
+    {
+      "id": "Activate the Runed Switch in the inner chamber.",
+      "passed": true
+    },
+    {
+      "id": "Unlock the Vault Door using the key and activated switch.",
+      "passed": true
+    },
+    {
+      "id": "Claim the Golden Chalice from the final chamber.",
+      "passed": true
+    }
+  ],
+  "scope": "Flood-fill destinations and ordered resource prerequisites; browser verifies actual gameplay."
+}

@@ -1,0 +1,8 @@
+{"ts": "2026-10-20T13:37:37.493508+00:00", "game_id": "2edc28af-9bc1-4e74-bf45-259eaec2dd46", "event": "PLANNING_START", "payload": {"prompt": "a spooky wizard collecting glowing crystals in a dark dungeon while ghosts chase me"}}
+{"ts": "2026-10-20T13:37:37.535695+00:00", "game_id": "2edc28af-9bc1-4e74-bf45-259eaec2dd46", "event": "PLANNING_SUCCESS", "payload": {"title": "Wizard Crystal Rush", "limitations": ["[MOCK PROVIDER: not a real model, results are not evidence] Synthesized by offline mock provider."]}}
+{"ts": "2026-10-20T13:37:37.574561+00:00", "game_id": "2edc28af-9bc1-4e74-bf45-259eaec2dd46", "event": "VALIDATING_START", "payload": {}}
+{"ts": "2026-10-20T13:37:37.598131+00:00", "game_id": "2edc28af-9bc1-4e74-bf45-259eaec2dd46", "event": "VALIDATING_SUCCESS", "payload": {"valid": true}}
+{"ts": "2026-10-20T13:37:37.672315+00:00", "game_id": "2edc28af-9bc1-4e74-bf45-259eaec2dd46", "event": "BUILDING_START", "payload": {}}
+{"ts": "2026-10-20T13:37:37.710540+00:00", "game_id": "2edc28af-9bc1-4e74-bf45-259eaec2dd46", "event": "BUILDING_SUCCESS", "payload": {"game_url": "http://localhost:5173/play/2edc28af-9bc1-4e74-bf45-259eaec2dd46"}}
+{"ts": "2026-10-20T13:37:37.746609+00:00", "game_id": "2edc28af-9bc1-4e74-bf45-259eaec2dd46", "event": "TESTING_START", "payload": {"attempt": 1}}
+{"ts": "2026-10-20T13:37:37.831933+00:00", "game_id": "2edc28af-9bc1-4e74-bf45-259eaec2dd46", "event": "COMPLETED", "payload": {"status": "READY", "qa_summary": {"passed": 5, "failed": 0, "critical_failed": []}, "attempt": 1}}

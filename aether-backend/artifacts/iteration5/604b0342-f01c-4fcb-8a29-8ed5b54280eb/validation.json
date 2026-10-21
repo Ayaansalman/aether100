@@ -1,0 +1,42 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "Overgrown Frost Crypts",
+      "passed": true,
+      "reachable_tiles": 368,
+      "destinations": 6
+    },
+    {
+      "id": "The Inner Vault",
+      "passed": true,
+      "reachable_tiles": 234,
+      "destinations": 3
+    },
+    {
+      "id": "Defeat the frost goblin guarding the crypts.",
+      "passed": true
+    },
+    {
+      "id": "Collect the vault key hidden within the frost ruins.",
+      "passed": true
+    },
+    {
+      "id": "Activate the magical switch to power the mechanism.",
+      "passed": true
+    },
+    {
+      "id": "Unlock the sealed vault door using the key and activated switch.",
+      "passed": true
+    },
+    {
+      "id": "Defeat the ice wraith protecting the inner sanctum.",
+      "passed": true
+    },
+    {
+      "id": "Claim the ancient relic from the final chamber.",
+      "passed": true
+    }
+  ],
+  "scope": "Flood-fill destinations and ordered resource prerequisites; browser verifies actual gameplay."
+}

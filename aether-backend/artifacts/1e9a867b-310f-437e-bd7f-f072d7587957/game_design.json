@@ -1,0 +1,24 @@
+{
+  "genre": "runner",
+  "title": "Neon Void: Extreme Sprint",
+  "mode": "ground",
+  "theme": "neon",
+  "player": "robot",
+  "endless": true,
+  "finish_distance": 3000.0,
+  "speed": 400.0,
+  "max_speed": 520.0,
+  "acceleration": 5.0,
+  "gravity": 1800.0,
+  "jump_impulse": 650.0,
+  "flap_impulse": 360.0,
+  "gap_height": 175.0,
+  "obstacles": [
+    "spike",
+    "gap",
+    "laser",
+    "barrier"
+  ],
+  "scoring": "distance",
+  "unsupported": []
+}

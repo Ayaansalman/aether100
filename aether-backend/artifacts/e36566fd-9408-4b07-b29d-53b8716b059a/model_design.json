@@ -1,0 +1,84 @@
+{
+  "title": "Flappy Bird Recreation Attempt",
+  "premise": "A platformer interpretation featuring flight mechanics and vertical navigation through industrial hazards.",
+  "genre": "platformer",
+  "theme": "industrial",
+  "difficulty": "challenging",
+  "objective": "reach_exit",
+  "abilities": [
+    "double_jump",
+    "dash"
+  ],
+  "checkpoints": true,
+  "moving_platforms": true,
+  "slippery": false,
+  "falling_icicles": false,
+  "icicle_trigger": "mixed",
+  "hazard_period_ms": 1500,
+  "timed_hazards": true,
+  "exit_indicator": "glow",
+  "exit_style": "gate",
+  "collectible": "crystals",
+  "level_count": 1,
+  "topology": "ascent",
+  "sections": [
+    {
+      "kind": "ascent",
+      "length": 6,
+      "elevation": 2,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 5,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "shooter"
+    },
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": 2,
+      "gap": 3,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "chase"
+    },
+    {
+      "kind": "ascent",
+      "length": 5,
+      "elevation": 2,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "shooter"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 1,
+      "gap": 3,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "chase"
+    }
+  ],
+  "unsupported": [
+    "Flappy bird side-scrolling endless tapping flight mechanics"
+  ],
+  "design_notes": [
+    "Since direct side-scrolling flappy bird physics are unavailable in the platformer engine, this translates the constant vertical challenge into an ascending industrial gauntlet with double jump and dash abilities."
+  ],
+  "requested_features": [
+    {
+      "source": "make flappy bird",
+      "capability": "unsupported",
+      "description": "Flappy bird gameplay style and vertical obstacle navigation implemented via platformer ascent and timed hazards."
+    }
+  ]
+}

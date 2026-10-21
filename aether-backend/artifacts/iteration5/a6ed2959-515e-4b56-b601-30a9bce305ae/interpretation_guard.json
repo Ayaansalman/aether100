@@ -1,0 +1,49 @@
+{
+  "changes": [
+    {
+      "field": "unsupported",
+      "before": "Cozy non-combat gameplay mechanics beyond basic adventure goals",
+      "reason": "No matching requested unavailable capability; raw model output preserved"
+    },
+    {
+      "field": "unsupported",
+      "before": "Time of day transitions",
+      "reason": "No matching requested unavailable capability; raw model output preserved"
+    },
+    {
+      "field": "quest.text",
+      "before": "Find the Sunpetal Leaf near the gardens.",
+      "after": "Find Sunpetal Leaf",
+      "reason": "Removed spatial claim not represented by a placed actor"
+    },
+    {
+      "field": "quest.text",
+      "before": "Find the Moonmint Sprig by the stream.",
+      "after": "Find Moonmint Sprig",
+      "reason": "Removed spatial claim not represented by a placed actor"
+    },
+    {
+      "field": "quest.text",
+      "before": "Find the Stardrop Blossom under the old oak tree.",
+      "after": "Find Stardrop Blossom",
+      "reason": "Removed spatial claim not represented by a placed actor"
+    },
+    {
+      "field": "delivery_items",
+      "target": "eliza",
+      "after": {
+        "sunpetal": 1,
+        "moonmint": 1,
+        "stardrop": 1
+      },
+      "reason": "Returning the collected set requires every item, not only the first"
+    },
+    {
+      "field": "piper.dialogue.active",
+      "before": "Have you checked near the gardens for the lost herbs?",
+      "after": "Follow the paths and explore the current objective.",
+      "reason": "Unrepresented location or mechanic"
+    }
+  ],
+  "scope": "Bounded explicit feature/resource guards, not general semantic fidelity certification"
+}

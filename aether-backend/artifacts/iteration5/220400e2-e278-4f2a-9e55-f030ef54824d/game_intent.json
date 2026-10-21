@@ -1,0 +1,74 @@
+{
+  "original_prompt": "Create a dark top-down dungeon adventure where I explore ancient ruins, fight monsters, collect a key, activate a magical switch, and unlock the final chamber containing a treasure.",
+  "genre": "adventure",
+  "setting": "dark",
+  "gameplay": {
+    "combat": true,
+    "quests": [
+      {
+        "kind": "defeat",
+        "target": "guardian",
+        "count": 1,
+        "text": "Defeat the patrolling guardian",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "defeat",
+        "target": "stalker",
+        "count": 1,
+        "text": "Defeat the stalking monster",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "relic",
+        "count": 1,
+        "text": "Find the ancient key",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "activate",
+        "target": "rune",
+        "count": 1,
+        "text": "Activate the magical switch",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "unlock",
+        "target": "seal",
+        "count": 1,
+        "text": "Unlock the ancient passage",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "treasure",
+        "count": 1,
+        "text": "Open the treasure in the final chamber",
+        "item": "",
+        "delivery_items": {}
+      }
+    ]
+  },
+  "areas": [
+    {
+      "name": "Ancient Ruins",
+      "environment": "dungeon"
+    },
+    {
+      "name": "Treasure Chamber",
+      "environment": "dungeon"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "fixture",
+    "model": null,
+    "live": false
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "original_prompt": "Endless jumping runner with really hard map design and near impossible difficulty ",
+  "genre": "runner",
+  "control": "ground",
+  "endless": true,
+  "semantic": {
+    "genre": "runner",
+    "loop": "Survive the extremely difficult endless jumping runner map by timing jumps over obstacles to achieve a high distance score.",
+    "control": "platform",
+    "requirements": [
+      {
+        "source": "Endless jumping runner",
+        "meaning": "Automatic horizontal scrolling survival with manual jumping over obstacles",
+        "capability": "auto_run",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "Player moves forward automatically and must jump manually.",
+        "biomes": [],
+        "count": null,
+        "scope": "game"
+      },
+      {
+        "source": "really hard map design and near impossible difficulty",
+        "meaning": "Endless sequence of challenging obstacle placements and gaps",
+        "capability": "endless_obstacles",
+        "status": "planned",
+        "depends_on": [
+          "auto_run"
+        ],
+        "verification": "Obstacles spawn continuously with brutal spacing requiring precise jump timing.",
+        "biomes": [],
+        "count": null,
+        "scope": "game"
+      },
+      {
+        "source": "Endless",
+        "meaning": "Score based on distance survived without a finite finish line",
+        "capability": "distance_score",
+        "status": "planned",
+        "depends_on": [
+          "auto_run"
+        ],
+        "verification": "Distance increases over time and resets on death with a restart option.",
+        "biomes": [],
+        "count": null,
+        "scope": "game"
+      }
+    ]
+  }
+}

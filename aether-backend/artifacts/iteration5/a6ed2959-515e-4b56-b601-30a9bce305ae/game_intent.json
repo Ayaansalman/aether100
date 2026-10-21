@@ -1,0 +1,83 @@
+{
+  "original_prompt": "Create a cozy top-down fantasy adventure in a small woodland village. Explore, talk to villagers, find three missing magical herbs, and return them to a healer. Make it peaceful, colorful, focused on exploration rather than combat.",
+  "genre": "adventure",
+  "setting": "woodland",
+  "gameplay": {
+    "combat": false,
+    "quests": [
+      {
+        "kind": "explore",
+        "target": "village_square",
+        "count": 1,
+        "text": "Explore the cozy Village Square.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "talk",
+        "target": "piper",
+        "count": 1,
+        "text": "Chat with Piper the baker about the village.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "talk",
+        "target": "eliza",
+        "count": 1,
+        "text": "Speak with Eliza the healer to learn about the missing herbs.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "herb_one",
+        "count": 1,
+        "text": "Find Sunpetal Leaf",
+        "item": "sunpetal",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "herb_two",
+        "count": 1,
+        "text": "Find Moonmint Sprig",
+        "item": "moonmint",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "herb_three",
+        "count": 1,
+        "text": "Find Stardrop Blossom",
+        "item": "stardrop",
+        "delivery_items": {}
+      },
+      {
+        "kind": "deliver",
+        "target": "eliza",
+        "count": 1,
+        "text": "Deliver the magical herbs to Eliza the healer.",
+        "item": "sunpetal",
+        "delivery_items": {
+          "sunpetal": 1,
+          "moonmint": 1,
+          "stardrop": 1
+        }
+      }
+    ]
+  },
+  "areas": [
+    {
+      "name": "Willowbrook Village",
+      "environment": "village"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 3823
+  }
+}

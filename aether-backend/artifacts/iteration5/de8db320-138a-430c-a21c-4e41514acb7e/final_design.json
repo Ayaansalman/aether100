@@ -1,0 +1,229 @@
+{
+  "genre": "adventure",
+  "title": "Sanctuary of Thorns and Shadow",
+  "premise": "Explore an ancient dungeon split between a dark corrupted hall and a lush overgrown garden. Fight monsters, collect a key, activate a magical switch, and unlock the final chamber to claim the hidden treasure.",
+  "theme": "dark",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "name": "Shadowed Halls",
+      "environment": "dungeon"
+    },
+    {
+      "name": "Verdant Garden",
+      "environment": "ruins"
+    }
+  ],
+  "actors": [
+    {
+      "id": "shadow_guardian",
+      "kind": "enemy",
+      "name": "Shadow Fiend",
+      "area": 0,
+      "role": "Monster",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "cell_key",
+      "kind": "item",
+      "name": "Iron Key",
+      "area": 0,
+      "role": "Key",
+      "item": "iron_key",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "heavy_door",
+      "kind": "door",
+      "name": "Garden Gate",
+      "area": 0,
+      "role": "Barrier",
+      "item": "",
+      "quantity": 1,
+      "requires": [
+        "iron_key"
+      ],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "plant_beast",
+      "kind": "enemy",
+      "name": "Thorn Crawler",
+      "area": 1,
+      "role": "Monster",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "magical_switch",
+      "kind": "switch",
+      "name": "Ancient Switch",
+      "area": 1,
+      "role": "Mechanism",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "final_vault",
+      "kind": "door",
+      "name": "Vault Door",
+      "area": 1,
+      "role": "Exit Barrier",
+      "item": "",
+      "quantity": 1,
+      "requires": [
+        "magical_switch"
+      ],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "golden_treasure",
+      "kind": "treasure",
+      "name": "Ancient Relic",
+      "area": 1,
+      "role": "Treasure",
+      "item": "relic",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "defeat",
+      "target": "shadow_guardian",
+      "count": 1,
+      "text": "Defeat the shadow fiend guarding the corridors.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "cell_key",
+      "count": 1,
+      "text": "Collect the iron key from the dark depths.",
+      "item": "iron_key",
+      "delivery_items": {}
+    },
+    {
+      "kind": "unlock",
+      "target": "heavy_door",
+      "count": 1,
+      "text": "Unlock the garden gate using the iron key.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "defeat",
+      "target": "plant_beast",
+      "count": 1,
+      "text": "Defeat the thorn crawler in the overgrown ruins.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "activate",
+      "target": "magical_switch",
+      "count": 1,
+      "text": "Activate the ancient magical switch in the garden.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "unlock",
+      "target": "final_vault",
+      "count": 1,
+      "text": "Unlock the vault door to access the final chamber.",
+      "item": "",
+      "delivery_items": {}
+    }
+  ],
+  "combat": true,
+  "unsupported": []
+}

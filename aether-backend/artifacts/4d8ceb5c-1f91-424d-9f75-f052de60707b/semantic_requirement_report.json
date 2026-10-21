@@ -1,0 +1,153 @@
+{
+  "control_preserved": true,
+  "overall": "PASS",
+  "requirements": [
+    {
+      "source": "player has to evade enemy bullets and survive for as long as player can",
+      "meaning": "Survive as long as possible by dodging enemy bullets in a top-down arena",
+      "capability": "endless_survival",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "Check that the game runs indefinitely until the player's health is depleted.",
+      "biomes": [],
+      "count": null,
+      "interval_ms": null,
+      "enemy_types": [],
+      "scope": "game",
+      "requested_capability": "endless_survival",
+      "bound_biomes": [],
+      "constructed": true,
+      "ir_path": "survival_stream",
+      "runtime_check": "endless_survival",
+      "runtime_verified": true
+    },
+    {
+      "source": "each enemy spawn at random places",
+      "meaning": "Enemies spawn dynamically at random locations across the map",
+      "capability": "random_enemy_spawns",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "Verify that enemies appear at varying, randomized screen coordinates.",
+      "biomes": [],
+      "count": null,
+      "interval_ms": null,
+      "enemy_types": [],
+      "scope": "game",
+      "requested_capability": "random_enemy_spawns",
+      "bound_biomes": [],
+      "constructed": true,
+      "ir_path": "survival_stream",
+      "runtime_check": "random_enemy_spawns",
+      "runtime_verified": true
+    },
+    {
+      "source": "enemies have different types (enemies can chase player, shoot bullets )",
+      "meaning": "Two enemy roles exist: chasers that follow the player and shooters that fire projectiles",
+      "capability": "enemy_chaser",
+      "status": "verified",
+      "depends_on": [
+        "random_enemy_spawns"
+      ],
+      "verification": "Confirm both chaser and shooter enemy behaviors function as intended.",
+      "biomes": [],
+      "count": null,
+      "interval_ms": null,
+      "enemy_types": [
+        "chaser",
+        "shooter"
+      ],
+      "scope": "game",
+      "requested_capability": "enemy_chaser",
+      "bound_biomes": [],
+      "constructed": true,
+      "ir_path": "survival_stream",
+      "runtime_check": "enemy_chaser",
+      "runtime_verified": true
+    },
+    {
+      "source": "enemies have different types (enemies can chase player, shoot bullets )",
+      "meaning": "Shooter enemies spawn and fire projectiles toward the player",
+      "capability": "enemy_shooter",
+      "status": "verified",
+      "depends_on": [
+        "random_enemy_spawns"
+      ],
+      "verification": "Confirm that shooter enemies fire bullets at the player.",
+      "biomes": [],
+      "count": null,
+      "interval_ms": null,
+      "enemy_types": [
+        "shooter"
+      ],
+      "scope": "game",
+      "requested_capability": "enemy_shooter",
+      "bound_biomes": [],
+      "constructed": true,
+      "ir_path": "survival_stream",
+      "runtime_check": "enemy_shooter",
+      "runtime_verified": true
+    },
+    {
+      "source": "the enemy type can shoot will shoot 5 bullets after 1 second each and then die",
+      "meaning": "Shooter emits 5 shots spaced 1000ms apart before lifecycle ends in death",
+      "capability": "emitter_lifecycle",
+      "status": "verified",
+      "depends_on": [
+        "enemy_shooter"
+      ],
+      "verification": "Verify shooter fires exactly 5 bullets at 1s intervals and is destroyed afterward.",
+      "biomes": [],
+      "count": 5,
+      "interval_ms": 1000,
+      "enemy_types": [],
+      "scope": "game",
+      "requested_capability": "emitter_lifecycle",
+      "bound_biomes": [],
+      "constructed": true,
+      "ir_path": "survival_stream",
+      "runtime_check": "emitter_lifecycle",
+      "runtime_verified": true
+    },
+    {
+      "source": "player has 3 health",
+      "meaning": "Player starts with 3 health points and takes damage from enemy attacks",
+      "capability": "player_health",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "Verify player takes 3 hits before game over.",
+      "biomes": [],
+      "count": 3,
+      "interval_ms": null,
+      "enemy_types": [],
+      "scope": "game",
+      "requested_capability": "player_health",
+      "bound_biomes": [],
+      "constructed": true,
+      "ir_path": "player.max_health",
+      "runtime_check": "survival_damage",
+      "runtime_verified": true
+    },
+    {
+      "source": "survive for as long as player can",
+      "meaning": "Score increases based on survival duration",
+      "capability": "survival_score",
+      "status": "verified",
+      "depends_on": [
+        "endless_survival"
+      ],
+      "verification": "Verify that a timer score increments while surviving.",
+      "biomes": [],
+      "count": null,
+      "interval_ms": null,
+      "enemy_types": [],
+      "scope": "game",
+      "requested_capability": "survival_score",
+      "bound_biomes": [],
+      "constructed": true,
+      "ir_path": "survival_stream",
+      "runtime_check": "survival_score",
+      "runtime_verified": true
+    }
+  ],
+  "scope": "Structured construction witnesses plus specific runtime checks; visual style needs human review."
+}

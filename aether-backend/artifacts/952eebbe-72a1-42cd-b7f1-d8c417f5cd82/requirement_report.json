@@ -1,0 +1,88 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "forest_environment",
+      "source": "forest",
+      "span": [
+        18,
+        24
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "environment_composition",
+      "model_sources": [
+        "colorful forest platformer"
+      ],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "forest_environment",
+        "qa": "environment_composition"
+      }
+    },
+    {
+      "id": "exit_indicator",
+      "source": "glowing shrine",
+      "span": [
+        91,
+        105
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "exit_indicator_animation",
+      "model_sources": [
+        "glowing shrine at the end"
+      ],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "exit_indicator",
+        "qa": "exit_indicator_animation"
+      }
+    },
+    {
+      "id": "collectibles",
+      "source": "collectible",
+      "span": [
+        41,
+        52
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "collectible_overlap",
+      "model_sources": [
+        "collectible crystals"
+      ],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "collectibles",
+        "qa": "collectible_overlap"
+      }
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        63,
+        73
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "enemy_patrol",
+      "model_sources": [
+        "patrolling creatures"
+      ],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "patrol",
+        "qa": "enemy_patrol"
+      }
+    }
+  ],
+  "changes": [],
+  "unsupported": [],
+  "overall": "PASS"
+}

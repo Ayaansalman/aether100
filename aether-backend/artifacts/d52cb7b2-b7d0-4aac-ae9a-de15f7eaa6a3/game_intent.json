@@ -1,0 +1,94 @@
+{
+  "original_prompt": "Forest-and-ice adventure in one map",
+  "genre": "adventure",
+  "setting": "fantasy",
+  "gameplay": {
+    "combat": false,
+    "quests": [
+      {
+        "kind": "talk",
+        "target": "herbalist_elena",
+        "count": 1,
+        "text": "Speak with Elena the herbalist in the forest.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "frost_herb_1",
+        "count": 1,
+        "text": "Collect the first frost herb in the snowy region.",
+        "item": "frost_herb",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "frost_herb_2",
+        "count": 1,
+        "text": "Collect the second frost herb in the snowy region.",
+        "item": "frost_herb",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "frost_herb_3",
+        "count": 1,
+        "text": "Collect the third frost herb in the snowy region.",
+        "item": "frost_herb",
+        "delivery_items": {}
+      },
+      {
+        "kind": "deliver",
+        "target": "herbalist_elena",
+        "count": 3,
+        "text": "Deliver the 3 frost herbs back to Elena.",
+        "item": "frost_herb",
+        "delivery_items": {}
+      },
+      {
+        "kind": "explore",
+        "target": "winter_shrine",
+        "count": 1,
+        "text": "Explore the distant Winter Shrine to complete your journey.",
+        "item": "",
+        "delivery_items": {}
+      }
+    ]
+  },
+  "areas": [
+    {
+      "regions": [
+        {
+          "id": "deep_forest",
+          "name": "Deep Forest",
+          "biome": "forest",
+          "x": 1,
+          "y": 1,
+          "width": 24,
+          "height": 30,
+          "slippery": false
+        },
+        {
+          "id": "frozen_reach",
+          "name": "Frozen Reach",
+          "biome": "snow",
+          "x": 25,
+          "y": 1,
+          "width": 22,
+          "height": 30,
+          "slippery": true
+        }
+      ],
+      "name": "Frostwood Valley",
+      "environment": "forest"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 4802,
+    "normalizations": []
+  }
+}

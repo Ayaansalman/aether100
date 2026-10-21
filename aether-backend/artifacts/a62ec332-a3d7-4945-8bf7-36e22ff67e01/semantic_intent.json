@@ -1,0 +1,10 @@
+{
+  "genre": "arena_survival",
+  "loop": "Deterministic fixture interpretation",
+  "control": "top_down",
+  "requirements": [],
+  "provenance": {
+    "provider": "fixture",
+    "live": false
+  }
+}

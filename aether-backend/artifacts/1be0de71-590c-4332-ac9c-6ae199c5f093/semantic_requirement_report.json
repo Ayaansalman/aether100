@@ -1,0 +1,73 @@
+{
+  "control_preserved": true,
+  "overall": "PASS",
+  "requirements": [
+    {
+      "source": "One-on-one epic boss duel",
+      "meaning": "A direct combat encounter against a single boss entity in a dedicated arena",
+      "capability": "boss_duel",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "Verify that a boss spawns in the arena and player can engage it directly",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "constructed": true,
+      "ir_path": "boss",
+      "runtime_check": "boss_duel",
+      "runtime_verified": true
+    },
+    {
+      "source": "boss duel",
+      "meaning": "Display a visible health bar for the boss that decreases as the player inflicts damage",
+      "capability": "boss_health_bar",
+      "status": "verified",
+      "depends_on": [
+        "boss_duel"
+      ],
+      "verification": "Check that the boss health bar updates on hits and triggers defeat at zero",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "constructed": true,
+      "ir_path": "boss.health",
+      "runtime_check": "boss_arena",
+      "runtime_verified": true
+    },
+    {
+      "source": "epic boss duel",
+      "meaning": "Boss executes distinct combat patterns and phases to challenge the player",
+      "capability": "boss_patterns",
+      "status": "verified",
+      "depends_on": [
+        "boss_duel"
+      ],
+      "verification": "Observe boss cycling through multiple distinct attack behaviors",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "constructed": true,
+      "ir_path": "boss.patterns",
+      "runtime_check": "boss_volley",
+      "runtime_verified": true
+    },
+    {
+      "source": "boss duel",
+      "meaning": "Defeating the boss concludes the encounter and awards victory",
+      "capability": "boss_defeat",
+      "status": "verified",
+      "depends_on": [
+        "boss_health_bar"
+      ],
+      "verification": "Verify win state triggers when boss health reaches zero",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "constructed": true,
+      "ir_path": "boss.victory",
+      "runtime_check": "boss_duel",
+      "runtime_verified": true
+    }
+  ],
+  "scope": "Structured construction witnesses plus specific runtime checks; visual style needs human review."
+}

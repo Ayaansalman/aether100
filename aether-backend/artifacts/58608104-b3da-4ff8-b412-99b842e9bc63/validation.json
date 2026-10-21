@@ -1,0 +1,24 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "Enchanted Woodlands and Icy Ruins",
+      "passed": true,
+      "reachable_tiles": 1321,
+      "destinations": 4
+    },
+    {
+      "id": "Speak with Elder Rowan in the forest.",
+      "passed": true
+    },
+    {
+      "id": "Retrieve the magical crystal from the icy ruins.",
+      "passed": true
+    },
+    {
+      "id": "Return the magical crystal to Elder Rowan.",
+      "passed": true
+    }
+  ],
+  "scope": "Flood-fill destinations and ordered resource prerequisites; browser verifies actual gameplay."
+}

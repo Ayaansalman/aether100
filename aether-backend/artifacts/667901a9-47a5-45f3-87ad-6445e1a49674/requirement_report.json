@@ -1,0 +1,68 @@
+{
+  "scope": "Explicit phrase extraction plus model-enumerated requests; subjective style requires human review.",
+  "requirements": [
+    {
+      "id": "switches",
+      "source": "switch",
+      "span": [
+        230,
+        236
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "switch_door"
+    }
+  ],
+  "changes": [
+    {
+      "field": "theme",
+      "before": "twilight",
+      "after": "forest",
+      "reason": "Explicit requested capability"
+    },
+    {
+      "field": "collectible",
+      "before": "relics",
+      "after": "crystals",
+      "reason": "Explicit requested capability"
+    },
+    {
+      "field": "gameplay",
+      "before": {
+        "objectives": [],
+        "interactions": [],
+        "player_attack": "stomp"
+      },
+      "after": {
+        "objectives": [
+          {
+            "kind": "activate",
+            "count": 0,
+            "seconds": 30,
+            "enemy_behavior": null
+          },
+          {
+            "kind": "unlock",
+            "count": 0,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [
+          {
+            "trigger": "interact",
+            "section": 0,
+            "door_section": 2
+          }
+        ],
+        "player_attack": "stomp"
+      },
+      "reason": "Explicit gameplay requirements composed into registered components"
+    }
+  ],
+  "unsupported": [
+    "top-down dungeon adventure",
+    "Engine renders 2D side-scrolling platformers, not top-down dungeon crawlers."
+  ],
+  "overall": "WARN"
+}

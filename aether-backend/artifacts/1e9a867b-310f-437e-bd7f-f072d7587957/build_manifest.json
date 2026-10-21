@@ -1,0 +1,7 @@
+{
+  "adapter": "RunnerCanvas",
+  "genre": "runner",
+  "mode": "ground",
+  "art": "original canvas primitives",
+  "bounded_active_world": true
+}

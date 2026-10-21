@@ -1,0 +1,62 @@
+{
+  "control_preserved": false,
+  "overall": "FAIL",
+  "requirements": [
+    {
+      "source": "Endless jumping runner",
+      "meaning": "Automatic horizontal scrolling survival with manual jumping over obstacles",
+      "capability": "auto_run",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "Player moves forward automatically and must jump manually.",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "requested_capability": "auto_run",
+      "bound_biomes": [],
+      "constructed": true,
+      "ir_path": "mode",
+      "runtime_check": "runner_input",
+      "runtime_verified": true
+    },
+    {
+      "source": "really hard map design and near impossible difficulty",
+      "meaning": "Endless sequence of challenging obstacle placements and gaps",
+      "capability": "endless_obstacles",
+      "status": "verified",
+      "depends_on": [
+        "auto_run"
+      ],
+      "verification": "Obstacles spawn continuously with brutal spacing requiring precise jump timing.",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "requested_capability": "endless_obstacles",
+      "bound_biomes": [],
+      "constructed": true,
+      "ir_path": "endless",
+      "runtime_check": "endless_bounded_state",
+      "runtime_verified": true
+    },
+    {
+      "source": "Endless",
+      "meaning": "Score based on distance survived without a finite finish line",
+      "capability": "distance_score",
+      "status": "verified",
+      "depends_on": [
+        "auto_run"
+      ],
+      "verification": "Distance increases over time and resets on death with a restart option.",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "requested_capability": "distance_score",
+      "bound_biomes": [],
+      "constructed": true,
+      "ir_path": "scoring",
+      "runtime_check": "score_once",
+      "runtime_verified": true
+    }
+  ],
+  "scope": "Structured construction witnesses plus specific runtime checks; visual style needs human review."
+}

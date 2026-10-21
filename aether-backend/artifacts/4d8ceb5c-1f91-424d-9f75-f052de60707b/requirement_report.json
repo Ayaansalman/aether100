@@ -1,0 +1,10 @@
+{
+  "overall": "PASS",
+  "requirements": [
+    {
+      "source": "Endless evasion, randomized spawns, emitter lifecycle and restart",
+      "status": "verified"
+    }
+  ],
+  "scope": "Runtime checks and separate semantic bindings; not arbitrary prompt certification"
+}

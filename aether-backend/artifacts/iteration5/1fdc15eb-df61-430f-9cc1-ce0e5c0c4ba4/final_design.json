@@ -1,0 +1,236 @@
+{
+  "genre": "adventure",
+  "title": "Depths of the Ancient Ruins",
+  "premise": "Venture into dark, forgotten ruins, defeat lurking monsters, secure the dungeon key, activate the seal, and unlock the final chamber for the hidden treasure.",
+  "theme": "dark",
+  "areas": [
+    {
+      "name": "Ruined Antechamber",
+      "environment": "ruins"
+    },
+    {
+      "name": "Inner Sanctuary",
+      "environment": "dungeon"
+    }
+  ],
+  "actors": [
+    {
+      "id": "hermit",
+      "kind": "npc",
+      "name": "Eldrin",
+      "area": 0,
+      "role": "Ruins Guide",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Beware the shadows in these ruins, traveler.",
+          "Seek the key and activate the switch if you wish to proceed."
+        ],
+        "active": [
+          "Have you found the dungeon key yet?"
+        ],
+        "completed": [
+          "You have proven your valor. The inner sanctum awaits."
+        ]
+      }
+    },
+    {
+      "id": "shadow_fiend",
+      "kind": "enemy",
+      "name": "Shadow Fiend",
+      "area": 0,
+      "role": "Monster",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "dungeon_key",
+      "kind": "item",
+      "name": "Ancient Key",
+      "area": 0,
+      "role": "Key",
+      "item": "dungeon_key",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "magic_switch",
+      "kind": "switch",
+      "name": "Runed Switch",
+      "area": 1,
+      "role": "Mechanism",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "portal_landmark",
+      "kind": "landmark",
+      "name": "Sanctuary Gate",
+      "area": 0,
+      "role": "Portal",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "inner_door",
+      "kind": "door",
+      "name": "Vault Door",
+      "area": 1,
+      "role": "Locked Door",
+      "item": "",
+      "quantity": 1,
+      "requires": [
+        "dungeon_key",
+        "magic_switch"
+      ],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "id": "golden_chalice",
+      "kind": "treasure",
+      "name": "Golden Chalice",
+      "area": 1,
+      "role": "Final Treasure",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "talk",
+      "target": "hermit",
+      "count": 1,
+      "text": "Speak with Eldrin the hermit to learn of the dungeon's perils.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "defeat",
+      "target": "shadow_fiend",
+      "count": 1,
+      "text": "Defeat the Shadow Fiend guarding the outer ruins.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "dungeon_key",
+      "count": 1,
+      "text": "Collect the Ancient Key from the ruins floor.",
+      "item": "dungeon_key",
+      "delivery_items": {}
+    },
+    {
+      "kind": "explore",
+      "target": "portal_landmark",
+      "count": 1,
+      "text": "Explore the Sanctuary Gate to enter the Inner Sanctuary.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "activate",
+      "target": "magic_switch",
+      "count": 1,
+      "text": "Activate the Runed Switch in the inner chamber.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "unlock",
+      "target": "inner_door",
+      "count": 1,
+      "text": "Unlock the Vault Door using the key and activated switch.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "golden_chalice",
+      "count": 1,
+      "text": "Claim the Golden Chalice from the final chamber.",
+      "item": "golden_chalice",
+      "delivery_items": {}
+    }
+  ],
+  "combat": true,
+  "unsupported": []
+}

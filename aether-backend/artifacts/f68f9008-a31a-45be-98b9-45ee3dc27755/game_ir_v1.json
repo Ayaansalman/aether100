@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "title": "Enchanted Arena Survival",
+  "genre": "arena_survival",
+  "premise": "Collect magical stars while fantasy chaser golems pursue the hero.",
+  "theme": "fantasy",
+  "arena_layout": "open",
+  "visual_overrides": null,
+  "player": {
+    "move_speed": 220.0,
+    "max_health": 3,
+    "attack_mode": "projectile"
+  },
+  "enemies": [
+    {
+      "type": "chaser",
+      "count": 5,
+      "speed": 75.0
+    }
+  ],
+  "collectibles": [
+    {
+      "type": "star",
+      "count": 10
+    }
+  ],
+  "objective": {
+    "type": "collect_count",
+    "target": 8
+  },
+  "difficulty": 2,
+  "controls": {
+    "movement": "WASD or arrow keys",
+    "attack": "Space"
+  },
+  "seed": 42
+}

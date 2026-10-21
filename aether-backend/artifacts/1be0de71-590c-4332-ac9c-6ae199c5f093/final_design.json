@@ -1,0 +1,142 @@
+{
+  "boss": {
+    "name": "Knight Sentinel",
+    "health": 16,
+    "telegraph_ms": 650,
+    "cooldown_ms": 1400,
+    "patterns": [
+      "charge",
+      "volley"
+    ],
+    "victory": "boss_defeat",
+    "ordinary_enemies": 0
+  },
+  "collectibles_enabled": false,
+  "title": "Titan Arena Duel",
+  "premise": "Step into the ancient colosseum for an epic, high-stakes one-on-one duel against the Knight Sentinel. Dodge punishing charges and volleys while returning fire to achieve victory.",
+  "genre": "platformer",
+  "theme": "twilight",
+  "difficulty": "challenging",
+  "objective": "reach_exit",
+  "abilities": [
+    "double_jump",
+    "dash"
+  ],
+  "checkpoints": false,
+  "moving_platforms": false,
+  "platform_motion": {
+    "axis": "horizontal",
+    "pattern": "sine",
+    "distance": 54,
+    "period_ms": 3000
+  },
+  "player_attack": "projectile",
+  "interactions": [],
+  "objectives": [],
+  "campaign_objectives": [],
+  "slippery": false,
+  "falling_icicles": false,
+  "icicle_trigger": "mixed",
+  "hazard_period_ms": 2200,
+  "timed_hazards": false,
+  "exit_indicator": "none",
+  "exit_style": "gate",
+  "collectible": "crystals",
+  "level_count": 1,
+  "levels": [],
+  "topology": "journey",
+  "sections": [
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "combat"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "combat"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "combat"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "combat"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "combat"
+    }
+  ],
+  "unsupported": [],
+  "design_notes": [
+    "Configured as a dedicated one-on-one boss duel arena with zero ordinary enemies or traversal collectibles.",
+    "Player combat utilizes projectiles (F/X controls) to approximate ranged combat against the boss."
+  ],
+  "requested_features": [
+    {
+      "source": "One-on-one epic boss duel",
+      "capability": "boss_duel",
+      "description": "Engage in a direct combat encounter against a single boss entity in a dedicated arena."
+    }
+  ]
+}

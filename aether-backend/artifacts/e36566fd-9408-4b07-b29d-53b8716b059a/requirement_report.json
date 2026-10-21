@@ -1,0 +1,25 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "unsupported",
+      "source": "Flappy bird side-scrolling endless tapping flight mechanics",
+      "supported": false,
+      "status": "unsupported",
+      "verified": false
+    },
+    {
+      "id": "unsupported",
+      "source": "Flappy bird gameplay style and vertical obstacle navigation implemented via platformer ascent and timed hazards.",
+      "supported": false,
+      "status": "unsupported",
+      "verified": false
+    }
+  ],
+  "changes": [],
+  "unsupported": [
+    "Flappy bird side-scrolling endless tapping flight mechanics",
+    "Flappy bird gameplay style and vertical obstacle navigation implemented via platformer ascent and timed hazards."
+  ],
+  "overall": "WARN"
+}

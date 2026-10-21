@@ -1,0 +1,2051 @@
+{
+  "source": "Developer iteration rebuild; no model request or automatic repair is claimed",
+  "reason": "Apply reviewed library, shrine/beacon/relic visuals, stage camera settings and alternate-route deduplication",
+  "before": {
+    "title": "Frozen Depths",
+    "width": 1908,
+    "height": 684,
+    "spawn": {
+      "x": 90.0,
+      "y": 476.0
+    },
+    "objective": {
+      "type": "collect_and_exit",
+      "required": 6,
+      "total": 10
+    },
+    "platforms": [
+      {
+        "x": 0,
+        "y": 14,
+        "width": 8,
+        "kind": "cavern",
+        "moving": false,
+        "route": "main"
+      },
+      {
+        "x": 9,
+        "y": 15,
+        "width": 7,
+        "kind": "cavern",
+        "moving": false,
+        "route": "main"
+      },
+      {
+        "x": 10,
+        "y": 12,
+        "width": 4,
+        "kind": "cavern",
+        "moving": true,
+        "route": "main"
+      },
+      {
+        "x": 18,
+        "y": 14,
+        "width": 6,
+        "kind": "cavern",
+        "moving": false,
+        "route": "main"
+      },
+      {
+        "x": 26,
+        "y": 14,
+        "width": 7,
+        "kind": "ascent",
+        "moving": false,
+        "route": "main"
+      },
+      {
+        "x": 27,
+        "y": 11,
+        "width": 4,
+        "kind": "ascent",
+        "moving": true,
+        "route": "main"
+      },
+      {
+        "x": 36,
+        "y": 12,
+        "width": 8,
+        "kind": "gauntlet",
+        "moving": false,
+        "route": "main"
+      },
+      {
+        "x": 46,
+        "y": 13,
+        "width": 5,
+        "kind": "bridge",
+        "moving": false,
+        "route": "main"
+      },
+      {
+        "x": 47,
+        "y": 10,
+        "width": 4,
+        "kind": "bridge",
+        "moving": true,
+        "route": "main"
+      }
+    ],
+    "entities": [
+      {
+        "x": 378.0,
+        "y": 474.0,
+        "kind": "crystal",
+        "platform": 1,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 450.0,
+        "y": 484.0,
+        "kind": "crystal",
+        "platform": 1,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 522.0,
+        "y": 464.0,
+        "kind": "crystal",
+        "platform": 1,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 702.0,
+        "y": 438.0,
+        "kind": "crystal",
+        "platform": 3,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 774.0,
+        "y": 448.0,
+        "kind": "crystal",
+        "platform": 3,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 810.0,
+        "y": 482.0,
+        "kind": "enemy",
+        "platform": 3,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 788.4,
+        "y": 284.0,
+        "kind": "icicle",
+        "platform": 3,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 676.8000000000001,
+        "y": 474.0,
+        "kind": "checkpoint",
+        "platform": 3,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 990.0,
+        "y": 438.0,
+        "kind": "crystal",
+        "platform": 4,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1062.0,
+        "y": 448.0,
+        "kind": "crystal",
+        "platform": 4,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1134.0,
+        "y": 428.0,
+        "kind": "crystal",
+        "platform": 4,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1134.0,
+        "y": 482.0,
+        "kind": "enemy",
+        "platform": 4,
+        "behavior": "shooter",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1099.8,
+        "y": 488.0,
+        "kind": "timed_hazard",
+        "platform": 4,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1458.0,
+        "y": 366.0,
+        "kind": "crystal",
+        "platform": 6,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1530.0,
+        "y": 410.0,
+        "kind": "enemy",
+        "platform": 6,
+        "behavior": "chase",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1483.2,
+        "y": 212.0,
+        "kind": "icicle",
+        "platform": 6,
+        "behavior": "patrol",
+        "trigger": "timer",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1746.0,
+        "y": 392.0,
+        "kind": "crystal",
+        "platform": 7,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1800.0,
+        "y": 432.0,
+        "kind": "exit",
+        "platform": 7,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      }
+    ],
+    "camera_mode": "follow",
+    "schema_version": "2.0",
+    "genre": "platformer",
+    "theme": "ice",
+    "seed": 3064581167,
+    "tile_size": 36,
+    "player": {
+      "speed": 250,
+      "jump": 490,
+      "gravity": 1100,
+      "health": 3,
+      "abilities": [
+        "double_jump",
+        "dash"
+      ]
+    },
+    "slippery": true,
+    "exit_indicator": "flash",
+    "collectible": "relics",
+    "levels": [
+      {
+        "title": "Frozen Depths \u00b7 Stage 1",
+        "width": 1908,
+        "height": 684,
+        "spawn": {
+          "x": 90.0,
+          "y": 476.0
+        },
+        "objective": {
+          "type": "collect_and_exit",
+          "required": 6,
+          "total": 10
+        },
+        "platforms": [
+          {
+            "x": 0,
+            "y": 14,
+            "width": 8,
+            "kind": "cavern",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 9,
+            "y": 15,
+            "width": 7,
+            "kind": "cavern",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 10,
+            "y": 12,
+            "width": 4,
+            "kind": "cavern",
+            "moving": true,
+            "route": "main"
+          },
+          {
+            "x": 18,
+            "y": 14,
+            "width": 6,
+            "kind": "cavern",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 26,
+            "y": 14,
+            "width": 7,
+            "kind": "ascent",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 27,
+            "y": 11,
+            "width": 4,
+            "kind": "ascent",
+            "moving": true,
+            "route": "main"
+          },
+          {
+            "x": 36,
+            "y": 12,
+            "width": 8,
+            "kind": "gauntlet",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 46,
+            "y": 13,
+            "width": 5,
+            "kind": "bridge",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 47,
+            "y": 10,
+            "width": 4,
+            "kind": "bridge",
+            "moving": true,
+            "route": "main"
+          }
+        ],
+        "entities": [
+          {
+            "x": 378.0,
+            "y": 474.0,
+            "kind": "crystal",
+            "platform": 1,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 450.0,
+            "y": 484.0,
+            "kind": "crystal",
+            "platform": 1,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 522.0,
+            "y": 464.0,
+            "kind": "crystal",
+            "platform": 1,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 702.0,
+            "y": 438.0,
+            "kind": "crystal",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 774.0,
+            "y": 448.0,
+            "kind": "crystal",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 810.0,
+            "y": 482.0,
+            "kind": "enemy",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 788.4,
+            "y": 284.0,
+            "kind": "icicle",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 676.8000000000001,
+            "y": 474.0,
+            "kind": "checkpoint",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 990.0,
+            "y": 438.0,
+            "kind": "crystal",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1062.0,
+            "y": 448.0,
+            "kind": "crystal",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1134.0,
+            "y": 428.0,
+            "kind": "crystal",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1134.0,
+            "y": 482.0,
+            "kind": "enemy",
+            "platform": 4,
+            "behavior": "shooter",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1099.8,
+            "y": 488.0,
+            "kind": "timed_hazard",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1458.0,
+            "y": 366.0,
+            "kind": "crystal",
+            "platform": 6,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1530.0,
+            "y": 410.0,
+            "kind": "enemy",
+            "platform": 6,
+            "behavior": "chase",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1483.2,
+            "y": 212.0,
+            "kind": "icicle",
+            "platform": 6,
+            "behavior": "patrol",
+            "trigger": "timer",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1746.0,
+            "y": 392.0,
+            "kind": "crystal",
+            "platform": 7,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1800.0,
+            "y": 432.0,
+            "kind": "exit",
+            "platform": 7,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          }
+        ],
+        "camera_mode": "follow"
+      },
+      {
+        "title": "Frozen Depths \u00b7 Stage 2",
+        "width": 1944,
+        "height": 684,
+        "spawn": {
+          "x": 90.0,
+          "y": 476.0
+        },
+        "objective": {
+          "type": "collect_and_exit",
+          "required": 6,
+          "total": 10
+        },
+        "platforms": [
+          {
+            "x": 0,
+            "y": 14,
+            "width": 8,
+            "kind": "ascent",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 9,
+            "y": 13,
+            "width": 5,
+            "kind": "cavern",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 10,
+            "y": 10,
+            "width": 4,
+            "kind": "cavern",
+            "moving": true,
+            "route": "main"
+          },
+          {
+            "x": 16,
+            "y": 12,
+            "width": 8,
+            "kind": "cavern",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 26,
+            "y": 10,
+            "width": 7,
+            "kind": "ascent",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 27,
+            "y": 7,
+            "width": 4,
+            "kind": "ascent",
+            "moving": true,
+            "route": "main"
+          },
+          {
+            "x": 36,
+            "y": 9,
+            "width": 9,
+            "kind": "gauntlet",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 47,
+            "y": 8,
+            "width": 5,
+            "kind": "bridge",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 48,
+            "y": 5,
+            "width": 4,
+            "kind": "bridge",
+            "moving": true,
+            "route": "main"
+          }
+        ],
+        "entities": [
+          {
+            "x": 378.0,
+            "y": 402.0,
+            "kind": "crystal",
+            "platform": 1,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 450.0,
+            "y": 412.0,
+            "kind": "crystal",
+            "platform": 1,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 630.0,
+            "y": 366.0,
+            "kind": "crystal",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 702.0,
+            "y": 376.0,
+            "kind": "crystal",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 774.0,
+            "y": 356.0,
+            "kind": "crystal",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 810.0,
+            "y": 410.0,
+            "kind": "enemy",
+            "platform": 3,
+            "behavior": "shooter",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 763.1999999999999,
+            "y": 212.0,
+            "kind": "icicle",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 604.8000000000001,
+            "y": 402.0,
+            "kind": "checkpoint",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 990.0,
+            "y": 294.0,
+            "kind": "crystal",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1062.0,
+            "y": 304.0,
+            "kind": "crystal",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1134.0,
+            "y": 284.0,
+            "kind": "crystal",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1134.0,
+            "y": 338.0,
+            "kind": "enemy",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1099.8,
+            "y": 344.0,
+            "kind": "timed_hazard",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1458.0,
+            "y": 258.0,
+            "kind": "crystal",
+            "platform": 6,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1566.0,
+            "y": 302.0,
+            "kind": "enemy",
+            "platform": 6,
+            "behavior": "chase",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1506.6000000000001,
+            "y": 104.0,
+            "kind": "icicle",
+            "platform": 6,
+            "behavior": "patrol",
+            "trigger": "timer",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1782.0,
+            "y": 212.0,
+            "kind": "crystal",
+            "platform": 7,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1836.0,
+            "y": 252.0,
+            "kind": "exit",
+            "platform": 7,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          }
+        ],
+        "camera_mode": "vertical"
+      }
+    ],
+    "requirements": [
+      {
+        "id": "ice_environment",
+        "source": "frozen",
+        "span": [
+          9,
+          15
+        ],
+        "supported": true,
+        "status": "implemented_verified",
+        "runtime_check": "ice_composition",
+        "constructed": true,
+        "verified": true,
+        "evidence": {
+          "spec": "ice_environment",
+          "qa": "ice_composition"
+        }
+      },
+      {
+        "id": "slippery",
+        "source": "slippery",
+        "span": [
+          44,
+          52
+        ],
+        "supported": true,
+        "status": "implemented_verified",
+        "runtime_check": "slippery_momentum",
+        "constructed": true,
+        "verified": true,
+        "evidence": {
+          "spec": "slippery",
+          "qa": "slippery_momentum"
+        }
+      },
+      {
+        "id": "falling_icicles",
+        "source": "falling icicles",
+        "span": [
+          62,
+          77
+        ],
+        "supported": true,
+        "status": "implemented_verified",
+        "runtime_check": "falling_icicle_cycle",
+        "constructed": true,
+        "verified": true,
+        "evidence": {
+          "spec": "falling_icicles",
+          "qa": "falling_icicle_cycle"
+        }
+      },
+      {
+        "id": "exit_indicator",
+        "source": "flashing light",
+        "span": [
+          105,
+          119
+        ],
+        "supported": true,
+        "status": "implemented_verified",
+        "runtime_check": "exit_indicator_animation",
+        "constructed": true,
+        "verified": true,
+        "evidence": {
+          "spec": "exit_indicator",
+          "qa": "exit_indicator_animation"
+        }
+      },
+      {
+        "id": "collectibles",
+        "source": "collectible",
+        "span": [
+          79,
+          90
+        ],
+        "supported": true,
+        "status": "implemented_verified",
+        "runtime_check": "collectible_overlap",
+        "constructed": true,
+        "verified": true,
+        "evidence": {
+          "spec": "collectibles",
+          "qa": "collectible_overlap"
+        }
+      },
+      {
+        "id": "ice_environment",
+        "source": "frozen underground",
+        "description": "Ice themed platformer environment",
+        "supported": true,
+        "runtime_check": "ice_composition",
+        "constructed": true,
+        "verified": true,
+        "status": "implemented_verified",
+        "evidence": {
+          "spec": "ice_environment",
+          "qa": "ice_composition"
+        }
+      },
+      {
+        "id": "slippery",
+        "source": "slippery terrain",
+        "description": "Slippery physics on ground surfaces",
+        "supported": true,
+        "runtime_check": "slippery_momentum",
+        "constructed": true,
+        "verified": true,
+        "status": "implemented_verified",
+        "evidence": {
+          "spec": "slippery",
+          "qa": "slippery_momentum"
+        }
+      },
+      {
+        "id": "collectibles",
+        "source": "collectible relics",
+        "description": "Relics placed throughout the levels to collect",
+        "supported": true,
+        "runtime_check": "collectible_overlap",
+        "constructed": true,
+        "verified": true,
+        "status": "implemented_verified",
+        "evidence": {
+          "spec": "collectibles",
+          "qa": "collectible_overlap"
+        }
+      },
+      {
+        "id": "exit_indicator",
+        "source": "flashing light at the exit",
+        "description": "Flashing exit indicator to guide the player",
+        "supported": true,
+        "runtime_check": "exit_indicator_animation",
+        "constructed": true,
+        "verified": true,
+        "status": "implemented_verified",
+        "evidence": {
+          "spec": "exit_indicator",
+          "qa": "exit_indicator_animation"
+        }
+      }
+    ],
+    "asset_pack": "kenney_pixel_platformer"
+  },
+  "after": {
+    "title": "Frozen Depths",
+    "width": 1908,
+    "height": 684,
+    "spawn": {
+      "x": 90.0,
+      "y": 476.0
+    },
+    "objective": {
+      "type": "collect_and_exit",
+      "required": 6,
+      "total": 10
+    },
+    "platforms": [
+      {
+        "x": 0,
+        "y": 14,
+        "width": 8,
+        "kind": "cavern",
+        "moving": false,
+        "route": "main"
+      },
+      {
+        "x": 9,
+        "y": 15,
+        "width": 7,
+        "kind": "cavern",
+        "moving": false,
+        "route": "main"
+      },
+      {
+        "x": 10,
+        "y": 12,
+        "width": 4,
+        "kind": "cavern",
+        "moving": true,
+        "route": "main"
+      },
+      {
+        "x": 18,
+        "y": 14,
+        "width": 6,
+        "kind": "cavern",
+        "moving": false,
+        "route": "main"
+      },
+      {
+        "x": 26,
+        "y": 14,
+        "width": 7,
+        "kind": "ascent",
+        "moving": false,
+        "route": "main"
+      },
+      {
+        "x": 27,
+        "y": 11,
+        "width": 4,
+        "kind": "ascent",
+        "moving": true,
+        "route": "main"
+      },
+      {
+        "x": 36,
+        "y": 12,
+        "width": 8,
+        "kind": "gauntlet",
+        "moving": false,
+        "route": "main"
+      },
+      {
+        "x": 46,
+        "y": 13,
+        "width": 5,
+        "kind": "bridge",
+        "moving": false,
+        "route": "main"
+      },
+      {
+        "x": 47,
+        "y": 10,
+        "width": 4,
+        "kind": "bridge",
+        "moving": true,
+        "route": "main"
+      }
+    ],
+    "entities": [
+      {
+        "x": 378.0,
+        "y": 474.0,
+        "kind": "crystal",
+        "platform": 1,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 450.0,
+        "y": 484.0,
+        "kind": "crystal",
+        "platform": 1,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 522.0,
+        "y": 464.0,
+        "kind": "crystal",
+        "platform": 1,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 702.0,
+        "y": 438.0,
+        "kind": "crystal",
+        "platform": 3,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 774.0,
+        "y": 448.0,
+        "kind": "crystal",
+        "platform": 3,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 810.0,
+        "y": 482.0,
+        "kind": "enemy",
+        "platform": 3,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 788.4,
+        "y": 284.0,
+        "kind": "icicle",
+        "platform": 3,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 676.8000000000001,
+        "y": 474.0,
+        "kind": "checkpoint",
+        "platform": 3,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 990.0,
+        "y": 438.0,
+        "kind": "crystal",
+        "platform": 4,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1062.0,
+        "y": 448.0,
+        "kind": "crystal",
+        "platform": 4,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1134.0,
+        "y": 428.0,
+        "kind": "crystal",
+        "platform": 4,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1134.0,
+        "y": 482.0,
+        "kind": "enemy",
+        "platform": 4,
+        "behavior": "shooter",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1099.8,
+        "y": 488.0,
+        "kind": "timed_hazard",
+        "platform": 4,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1458.0,
+        "y": 366.0,
+        "kind": "crystal",
+        "platform": 6,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1530.0,
+        "y": 410.0,
+        "kind": "enemy",
+        "platform": 6,
+        "behavior": "chase",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1483.2,
+        "y": 212.0,
+        "kind": "icicle",
+        "platform": 6,
+        "behavior": "patrol",
+        "trigger": "timer",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1746.0,
+        "y": 392.0,
+        "kind": "crystal",
+        "platform": 7,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      },
+      {
+        "x": 1800.0,
+        "y": 432.0,
+        "kind": "exit",
+        "platform": 7,
+        "behavior": "patrol",
+        "trigger": "proximity",
+        "period_ms": 2200,
+        "radius": 110
+      }
+    ],
+    "camera_mode": "follow",
+    "schema_version": "2.0",
+    "genre": "platformer",
+    "theme": "ice",
+    "seed": 3064581167,
+    "tile_size": 36,
+    "player": {
+      "speed": 250,
+      "jump": 490,
+      "gravity": 1100,
+      "health": 3,
+      "abilities": [
+        "double_jump",
+        "dash"
+      ]
+    },
+    "slippery": true,
+    "exit_indicator": "flash",
+    "exit_style": "beacon",
+    "collectible": "relics",
+    "levels": [
+      {
+        "title": "Frozen Depths \u00b7 Stage 1",
+        "width": 1908,
+        "height": 684,
+        "spawn": {
+          "x": 90.0,
+          "y": 476.0
+        },
+        "objective": {
+          "type": "collect_and_exit",
+          "required": 6,
+          "total": 10
+        },
+        "platforms": [
+          {
+            "x": 0,
+            "y": 14,
+            "width": 8,
+            "kind": "cavern",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 9,
+            "y": 15,
+            "width": 7,
+            "kind": "cavern",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 10,
+            "y": 12,
+            "width": 4,
+            "kind": "cavern",
+            "moving": true,
+            "route": "main"
+          },
+          {
+            "x": 18,
+            "y": 14,
+            "width": 6,
+            "kind": "cavern",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 26,
+            "y": 14,
+            "width": 7,
+            "kind": "ascent",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 27,
+            "y": 11,
+            "width": 4,
+            "kind": "ascent",
+            "moving": true,
+            "route": "main"
+          },
+          {
+            "x": 36,
+            "y": 12,
+            "width": 8,
+            "kind": "gauntlet",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 46,
+            "y": 13,
+            "width": 5,
+            "kind": "bridge",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 47,
+            "y": 10,
+            "width": 4,
+            "kind": "bridge",
+            "moving": true,
+            "route": "main"
+          }
+        ],
+        "entities": [
+          {
+            "x": 378.0,
+            "y": 474.0,
+            "kind": "crystal",
+            "platform": 1,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 450.0,
+            "y": 484.0,
+            "kind": "crystal",
+            "platform": 1,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 522.0,
+            "y": 464.0,
+            "kind": "crystal",
+            "platform": 1,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 702.0,
+            "y": 438.0,
+            "kind": "crystal",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 774.0,
+            "y": 448.0,
+            "kind": "crystal",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 810.0,
+            "y": 482.0,
+            "kind": "enemy",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 788.4,
+            "y": 284.0,
+            "kind": "icicle",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 676.8000000000001,
+            "y": 474.0,
+            "kind": "checkpoint",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 990.0,
+            "y": 438.0,
+            "kind": "crystal",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1062.0,
+            "y": 448.0,
+            "kind": "crystal",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1134.0,
+            "y": 428.0,
+            "kind": "crystal",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1134.0,
+            "y": 482.0,
+            "kind": "enemy",
+            "platform": 4,
+            "behavior": "shooter",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1099.8,
+            "y": 488.0,
+            "kind": "timed_hazard",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1458.0,
+            "y": 366.0,
+            "kind": "crystal",
+            "platform": 6,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1530.0,
+            "y": 410.0,
+            "kind": "enemy",
+            "platform": 6,
+            "behavior": "chase",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1483.2,
+            "y": 212.0,
+            "kind": "icicle",
+            "platform": 6,
+            "behavior": "patrol",
+            "trigger": "timer",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1746.0,
+            "y": 392.0,
+            "kind": "crystal",
+            "platform": 7,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1800.0,
+            "y": 432.0,
+            "kind": "exit",
+            "platform": 7,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          }
+        ],
+        "camera_mode": "follow"
+      },
+      {
+        "title": "Frozen Depths \u00b7 Stage 2",
+        "width": 1944,
+        "height": 684,
+        "spawn": {
+          "x": 90.0,
+          "y": 476.0
+        },
+        "objective": {
+          "type": "collect_and_exit",
+          "required": 6,
+          "total": 10
+        },
+        "platforms": [
+          {
+            "x": 0,
+            "y": 14,
+            "width": 8,
+            "kind": "ascent",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 9,
+            "y": 13,
+            "width": 5,
+            "kind": "cavern",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 10,
+            "y": 10,
+            "width": 4,
+            "kind": "cavern",
+            "moving": true,
+            "route": "main"
+          },
+          {
+            "x": 16,
+            "y": 12,
+            "width": 8,
+            "kind": "cavern",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 26,
+            "y": 10,
+            "width": 7,
+            "kind": "ascent",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 27,
+            "y": 7,
+            "width": 4,
+            "kind": "ascent",
+            "moving": true,
+            "route": "main"
+          },
+          {
+            "x": 36,
+            "y": 9,
+            "width": 9,
+            "kind": "gauntlet",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 47,
+            "y": 8,
+            "width": 5,
+            "kind": "bridge",
+            "moving": false,
+            "route": "main"
+          },
+          {
+            "x": 48,
+            "y": 5,
+            "width": 4,
+            "kind": "bridge",
+            "moving": true,
+            "route": "main"
+          }
+        ],
+        "entities": [
+          {
+            "x": 378.0,
+            "y": 402.0,
+            "kind": "crystal",
+            "platform": 1,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 450.0,
+            "y": 412.0,
+            "kind": "crystal",
+            "platform": 1,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 630.0,
+            "y": 366.0,
+            "kind": "crystal",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 702.0,
+            "y": 376.0,
+            "kind": "crystal",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 774.0,
+            "y": 356.0,
+            "kind": "crystal",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 810.0,
+            "y": 410.0,
+            "kind": "enemy",
+            "platform": 3,
+            "behavior": "shooter",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 763.1999999999999,
+            "y": 212.0,
+            "kind": "icicle",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 604.8000000000001,
+            "y": 402.0,
+            "kind": "checkpoint",
+            "platform": 3,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 990.0,
+            "y": 294.0,
+            "kind": "crystal",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1062.0,
+            "y": 304.0,
+            "kind": "crystal",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1134.0,
+            "y": 284.0,
+            "kind": "crystal",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1134.0,
+            "y": 338.0,
+            "kind": "enemy",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1099.8,
+            "y": 344.0,
+            "kind": "timed_hazard",
+            "platform": 4,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1458.0,
+            "y": 258.0,
+            "kind": "crystal",
+            "platform": 6,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1566.0,
+            "y": 302.0,
+            "kind": "enemy",
+            "platform": 6,
+            "behavior": "chase",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1506.6000000000001,
+            "y": 104.0,
+            "kind": "icicle",
+            "platform": 6,
+            "behavior": "patrol",
+            "trigger": "timer",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1782.0,
+            "y": 212.0,
+            "kind": "crystal",
+            "platform": 7,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          },
+          {
+            "x": 1836.0,
+            "y": 252.0,
+            "kind": "exit",
+            "platform": 7,
+            "behavior": "patrol",
+            "trigger": "proximity",
+            "period_ms": 2200,
+            "radius": 110
+          }
+        ],
+        "camera_mode": "vertical"
+      }
+    ],
+    "requirements": [
+      {
+        "id": "ice_environment",
+        "source": "frozen",
+        "span": [
+          9,
+          15
+        ],
+        "supported": true,
+        "status": "implemented_unverified",
+        "runtime_check": "ice_composition",
+        "model_sources": [
+          "frozen underground"
+        ],
+        "constructed": true,
+        "verified": false,
+        "evidence": {
+          "spec": "ice_environment",
+          "qa": null
+        }
+      },
+      {
+        "id": "slippery",
+        "source": "slippery",
+        "span": [
+          44,
+          52
+        ],
+        "supported": true,
+        "status": "implemented_unverified",
+        "runtime_check": "slippery_momentum",
+        "model_sources": [
+          "slippery terrain"
+        ],
+        "constructed": true,
+        "verified": false,
+        "evidence": {
+          "spec": "slippery",
+          "qa": null
+        }
+      },
+      {
+        "id": "falling_icicles",
+        "source": "falling icicles",
+        "span": [
+          62,
+          77
+        ],
+        "supported": true,
+        "status": "implemented_unverified",
+        "runtime_check": "falling_icicle_cycle",
+        "model_sources": [],
+        "constructed": true,
+        "verified": false,
+        "evidence": {
+          "spec": "falling_icicles",
+          "qa": null
+        }
+      },
+      {
+        "id": "exit_indicator",
+        "source": "flashing light",
+        "span": [
+          105,
+          119
+        ],
+        "supported": true,
+        "status": "implemented_unverified",
+        "runtime_check": "exit_indicator_animation",
+        "model_sources": [
+          "flashing light at the exit"
+        ],
+        "constructed": true,
+        "verified": false,
+        "evidence": {
+          "spec": "exit_indicator",
+          "qa": null
+        }
+      },
+      {
+        "id": "collectibles",
+        "source": "collectible",
+        "span": [
+          79,
+          90
+        ],
+        "supported": true,
+        "status": "implemented_unverified",
+        "runtime_check": "collectible_overlap",
+        "model_sources": [
+          "collectible relics"
+        ],
+        "constructed": true,
+        "verified": false,
+        "evidence": {
+          "spec": "collectibles",
+          "qa": null
+        }
+      }
+    ],
+    "asset_pack": "kenney_pixel_platformer"
+  },
+  "validation": {
+    "overall": "PASS",
+    "checks": [
+      {
+        "id": "stage_1_route_0_1",
+        "passed": true,
+        "category": "level_layout",
+        "critical": true,
+        "details": {
+          "gap_with_margin": 72,
+          "safe_range": 203.8,
+          "rise": -36
+        }
+      },
+      {
+        "id": "stage_1_route_1_2",
+        "passed": true,
+        "category": "level_layout",
+        "critical": true,
+        "details": {
+          "gap_with_margin": 108,
+          "safe_range": 172.1,
+          "rise": 36
+        }
+      },
+      {
+        "id": "stage_1_route_2_3",
+        "passed": true,
+        "category": "level_layout",
+        "critical": true,
+        "details": {
+          "gap_with_margin": 108,
+          "safe_range": 189.3,
+          "rise": 0
+        }
+      },
+      {
+        "id": "stage_1_route_3_4",
+        "passed": true,
+        "category": "level_layout",
+        "critical": true,
+        "details": {
+          "gap_with_margin": 144,
+          "safe_range": 149.9,
+          "rise": 72
+        }
+      },
+      {
+        "id": "stage_1_route_4_5",
+        "passed": true,
+        "category": "level_layout",
+        "critical": true,
+        "details": {
+          "gap_with_margin": 108,
+          "safe_range": 203.8,
+          "rise": -36
+        }
+      },
+      {
+        "id": "stage_1_objective_consistent",
+        "passed": true,
+        "category": "specification",
+        "critical": true
+      },
+      {
+        "id": "stage_2_route_0_1",
+        "passed": true,
+        "category": "level_layout",
+        "critical": true,
+        "details": {
+          "gap_with_margin": 72,
+          "safe_range": 172.1,
+          "rise": 36
+        }
+      },
+      {
+        "id": "stage_2_route_1_2",
+        "passed": true,
+        "category": "level_layout",
+        "critical": true,
+        "details": {
+          "gap_with_margin": 108,
+          "safe_range": 172.1,
+          "rise": 36
+        }
+      },
+      {
+        "id": "stage_2_route_2_3",
+        "passed": true,
+        "category": "level_layout",
+        "critical": true,
+        "details": {
+          "gap_with_margin": 108,
+          "safe_range": 149.9,
+          "rise": 72
+        }
+      },
+      {
+        "id": "stage_2_route_3_4",
+        "passed": true,
+        "category": "level_layout",
+        "critical": true,
+        "details": {
+          "gap_with_margin": 144,
+          "safe_range": 172.1,
+          "rise": 36
+        }
+      },
+      {
+        "id": "stage_2_route_4_5",
+        "passed": true,
+        "category": "level_layout",
+        "critical": true,
+        "details": {
+          "gap_with_margin": 108,
+          "safe_range": 172.1,
+          "rise": 36
+        }
+      },
+      {
+        "id": "stage_2_objective_consistent",
+        "passed": true,
+        "category": "specification",
+        "critical": true
+      }
+    ]
+  },
+  "guard_changes": [
+    {
+      "field": "exit_style",
+      "before": "gate",
+      "after": "beacon",
+      "reason": "Explicit requested capability"
+    }
+  ]
+}

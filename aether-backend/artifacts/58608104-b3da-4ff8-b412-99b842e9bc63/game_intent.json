@@ -1,0 +1,83 @@
+{
+  "original_prompt": "Create a top-down fantasy adventure in one connected world where a lush enchanted forest surrounds a frozen lake and icy ruins. I should be able to walk naturally from the green forest into the snowy region without changing levels. The frozen lake has slippery terrain. A forest villager asks me to retrieve a magical crystal from the icy ruins. Keep the game focused on exploration with no combat.",
+  "genre": "adventure",
+  "setting": "fantasy",
+  "gameplay": {
+    "combat": false,
+    "quests": [
+      {
+        "kind": "talk",
+        "target": "villager",
+        "count": 1,
+        "text": "Speak with Elder Rowan in the forest.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "magical_crystal",
+        "count": 1,
+        "text": "Retrieve the magical crystal from the icy ruins.",
+        "item": "crystal",
+        "delivery_items": {}
+      },
+      {
+        "kind": "deliver",
+        "target": "villager",
+        "count": 1,
+        "text": "Return the magical crystal to Elder Rowan.",
+        "item": "crystal",
+        "delivery_items": {}
+      }
+    ]
+  },
+  "areas": [
+    {
+      "regions": [
+        {
+          "id": "outer_forest",
+          "name": "Enchanted Forest",
+          "biome": "forest",
+          "x": 1,
+          "y": 1,
+          "width": 46,
+          "height": 30,
+          "slippery": false
+        },
+        {
+          "id": "inner_lake",
+          "name": "Frozen Lake",
+          "biome": "frozen_lake",
+          "x": 15,
+          "y": 10,
+          "width": 16,
+          "height": 12,
+          "slippery": true
+        },
+        {
+          "id": "deep_ruins",
+          "name": "Icy Ruins",
+          "biome": "icy_ruins",
+          "x": 32,
+          "y": 6,
+          "width": 14,
+          "height": 18,
+          "slippery": false
+        }
+      ],
+      "name": "Enchanted Woodlands and Icy Ruins",
+      "environment": "forest"
+    }
+  ],
+  "unsupported": [
+    "slippery terrain physics modifier",
+    "seamless biome transition without loading screens"
+  ],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 30950,
+    "normalizations": []
+  }
+}

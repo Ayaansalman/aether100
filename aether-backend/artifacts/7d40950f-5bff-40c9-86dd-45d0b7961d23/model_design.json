@@ -1,0 +1,100 @@
+{
+  "title": "Frozen Depths",
+  "premise": "Navigate through a treacherous icy cavern filled with slippery terrain and dangerous falling icicles to recover lost relics and escape.",
+  "genre": "platformer",
+  "theme": "ice",
+  "difficulty": "challenging",
+  "objective": "collect_and_exit",
+  "abilities": [
+    "double_jump",
+    "dash"
+  ],
+  "checkpoints": true,
+  "moving_platforms": true,
+  "slippery": true,
+  "falling_icicles": true,
+  "timed_hazards": true,
+  "exit_indicator": "flash",
+  "collectible": "relics",
+  "level_count": 2,
+  "topology": "cavern",
+  "sections": [
+    {
+      "kind": "cavern",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "cavern",
+      "length": 7,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "patrol"
+    },
+    {
+      "kind": "ascent",
+      "length": 6,
+      "elevation": 2,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "shooter"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 8,
+      "elevation": 1,
+      "gap": 3,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "chase"
+    },
+    {
+      "kind": "bridge",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": false,
+      "hazards": true,
+      "encounter": "patrol"
+    }
+  ],
+  "unsupported": [],
+  "design_notes": [
+    "Emphasized icy cavern atmosphere with high risk movement over gaps and slippery terrain.",
+    "Gradually increased difficulty from safe exploration to frantic chase encounters."
+  ],
+  "requested_features": [
+    {
+      "source": "frozen underground",
+      "capability": "ice_environment",
+      "description": "Ice themed platformer environment"
+    },
+    {
+      "source": "slippery terrain",
+      "capability": "slippery",
+      "description": "Slippery physics on ground surfaces"
+    },
+    {
+      "source": "falling icicles",
+      "capability": "falling_icicles",
+      "description": "Hazardous icicles that drop down on the player"
+    },
+    {
+      "source": "collectible relics",
+      "capability": "collectibles",
+      "description": "Relics placed throughout the levels to collect"
+    },
+    {
+      "source": "flashing light at the exit",
+      "capability": "exit_indicator",
+      "description": "Flashing exit indicator to guide the player"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "browser_execution",
+    "passed": false,
+    "critical": true,
+    "category": "runtime",
+    "details": "TimeoutError: Page.wait_for_function: Timeout 25000ms exceeded."
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "genre": "adventure",
+  "loop": "Explore the connected lush forest and icy ruins, speak to the forest villager, and retrieve the magical crystal from the ruins without combat.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "top-down fantasy adventure",
+      "meaning": "Top-down 2D exploration perspective in a fantasy setting",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "Player moves freely in 2D top-down directions."
+    },
+    {
+      "source": "in one connected world where a lush enchanted forest surrounds a frozen lake and icy ruins",
+      "meaning": "All regions exist together in a single open area",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "Verify all regions are visible in the same scene view."
+    },
+    {
+      "source": "walk naturally from the green forest into the snowy region without changing levels",
+      "meaning": "Seamless transition between biome regions without loading screens or separate levels",
+      "capability": "biome_regions",
+      "status": "planned",
+      "depends_on": [
+        "single_level"
+      ],
+      "verification": "Player walks continuously from green tiles to snow tiles without scene reloads."
+    },
+    {
+      "source": "The frozen lake has slippery terrain",
+      "meaning": "Physics modifier affecting movement momentum on the frozen lake surface",
+      "capability": "slippery_region",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement"
+      ],
+      "verification": "Player sliding momentum increases when walking on the frozen lake region."
+    },
+    {
+      "source": "A forest villager asks me to retrieve a magical crystal from the icy ruins",
+      "meaning": "Quest delivery loop involving dialogue and item retrieval",
+      "capability": "quest_delivery",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement"
+      ],
+      "verification": "Interacting with the villager initiates a quest, and collecting the crystal completes the objective."
+    },
+    {
+      "source": "focused on exploration with no combat",
+      "meaning": "Exclusion of enemies, fighting systems, and health bars",
+      "capability": "no_combat",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement"
+      ],
+      "verification": "Ensure no enemies exist and player cannot attack."
+    }
+  ],
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true
+  }
+}

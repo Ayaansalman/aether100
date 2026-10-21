@@ -1,0 +1,1637 @@
+[
+  {
+    "id": "genre_assets_gravity",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "snapshot": {
+        "ready": true,
+        "generation": 1,
+        "genre": "adventure",
+        "area": 0,
+        "x": 112,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Defeat the frost goblin guarding the crypts.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "frost_goblin",
+            "kind": "enemy",
+            "x": 496,
+            "y": 752,
+            "health": 2,
+            "body": {
+              "x": 486,
+              "y": 742,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "vault_key",
+            "kind": "item",
+            "x": 432,
+            "y": 176,
+            "health": 2,
+            "body": {
+              "x": 420,
+              "y": 168,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "ancient_switch",
+            "kind": "switch",
+            "x": 304,
+            "y": 592,
+            "health": 2,
+            "body": {
+              "x": 288,
+              "y": 576,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "sealed_vault_door",
+            "kind": "door",
+            "x": 624,
+            "y": 464,
+            "health": 2,
+            "body": {
+              "x": 608,
+              "y": 448,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      },
+      "asset_http_failures": []
+    }
+  },
+  {
+    "id": "top_down_horizontal_movement",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "before": 112,
+      "after": 137.83333333333326
+    }
+  },
+  {
+    "id": "top_down_vertical_movement",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "before_y": 144,
+      "after_y": 120.75000000000007
+    }
+  },
+  {
+    "id": "registered_animation_frames",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "observed_frames": [
+        7,
+        11,
+        15,
+        15,
+        7,
+        11,
+        15
+      ],
+      "asset": "ninja_ninjablue"
+    }
+  },
+  {
+    "id": "directional_art_and_pack",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "directions": [
+        "ninja_ninjablue:left:idle",
+        "ninja_ninjablue:up:idle",
+        "ninja_ninjablue:down:idle"
+      ],
+      "selected_assets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ]
+    }
+  },
+  {
+    "id": "environment_collision",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "adjacent_wall": [
+        10,
+        3,
+        -1,
+        0,
+        "ArrowLeft"
+      ],
+      "after": [
+        330,
+        112
+      ]
+    }
+  },
+  {
+    "id": "enemy_movement",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "before": {
+        "id": "frost_goblin",
+        "kind": "enemy",
+        "x": 496,
+        "y": 752,
+        "health": 2,
+        "body": {
+          "x": 486,
+          "y": 742,
+          "width": 20,
+          "height": 20,
+          "enabled": true
+        }
+      },
+      "after": {
+        "id": "frost_goblin",
+        "kind": "enemy",
+        "x": 466.2999999999994,
+        "y": 752,
+        "health": 2,
+        "body": {
+          "x": 456.2999999999994,
+          "y": 742,
+          "width": 20,
+          "height": 20,
+          "enabled": true
+        }
+      }
+    }
+  },
+  {
+    "id": "combat_health_loss",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 2,
+      "genre": "adventure",
+      "area": 0,
+      "x": 464.09999999999934,
+      "y": 752,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Defeat the frost goblin guarding the crypts.",
+      "health": 0,
+      "won": false,
+      "lost": true,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "frost_goblin",
+          "kind": "enemy",
+          "x": 466.2999999999994,
+          "y": 752,
+          "health": 2,
+          "body": {
+            "x": 456.2999999999994,
+            "y": 742,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "vault_key",
+          "kind": "item",
+          "x": 432,
+          "y": 176,
+          "health": 2,
+          "body": {
+            "x": 420,
+            "y": 168,
+            "width": 24,
+            "height": 16,
+            "enabled": true
+          }
+        },
+        {
+          "id": "ancient_switch",
+          "kind": "switch",
+          "x": 304,
+          "y": 592,
+          "health": 2,
+          "body": {
+            "x": 288,
+            "y": 576,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "sealed_vault_door",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 0,
+      "animation": "ninja_ninjablue:down:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "restart_after_loss",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 112,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Defeat the frost goblin guarding the crypts.",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "frost_goblin",
+          "kind": "enemy",
+          "x": 496,
+          "y": 752,
+          "health": 2,
+          "body": {
+            "x": 486,
+            "y": 742,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "vault_key",
+          "kind": "item",
+          "x": 432,
+          "y": 176,
+          "health": 2,
+          "body": {
+            "x": 420,
+            "y": 168,
+            "width": 24,
+            "height": 16,
+            "enabled": true
+          }
+        },
+        {
+          "id": "ancient_switch",
+          "kind": "switch",
+          "x": 304,
+          "y": 592,
+          "health": 2,
+          "body": {
+            "x": 288,
+            "y": 576,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "sealed_vault_door",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 0,
+      "animation": "ninja_ninjablue:down:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "locked_door_requires_resources",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 590,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Defeat the frost goblin guarding the crypts.",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [
+        "Sealed Vault Door\nSealed Vault Door is sealed. Requires: vault_key, ancient_switch."
+      ],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "frost_goblin",
+          "kind": "enemy",
+          "x": 496,
+          "y": 752,
+          "health": 2,
+          "body": {
+            "x": 486,
+            "y": 742,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "vault_key",
+          "kind": "item",
+          "x": 432,
+          "y": 176,
+          "health": 2,
+          "body": {
+            "x": 420,
+            "y": 168,
+            "width": 24,
+            "height": 16,
+            "enabled": true
+          }
+        },
+        {
+          "id": "ancient_switch",
+          "kind": "switch",
+          "x": 304,
+          "y": 592,
+          "health": 2,
+          "body": {
+            "x": 288,
+            "y": 576,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "sealed_vault_door",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 0,
+      "animation": "ninja_ninjablue:down:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "combat_frost_goblin",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 405.29999999999893,
+      "y": 752,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Collect the vault key hidden within the frost ruins.",
+      "health": 4,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "vault_key",
+          "kind": "item",
+          "x": 432,
+          "y": 176,
+          "health": 2,
+          "body": {
+            "x": 420,
+            "y": 168,
+            "width": 24,
+            "height": 16,
+            "enabled": true
+          }
+        },
+        {
+          "id": "ancient_switch",
+          "kind": "switch",
+          "x": 304,
+          "y": 592,
+          "health": 2,
+          "body": {
+            "x": 288,
+            "y": 576,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "sealed_vault_door",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_0_defeat",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 405.29999999999893,
+      "y": 752,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Collect the vault key hidden within the frost ruins.",
+      "health": 4,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "vault_key",
+          "kind": "item",
+          "x": 432,
+          "y": 176,
+          "health": 2,
+          "body": {
+            "x": 420,
+            "y": 168,
+            "width": 24,
+            "height": 16,
+            "enabled": true
+          }
+        },
+        {
+          "id": "ancient_switch",
+          "kind": "switch",
+          "x": 304,
+          "y": 592,
+          "health": 2,
+          "body": {
+            "x": 288,
+            "y": 576,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "sealed_vault_door",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "inventory_1",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "vault_key": 1
+    }
+  },
+  {
+    "id": "quest_1_collect",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 432,
+      "y": 176,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "vault_key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Activate the magical switch to power the mechanism.",
+      "health": 4,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "ancient_switch",
+          "kind": "switch",
+          "x": 304,
+          "y": 592,
+          "health": 2,
+          "body": {
+            "x": 288,
+            "y": 576,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "sealed_vault_door",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_2_activate",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 271,
+      "y": 592,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "vault_key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Unlock the sealed vault door using the key and activated switch.",
+      "health": 4,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [
+        "ancient_switch"
+      ],
+      "actors": [
+        {
+          "id": "ancient_switch",
+          "kind": "switch",
+          "x": 304,
+          "y": 592,
+          "health": 2,
+          "body": {
+            "x": 288,
+            "y": 576,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "sealed_vault_door",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "sealed_passage_collision",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 600,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "vault_key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Unlock the sealed vault door using the key and activated switch.",
+      "health": 4,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [
+        "ancient_switch"
+      ],
+      "actors": [
+        {
+          "id": "ancient_switch",
+          "kind": "switch",
+          "x": 304,
+          "y": 592,
+          "health": 2,
+          "body": {
+            "x": 288,
+            "y": 576,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "sealed_vault_door",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "unlocked_passage_traversal",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 681.416666666668,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "vault_key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED"
+      ],
+      "objective": "Defeat the ice wraith protecting the inner sanctum.",
+      "health": 4,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "sealed_vault_door"
+      ],
+      "activated": [
+        "ancient_switch"
+      ],
+      "actors": [
+        {
+          "id": "ancient_switch",
+          "kind": "switch",
+          "x": 304,
+          "y": 592,
+          "health": 2,
+          "body": {
+            "x": 288,
+            "y": 576,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "sealed_vault_door",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": false
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_3_unlock",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 681.416666666668,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "vault_key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED"
+      ],
+      "objective": "Defeat the ice wraith protecting the inner sanctum.",
+      "health": 4,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "sealed_vault_door"
+      ],
+      "activated": [
+        "ancient_switch"
+      ],
+      "actors": [
+        {
+          "id": "ancient_switch",
+          "kind": "switch",
+          "x": 304,
+          "y": 592,
+          "health": 2,
+          "body": {
+            "x": 288,
+            "y": 576,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "sealed_vault_door",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": false
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "area_transition",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 4,
+      "genre": "adventure",
+      "area": 1,
+      "x": 112,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "vault_key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED"
+      ],
+      "objective": "Defeat the ice wraith protecting the inner sanctum.",
+      "health": 4,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "sealed_vault_door"
+      ],
+      "activated": [
+        "ancient_switch"
+      ],
+      "actors": [
+        {
+          "id": "ice_wraith",
+          "kind": "enemy",
+          "x": 368,
+          "y": 272,
+          "health": 2,
+          "body": {
+            "x": 358,
+            "y": 262,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "final_treasure",
+          "kind": "treasure",
+          "x": 240,
+          "y": 688,
+          "health": 2,
+          "body": {
+            "x": 224,
+            "y": 672,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 0,
+      "animation": "ninja_ninjablue:down:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "combat_ice_wraith",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 4,
+      "genre": "adventure",
+      "area": 1,
+      "x": 267.39999999999884,
+      "y": 272,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "vault_key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE"
+      ],
+      "objective": "Claim the ancient relic from the final chamber.",
+      "health": 3,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "sealed_vault_door"
+      ],
+      "activated": [
+        "ancient_switch"
+      ],
+      "actors": [
+        {
+          "id": "final_treasure",
+          "kind": "treasure",
+          "x": 240,
+          "y": 688,
+          "health": 2,
+          "body": {
+            "x": 224,
+            "y": 672,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_4_defeat",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 4,
+      "genre": "adventure",
+      "area": 1,
+      "x": 267.39999999999884,
+      "y": 272,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "vault_key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE"
+      ],
+      "objective": "Claim the ancient relic from the final chamber.",
+      "health": 3,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "sealed_vault_door"
+      ],
+      "activated": [
+        "ancient_switch"
+      ],
+      "actors": [
+        {
+          "id": "final_treasure",
+          "kind": "treasure",
+          "x": 240,
+          "y": 688,
+          "health": 2,
+          "body": {
+            "x": 224,
+            "y": 672,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_5_collect",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 4,
+      "genre": "adventure",
+      "area": 1,
+      "x": 207,
+      "y": 688,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "vault_key": 1,
+        "final_treasure": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED"
+      ],
+      "objective": "All quests complete \u2014 use the glowing exit.",
+      "health": 3,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "sealed_vault_door"
+      ],
+      "activated": [
+        "ancient_switch"
+      ],
+      "actors": [],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "adventure_completion",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 4,
+      "genre": "adventure",
+      "area": 1,
+      "x": 976,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "vault_key": 1,
+        "final_treasure": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED"
+      ],
+      "objective": "All quests complete \u2014 use the glowing exit.",
+      "health": 3,
+      "won": true,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "sealed_vault_door"
+      ],
+      "activated": [
+        "ancient_switch"
+      ],
+      "actors": [],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "whole_game_restart",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "ready": true,
+      "generation": 5,
+      "genre": "adventure",
+      "area": 0,
+      "x": 112,
+      "y": 464,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Defeat the frost goblin guarding the crypts.",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "frost_goblin",
+          "kind": "enemy",
+          "x": 496,
+          "y": 752,
+          "health": 2,
+          "body": {
+            "x": 486,
+            "y": 742,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        },
+        {
+          "id": "vault_key",
+          "kind": "item",
+          "x": 432,
+          "y": 176,
+          "health": 2,
+          "body": {
+            "x": 420,
+            "y": 168,
+            "width": 24,
+            "height": 16,
+            "enabled": true
+          }
+        },
+        {
+          "id": "ancient_switch",
+          "kind": "switch",
+          "x": 304,
+          "y": 592,
+          "health": 2,
+          "body": {
+            "x": 288,
+            "y": 576,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "sealed_vault_door",
+          "kind": "door",
+          "x": 624,
+          "y": 464,
+          "health": 2,
+          "body": {
+            "x": 608,
+            "y": 448,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 0,
+      "animation": "ninja_ninjablue:down:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "no_runtime_exceptions",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": []
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "Dual Sanctuary Ruins",
+      "passed": true,
+      "reachable_tiles": 525,
+      "destinations": 9
+    },
+    {
+      "id": "Speak with Elena in the green garden area to learn about the trial.",
+      "passed": true,
+      "target": "guardian_elena",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Defeat the crypt slime lurking in the dark ruins.",
+      "passed": true,
+      "target": "ruin_slime",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Defeat the shadow bat in the dark ruins.",
+      "passed": true,
+      "target": "ruin_bat",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Collect the ancient key hidden within the dark crypt.",
+      "passed": true,
+      "target": "ancient_key",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Activate the magical switch located in the green garden half.",
+      "passed": true,
+      "target": "magical_switch",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Use the key and switch power to unlock the final chamber door.",
+      "passed": true,
+      "target": "chamber_door",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Claim the ultimate treasure inside the final chamber to win!",
+      "passed": true,
+      "target": "ultimate_treasure",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    }
+  ],
+  "scope": "Flood-fill destinations and ordered resource prerequisites; browser verifies actual gameplay."
+}

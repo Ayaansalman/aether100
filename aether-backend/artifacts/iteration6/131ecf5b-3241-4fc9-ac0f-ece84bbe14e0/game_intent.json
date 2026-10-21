@@ -1,0 +1,97 @@
+{
+  "original_prompt": "Create a cozy top-down fantasy adventure in a woodland village. A village healer needs three magical herbs from the nearby forest. Let me explore the village, talk to the healer, collect the herbs, and return to complete the quest. Include charming buildings, paths, trees, friendly villagers, and colorful environments. No combat.",
+  "genre": "adventure",
+  "setting": "woodland",
+  "gameplay": {
+    "combat": false,
+    "quests": [
+      {
+        "kind": "explore",
+        "target": "village_square",
+        "count": 1,
+        "text": "Explore the charming village square and take in the sights.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "talk",
+        "target": "healer_elena",
+        "count": 1,
+        "text": "Speak with Elena the healer to learn about the missing herbs.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "herb_one",
+        "count": 1,
+        "text": "Collect the Moonleaf from the nearby forest.",
+        "item": "moonleaf",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "herb_two",
+        "count": 1,
+        "text": "Collect the Sunpetal from the nearby forest.",
+        "item": "sunpetal",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "herb_three",
+        "count": 1,
+        "text": "Collect the Starbloom from the nearby forest.",
+        "item": "starbloom",
+        "delivery_items": {}
+      },
+      {
+        "kind": "deliver",
+        "target": "healer_elena",
+        "count": 1,
+        "text": "Return all three magical herbs to Elena in the village.",
+        "item": "",
+        "delivery_items": {
+          "moonleaf": 1,
+          "sunpetal": 1,
+          "starbloom": 1
+        }
+      }
+    ]
+  },
+  "areas": [
+    {
+      "name": "Woodland Village",
+      "environment": "village"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 4206,
+    "normalizations": [
+      {
+        "field": "areas",
+        "before": [
+          {
+            "name": "Woodland Village",
+            "environment": "village"
+          },
+          {
+            "name": "Whispering Forest",
+            "environment": "forest"
+          }
+        ],
+        "after": [
+          {
+            "name": "Woodland Village",
+            "environment": "village"
+          }
+        ],
+        "reason": "Outdoor return quest uses connected settlement and woodland zones; area portals are forward-only."
+      }
+    ]
+  }
+}

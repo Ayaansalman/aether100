@@ -1,0 +1,67 @@
+{
+  "original_prompt": "Create a dark top-down dungeon adventure where I explore an ancient crypt, fight skeleton guards, discover a hidden key, unlock a sealed chamber, and claim a magical relic. Include multiple connected rooms, dungeon decorations, treasure, and a clear final objective.",
+  "genre": "adventure",
+  "setting": "dark",
+  "gameplay": {
+    "combat": true,
+    "quests": [
+      {
+        "kind": "defeat",
+        "target": "skeleton_guard_1",
+        "count": 1,
+        "text": "Defeat the skeleton guard patrolling the outer crypt.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "defeat",
+        "target": "skeleton_guard_2",
+        "count": 1,
+        "text": "Defeat the skeleton elite guarding the crypt.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "crypt_key",
+        "count": 1,
+        "text": "Discover the hidden crypt key.",
+        "item": "crypt_key",
+        "delivery_items": {}
+      },
+      {
+        "kind": "unlock",
+        "target": "sealed_chamber_door",
+        "count": 1,
+        "text": "Unlock the sealed chamber door using the crypt key.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "magical_relic",
+        "count": 1,
+        "text": "Claim the magical relic from the inner sanctuary.",
+        "item": "magical_relic",
+        "delivery_items": {}
+      }
+    ]
+  },
+  "areas": [
+    {
+      "name": "Outer Crypt",
+      "environment": "dungeon"
+    },
+    {
+      "name": "Inner Sanctuary",
+      "environment": "dungeon"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 3601
+  }
+}

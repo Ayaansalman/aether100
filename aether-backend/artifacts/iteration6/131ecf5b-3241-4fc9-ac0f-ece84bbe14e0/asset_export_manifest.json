@@ -1,0 +1,60 @@
+{
+  "pack_id": "ninja_adventure",
+  "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+  "redistribution": "CC0 allowlist; excludes raw downloads, demo source and unreviewed resources",
+  "files": [
+    {
+      "url": "/assets/adventure/library/ninja_adventure/collectible/ninja_gem.png",
+      "sha256": "5a2d46af4249646dedf54b6c864029af17c283a0fabdc2efa2348a90fd20f3b8",
+      "license": "CC0-1.0",
+      "source_path": "Items/Resource/GemGreen.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/collectible/ninja_herb.png",
+      "sha256": "1f507bb591e0b2fb4eea40ca7a39c99929ab446e15ab9373dd4e8d89418b9a75",
+      "license": "CC0-1.0",
+      "source_path": "Items/Resource/Grass.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/collectible/ninja_key.png",
+      "sha256": "4f2d60167a4c2584a9e47b7fd505475de89eb4a592e10b21beebfd71e4864aa7",
+      "license": "CC0-1.0",
+      "source_path": "Items/Treasure/GoldKey.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/character/ninja_ninjagreen.png",
+      "sha256": "c99c8142f4813562a4e76e96d93bbe8e0b04c22e0625c98b75cf564c99e36358",
+      "license": "CC0-1.0",
+      "source_path": "Actor/Character/NinjaGreen/SpriteSheet.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/npc/ninja_oldwoman.png",
+      "sha256": "94181e3bd33ad204370b591a0224041db556fb7093ca27ec23e0b8169658d5ac",
+      "license": "CC0-1.0",
+      "source_path": "Actor/Character/OldWoman/SpriteSheet.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/environment/ninja_terrain.png",
+      "sha256": "c881ef263704424aebf8410f0f59deccaf6eeb1c40e756f7e4bc462068cac792",
+      "license": "CC0-1.0",
+      "source_path": "Backgrounds/Tilesets/TilesetField.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/decoration/ninja_tree.png",
+      "sha256": "30ecd75f34af4dbf9c68ffbe07e2601eb8863810718eee58c8b099d9f7adc5e0",
+      "license": "CC0-1.0",
+      "source_path": "Backgrounds/Tilesets/TilesetNature.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/npc/ninja_woman.png",
+      "sha256": "223c09c46ea77d50c3c2cdaaa1d285836d679f5faedb742b5081a1d2b5f8f4d0",
+      "license": "CC0-1.0",
+      "source_path": "Actor/Character/Woman/SpriteSheet.png"
+    },
+    {
+      "url": "/assets/adventure/library/ninja_adventure/LICENSE.txt",
+      "license": "CC0-1.0",
+      "sha256": "9bc2cd77030dd73fd2497c5729556a11524fa04099d8351bc527fd4d4c31b916"
+    }
+  ]
+}

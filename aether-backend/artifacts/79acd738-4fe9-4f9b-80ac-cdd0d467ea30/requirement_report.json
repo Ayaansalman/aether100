@@ -1,0 +1,11 @@
+{
+  "overall": "PASS",
+  "requirements": [
+    {
+      "source": "Runner control, procedural obstacles, score and restart",
+      "status": "verified"
+    }
+  ],
+  "unsupported": [],
+  "scope": "Runtime checks; arbitrary semantic coverage is not certified"
+}

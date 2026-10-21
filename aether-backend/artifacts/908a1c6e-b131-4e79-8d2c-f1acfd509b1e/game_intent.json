@@ -1,0 +1,20 @@
+{
+  "original_prompt": "Create an extremely difficult endless runner through a dangerous futuristic factory. The player automatically sprints forward and must perform precision jumps across gaps, spikes, and rapid obstacle sequences. Make the game fast, intense, and increasingly challenging.",
+  "genre": "runner",
+  "control": "ground",
+  "endless": true,
+  "semantic": {
+    "genre": "runner",
+    "loop": "Deterministic fixture interpretation",
+    "control": "auto_jump",
+    "requirements": [],
+    "arcade": {
+      "difficulty": "extreme",
+      "progression": "gradual",
+      "theme": "factory",
+      "player": "robot",
+      "endless": true,
+      "exclusions": []
+    }
+  }
+}

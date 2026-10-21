@@ -1,0 +1,7 @@
+{
+  "provider": "OpenAICompatProvider",
+  "model": "gemini-3.5-flash-lite",
+  "live": true,
+  "latency_ms": 30950,
+  "normalizations": []
+}

@@ -1,0 +1,24 @@
+{
+  "original_prompt": "make flappy bird",
+  "genre": "platformer",
+  "setting": "industrial",
+  "requested_mechanics": [],
+  "model_requests": [
+    {
+      "source": "make flappy bird",
+      "capability": "unsupported",
+      "description": "Flappy bird gameplay style and vertical obstacle navigation implemented via platformer ascent and timed hazards."
+    }
+  ],
+  "unsupported": [
+    "Flappy bird side-scrolling endless tapping flight mechanics",
+    "Flappy bird gameplay style and vertical obstacle navigation implemented via platformer ascent and timed hazards."
+  ],
+  "interpretation_source": {
+    "provider": "openai_compat",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "latency_ms": 19444,
+    "fallbacks": []
+  }
+}
